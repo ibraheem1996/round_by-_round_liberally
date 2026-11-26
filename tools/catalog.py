@@ -9,6 +9,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from media import FRAME_ROLES, inspect_media, review_status, source_path
+from owner_review import DECISIONS, effective_decision, owner_photo_selection, read_owner_review
 
 ROOT = Path(__file__).resolve().parents[1]
 MUSCLES = frozenset(
@@ -69,6 +70,7 @@ def read_inputs(root=ROOT):
     paths = ['decisions', 'content_drafts', 'references', 'source', 'visual_review']
     inputs = {key: read_json(root / 'curation' / f'{key}.json') for key in paths}
     inputs['raw'] = read_json(root / 'exercises.json')
+    inputs['owner_review'] = read_owner_review(root, inputs['raw'])
     return inputs
 
 
@@ -110,7 +112,7 @@ def validate_inputs(inputs):
     refs = inputs['references']
     for collection in ('exercises', 'variants'):
         for key, row in decisions[collection].items():
-            if row['decision'] not in {'include', 'exclude', 'review'} or not row['reason']:
+            if row['decision'] not in DECISIONS or not row['reason']:
                 errors.append(f'{key}: invalid decision or missing reason')
             muscles = row['primaryMuscles']
             if len(muscles) > 2 or len(muscles) != len(set(muscles)) or set(muscles) - MUSCLES:
@@ -234,6 +236,38 @@ def build_id_map(inputs):
     return records
 
 
+def inclusion_issue(row, owner):
+    if row.get('action') == 'merge':
+        if effective_decision(owner, row['parentSourceId']) != 'include':
+            return 'canonical exercise needs explicit acceptance'
+        return None
+    if row.get('parentSourceId') and row['action'] != 'split':
+        return 'variant identity is unresolved'
+    if not row.get('appId') or not row['primaryMuscles'] or not row['trackingType'] or row.get('equipmentNeedsDecision'):
+        return 'included entry has unresolved classification'
+    return None
+
+
+def release_decisions(inputs):
+    """Resolve explicit owner decisions without overwriting the recommendation rows."""
+    owner = inputs['owner_review']
+    resolved = {'reviewState': inputs['decisions']['reviewState']}
+    for collection in ('exercises', 'variants'):
+        rows = resolved[collection] = {}
+        for key, recommendation in inputs['decisions'][collection].items():
+            decision = effective_decision(owner, key)
+            if decision == 'review':
+                raise ValueError(f'{key}: decision is still under review')
+            row = rows[key] = dict(recommendation, decision=decision)
+            if decision == 'include':
+                issue = inclusion_issue(row, owner)
+                if issue:
+                    raise ValueError(f'{key}: {issue}')
+            elif row.get('parentSourceId'):
+                row.update(action='exclude', appId=None)
+    return resolved
+
+
 def build_payload(inputs, media, version):
     """Return release JSON and its deduplicated original frame provenance."""
     if inputs['decisions']['reviewState'] != 'approved':
@@ -243,6 +277,7 @@ def build_payload(inputs, media, version):
         raise ValueError('\n'.join(errors))
     if not version or not version.strip():
         raise ValueError('catalog version required')
+    inputs = dict(inputs, decisions=release_decisions(inputs))
     ids = build_id_map(inputs)
     drafts = inputs['content_drafts']
     decisions = inputs['decisions']
@@ -276,10 +311,9 @@ def build_payload(inputs, media, version):
                 },
                 imageRef=None, frames=[],
             )
-            visual = inputs['visual_review'].get(key, {})
+            visual = inputs['owner_review']['media'].get(key, {})
             frames = media['exercises'].get(key, [])
-            _, animation = review_status(frames, visual)
-            selected_roles = set(visual.get('acceptedRoles', []))
+            selected_roles, animation = owner_photo_selection(frames, visual)
             for frame in frames:
                 if frame['role'] not in selected_roles:
                     continue
@@ -293,7 +327,8 @@ def build_payload(inputs, media, version):
                 entry['frames'].append({'role': frame['role'], 'path': path})
             entry['animationStatus'] = animation
             if entry['frames']:
-                entry['imageRef'] = entry['frames'][0]['path']
+                card = visual.get('cardRole') or entry['frames'][0]['role']
+                entry['imageRef'] = next(frame['path'] for frame in entry['frames'] if frame['role'] == card)
             entries.append(entry)
     if not entries:
         raise ValueError('empty release catalog')

@@ -122,6 +122,13 @@ class CatalogTests(unittest.TestCase):
         }
         decisions['variants']['stiff-leg-deadlift'].update(decision='exclude', action='exclude')
         fixture['visual_review'] = {k: fixture['visual_review'][k] for k in ('bench-press', 'plank')}
+        fixture['owner_review'] = {
+            'decisions': dict.fromkeys([*subset, 'flat-bench-press'], 'include') | {'stiff-leg-deadlift': 'exclude'},
+            'media': {
+                key: {'status': 'accepted', 'replaceRoles': [], 'cardRole': None}
+                for key in ('bench-press', 'plank')
+            },
+        }
         return fixture
 
     def test_catalog_schema_matches_supported_enums(self):
@@ -155,8 +162,24 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'instructionsAr'):
             build_payload(fixture, self.media, 'test-1')
         fixture = self.approved_fixture()
-        fixture['decisions']['exercises']['plank']['decision'] = 'review'
+        fixture['owner_review']['decisions']['plank'] = 'review'
         with self.assertRaisesRegex(ValueError, 'still under review'):
+            build_payload(fixture, self.media, 'test-1')
+
+    def test_release_uses_explicit_owner_decisions_and_card_choice(self):
+        fixture = self.approved_fixture()
+        fixture['owner_review']['decisions']['flat-bench-press'] = 'exclude'
+        fixture['owner_review']['media']['bench-press'] = {
+            'status': 'static', 'replaceRoles': ['start'], 'cardRole': 'end',
+        }
+        output, assets = build_payload(fixture, self.media, 'test-1')
+        bench = next(row for row in output['exercises'] if row['exerciseId'] == 'builtin:barbell_bench_press')
+        self.assertNotIn('flat bench press', [name.casefold() for name in bench['aliases']['en']])
+        self.assertEqual(bench['imageRef'], 'images/bench-press/end.webp')
+        self.assertEqual(bench['animationStatus'], 'static_only_or_missing')
+        self.assertNotIn('images/bench-press/start.webp', assets)
+        del fixture['owner_review']['decisions']['plank']
+        with self.assertRaisesRegex(ValueError, 'plank: decision is still under review'):
             build_payload(fixture, self.media, 'test-1')
 
 

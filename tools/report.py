@@ -6,6 +6,7 @@ from pathlib import Path
 
 from catalog import ROOT, build_id_map, json_bytes, read_inputs, validate_inputs, validate_pinned_source
 from media import inspect_media, review_status
+from owner_review import effective_decision
 
 REASONS = {
     'trackable_external_resistance': 'مقاومة خارجية قابلة لتسجيل الوزن والتكرارات',
@@ -48,6 +49,34 @@ def ids_text(ids):
     return '، '.join(f'`{key}`' for key in ids) or '—'
 
 
+def write_review_indexes(output, audit, images):
+    media_by_id = {row['sourceId']: row for row in images}
+    for decision, directory, label in (
+        ('exclude', 'excluded', 'Excluded'),
+        ('review', 'needs-review', 'Needs Review'),
+        ('include', 'accepted', 'Accepted'),
+    ):
+        folder = output / 'review' / directory
+        folder.mkdir(parents=True, exist_ok=True)
+        rows = []
+        for entry in sorted(audit, key=lambda row: row['sourceName'].casefold()):
+            if entry['decision'] != decision:
+                continue
+            key = entry['sourceId']
+            media = media_by_id[key]
+            paths = media['originalFrames'] or media['parentFramePaths']
+            links = ' · '.join(f'[{Path(path).stem}](../../../{path})' for path in paths.split('|') if path)
+            if not media['originalFrames'] and links:
+                links = f'مرجع الأصل · {links}'
+            rows.append((f"{entry['sourceName']} (`{key}`)", entry['reasonAr'], links or '—'))
+        text = [
+            f'# {label}', '',
+            f'{len(rows)} سجلًا ضمن الترشيح. افتح أداة المراجعة لعرض القرارات الحالية وحفظها.', '',
+            md_table(['التمرين', 'سبب الترشيح', 'الأصول'], rows), '',
+        ]
+        (folder / 'README.md').write_text('\n'.join(text), encoding='utf-8')
+
+
 def write_reports(root=ROOT):
     data = read_inputs(root)
     errors = validate_inputs(data)
@@ -57,6 +86,7 @@ def write_reports(root=ROOT):
     media = inspect_media(root, data['raw']['exercises'], data['source']['sha256'])
     maps = build_id_map(data)
     decisions = data['decisions']
+    owner = data['owner_review']
     photos = data['visual_review']
     base_status = {}
     audit = []
@@ -71,6 +101,9 @@ def write_reports(root=ROOT):
         for src in data['raw'][collection]:
             key = src['id']
             row = decisions[collection][key]
+            owner_decision = owner['decisions'].get(key, '')
+            effective = effective_decision(owner, key)
+            owner_media = owner['media'].get(key, {})
             parent = row.get('parentSourceId')
             original_frames = media['exercises'].get(key, [])
             visual = photos.get(key, {})
@@ -91,10 +124,9 @@ def write_reports(root=ROOT):
                 status, animation = 'media_missing', 'static_only_or_missing'
                 detail = 'No dedicated original frames. Do not inherit while identity is unresolved.'
                 if row.get('inheritedMediaMismatch'):
-                    origin = media['exercises'][parent][0]
                     parent_src = next(e for e in data['raw']['exercises'] if e['id'] == parent)
                     new_images.append((
-                        key, 'start، end', f"{origin['width']}×{origin['height']}", parent_src['view'],
+                        key, 'start، end', f"{parent_src['width']}×{parent_src['height']}", parent_src['view'],
                         f"مشروط باعتماد الفصل. {row['note']}",
                     ))
             counts = Counter(frame['status'] for frame in original_frames)
@@ -109,6 +141,9 @@ def write_reports(root=ROOT):
                 'acceptedRolesProposal': '|'.join(visual.get('acceptedRoles', [])),
                 'replacementRoles': '|'.join(visual.get('replaceRoles', [])),
                 'width': src.get('width'), 'height': src.get('height'), 'view': src.get('view'), 'detail': detail,
+                'ownerMediaStatus': owner_media.get('status', ''),
+                'ownerReplacementRoles': '|'.join(owner_media.get('replaceRoles', [])),
+                'ownerCardRole': owner_media.get('cardRole'),
             })
             note = row.get('note', '')
             audit.append({
@@ -123,6 +158,7 @@ def write_reports(root=ROOT):
                 'contentStatus': row['contentStatus'], 'specialistReview': row.get('specialistReview', False),
                 'referenceIds': '|'.join(row.get('referenceIds', [])),
                 'mediaStatus': status, 'animationStatus': animation, 'note': note,
+                'ownerDecision': owner_decision, 'effectiveDecision': effective,
             })
             if row.get('equipmentNeedsDecision'):
                 label = ' + '.join(src.get('equipment', []))
@@ -140,6 +176,7 @@ def write_reports(root=ROOT):
                     'bilingualDraftPresent': key in data['content_drafts'],
                     'specialistReview': row.get('specialistReview', False),
                     'notes': note or 'Verify a reference for this exact movement and setup before marking ready.',
+                    'ownerDecision': owner_decision, 'effectiveDecision': effective,
                 })
             if row.get('action') in {'compare_split', 'compare_alias'}:
                 variant_choices.append((key, parent, row['action'], note))
@@ -147,6 +184,7 @@ def write_reports(root=ROOT):
     write_csv(output / 'exercise_audit.csv', audit)
     write_csv(output / 'media_audit.csv', images)
     write_csv(output / 'content_queue.csv', pending_content)
+    write_review_indexes(output, audit, images)
     (root / 'curation' / 'id_map.json').write_bytes(json_bytes(maps))
     totals = {kind: Counter(r['decision'] for r in audit if r['sourceKind'] == kind)
               for kind in ('exercises', 'variants')}
@@ -213,6 +251,13 @@ def write_reports(root=ROOT):
         md_table(['التمرين', 'الإطارات', 'قياس المرجع', 'زاوية المرجع', 'سبب أو شرط الإنشاء'], new_images), '',
         'للصور البديلة استخدم خلفية الفحم، والإضاءة الجانبية الزرقاء الخفيفة، والشخصية ذات الملامح المحايدة، مع تثبيت الكاميرا والقص والمعدة بين الإطارات. تُحفظ كل صورة WebP منفصلة.', '',
         '## قرار المالك', '',
+        md_table(['حالة قرار المالك', 'عدد السجلات'], [
+            ('معتمد', sum(value == 'include' for value in owner['decisions'].values())),
+            ('مستبعد', sum(value == 'exclude' for value in owner['decisions'].values())),
+            ('أُعيد للمراجعة', sum(value == 'review' for value in owner['decisions'].values())),
+            ('بلا قرار', len(audit) - len(owner['decisions'])),
+            ('مراجعات الصور المحفوظة', len(owner['media'])),
+        ]), '',
         'راجع سياسة المتوازي والأدوات الخاصة، واستثناء RDL بالبار، والنسخ التي تقترح الفصل أو الدمج، والحركات خارج القياسات الحالية. '
         'بعد الموافقة تبدأ مراجعة المحتوى والإطارات غير المعاينة وتوليد حزمة الإصدار.', '',
     ]

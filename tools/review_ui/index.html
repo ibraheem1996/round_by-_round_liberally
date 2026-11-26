@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مراجعة التمارين · Round by Round</title>
+  <link rel="stylesheet" href="/review.css">
+  <script src="/review.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" dir="ltr"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Round by Round</div>
+      <div class="progress-summary" id="progress-summary" hidden>
+        <span id="progress-text"></span>
+        <progress id="owner-progress" aria-label="تقدم مراجعة التمارين"></progress>
+        <span id="image-progress"></span>
+      </div>
+    </div>
+  </header>
+  <main class="workspace" id="workspace" aria-busy="true">
+    <div class="intro">
+      <div>
+        <h1>مراجعة مكتبة التمارين</h1>
+        <p id="library-summary">جارٍ تحميل التمارين والصور…</p>
+      </div>
+      <div class="owner-totals" id="owner-totals" hidden></div>
+    </div>
+    <p class="alert" id="load-error" role="alert" hidden>تعذّر تحميل المكتبة. <button id="reload" type="button">إعادة المحاولة</button></p>
+    <div class="work-grid" id="review-grid" hidden>
+      <aside class="queue panel" aria-label="قائمة التمارين">
+        <h2>طابور المراجعة</h2>
+        <nav id="groups" class="groups" aria-label="مجموعات الترشيح"></nav>
+        <div class="filters">
+          <label class="search-label">بحث في التمارين
+            <input id="search" type="search" placeholder="الاسم أو المعرّف أو المرادف" autocomplete="off">
+          </label>
+          <div class="filter-grid">
+            <label>العضلة الرئيسية<select id="muscle"></select></label>
+            <label>المعدات<select id="equipment"></select></label>
+            <label>حالة قرار المالك<select id="owner-filter"></select></label>
+            <label>حالة الصور<select id="photo-filter"></select></label>
+          </div>
+          <div class="results-line">
+            <span id="result-count" aria-live="polite"></span>
+            <button id="clear-filters" type="button" class="text-button">مسح الفلاتر</button>
+          </div>
+        </div>
+        <div id="queue-list" class="queue-list" aria-label="نتائج البحث" tabindex="0"></div>
+      </aside>
+      <section class="review-panel" aria-label="تفاصيل التمرين">
+        <nav class="review-navigation" aria-label="التنقل بين النتائج">
+          <button id="previous" type="button" title="الاختصار K" aria-keyshortcuts="K"><span aria-hidden="true">→</span> السابق</button>
+          <span id="position"></span>
+          <button id="next" type="button" title="الاختصار J" aria-keyshortcuts="J">التالي <span aria-hidden="true">←</span></button>
+        </nav>
+        <p class="save-status" id="save-status" role="status" aria-live="polite"></p>
+        <article id="detail" class="panel"></article>
+      </section>
+    </div>
+  </main>
+  <dialog id="preview-dialog" aria-labelledby="preview-title">
+    <div class="preview-header">
+      <h2 id="preview-title">معاينة انتقال الإطارات</h2>
+      <button id="stop-preview" type="button">إيقاف وإغلاق</button>
+    </div>
+    <div class="preview-stage" id="preview-stage"></div>
+    <p>الانتقال يوضح الفروق بين الصور، ولا يثبت صحة الحركة الرياضية.</p>
+  </dialog>
+</body>
+</html>
