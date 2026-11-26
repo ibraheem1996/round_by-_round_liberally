@@ -1,0 +1,394 @@
+{
+  "ab-wheel-rollout": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "assisted-dip-machine": {
+    "acceptedRoles": [],
+    "note": "Verify pad/support, grip/cable path and machine geometry in the original resolution.",
+    "pair": "needs_review"
+  },
+  "assisted-pull-up": {
+    "acceptedRoles": [],
+    "note": "Verify pad/support, grip/cable path and machine geometry in the original resolution.",
+    "pair": "needs_review"
+  },
+  "band-lateral-walk": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "barbell-pullover": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "bench-dip": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "bench-press": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "cable-crossover": {
+    "acceptedRoles": [],
+    "note": "Appears same high-to-low path; verify identity and cable details before choosing canonical frames.",
+    "pair": "needs_review"
+  },
+  "cable-fly-high-to-low": {
+    "acceptedRoles": [],
+    "note": "Appears same high-to-low path; verify identity and cable details before choosing canonical frames.",
+    "pair": "needs_review"
+  },
+  "cable-fly-low-to-high": {
+    "acceptedRoles": [],
+    "note": "Check cable routing and attachment at full size; thumbnail suggests the intended variant but does not settle the path.",
+    "pair": "needs_review"
+  },
+  "cable-upright-row": {
+    "acceptedRoles": [],
+    "note": "Check cable routing and attachment at full size; thumbnail suggests the intended variant but does not settle the path.",
+    "pair": "needs_review"
+  },
+  "cable-woodchopper": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "copenhagen-plank": {
+    "acceptedRoles": [],
+    "note": "Bench is single-sided support. Verify the intended variation and near-floor leg position with a specialist.",
+    "pair": "needs_review"
+  },
+  "dead-hang": {
+    "acceptedRoles": [
+      "hold"
+    ],
+    "note": "Single hold; recognizable pose and support in the visual sample.",
+    "pair": "static"
+  },
+  "dips": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "dumbbell-front-rack-carry": {
+    "acceptedRoles": [],
+    "note": "Walking pose does not establish a full stride or continuous movement; a still may suffice after tracking decision.",
+    "pair": "needs_review"
+  },
+  "dumbbell-lunge": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "dumbbell-pullover": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "dumbbell-romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "farmers-walk": {
+    "acceptedRoles": [],
+    "note": "Walking pose does not establish a full stride or continuous movement; a still may suffice after tracking decision.",
+    "pair": "needs_review"
+  },
+  "flutter-kicks": {
+    "acceptedRoles": [],
+    "note": "Frames repeat almost the same leg arrangement; movement pair needs a genuine second pose.",
+    "pair": "reject",
+    "replaceRoles": [
+      "end"
+    ]
+  },
+  "good-morning": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "handstand-push-up": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "hang-clean": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "hip-adduction-machine": {
+    "acceptedRoles": [],
+    "note": "Verify lever/pad or loading path against the actual machine before presenting as instruction.",
+    "pair": "needs_review"
+  },
+  "horizontal-cable-twist": {
+    "acceptedRoles": [],
+    "note": "Check cable routing and attachment at full size; thumbnail suggests the intended variant but does not settle the path.",
+    "pair": "needs_review"
+  },
+  "kettlebell-clean": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "kettlebell-press": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "kettlebell-romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "kettlebell-snatch": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "l-sit": {
+    "acceptedRoles": [
+      "hold"
+    ],
+    "note": "Single hold; recognizable pose and support in the visual sample.",
+    "pair": "static"
+  },
+  "landmine-romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "lat-pulldown": {
+    "acceptedRoles": [],
+    "note": "Verify pad/support, grip/cable path and machine geometry in the original resolution.",
+    "pair": "needs_review"
+  },
+  "leg-curl": {
+    "acceptedRoles": [],
+    "note": "Verify lever/pad or loading path against the actual machine before presenting as instruction.",
+    "pair": "needs_review"
+  },
+  "leg-press": {
+    "acceptedRoles": [
+      "end"
+    ],
+    "note": "The plate at the edge of start is partially cropped; verify equipment continuity before motion.",
+    "pair": "needs_review"
+  },
+  "leg-press-moving-plate": {
+    "acceptedRoles": [],
+    "note": "Compare moving footplate vs sliding seat mechanics and changing machine contours before reuse.",
+    "pair": "needs_review"
+  },
+  "nordic-hamstring-curl": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "overhead-press": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "overhead-squat": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "overhead-triceps-extension": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "plank": {
+    "acceptedRoles": [
+      "hold"
+    ],
+    "note": "Single hold; recognizable pose and support in the visual sample.",
+    "pair": "static"
+  },
+  "power-clean": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "pull-up": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "push-jerk": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "rear-delt-fly": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "reverse-curl": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "reverse-nordic": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "reverse-pec-deck": {
+    "acceptedRoles": [],
+    "note": "Verify lever/pad or loading path against the actual machine before presenting as instruction.",
+    "pair": "needs_review"
+  },
+  "romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "seated-cable-row": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "seated-leg-press": {
+    "acceptedRoles": [],
+    "note": "Compare moving footplate vs sliding seat mechanics and changing machine contours before reuse.",
+    "pair": "needs_review"
+  },
+  "single-leg-romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "smith-machine-romanian-deadlift": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "snatch": {
+    "acceptedRoles": [],
+    "note": "Specialist review of position sequence and body/equipment alignment before approving an instructional illustration.",
+    "pair": "needs_review"
+  },
+  "squat": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  },
+  "tibialis-raise-machine": {
+    "acceptedRoles": [],
+    "note": "Verify lever/pad or loading path against the actual machine before presenting as instruction.",
+    "pair": "needs_review"
+  },
+  "tricep-pushdowns": {
+    "acceptedRoles": [],
+    "note": "Check cable routing and attachment at full size; thumbnail suggests the intended variant but does not settle the path.",
+    "pair": "needs_review"
+  },
+  "turkish-get-up": {
+    "acceptedRoles": [],
+    "note": "Start has a stray repeated element below the figure and the intermediate view clips limbs/weight; replace and review sequence.",
+    "pair": "reject",
+    "replaceRoles": [
+      "start",
+      "mid"
+    ]
+  },
+  "wall-sit": {
+    "acceptedRoles": [
+      "hold"
+    ],
+    "note": "Single hold; recognizable pose and support in the visual sample.",
+    "pair": "static"
+  },
+  "wall-tibialis-raise": {
+    "acceptedRoles": [
+      "start",
+      "end"
+    ],
+    "note": "Sample visual comparison: recognizable exercise and consistent camera/setup; preliminary visual recommendation, not coach validation.",
+    "pair": "consistent"
+  }
+}

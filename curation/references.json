@@ -1,0 +1,30 @@
+{
+  "ace-close-grip": {
+    "title": "ACE Exercise Library — Close-grip Bench Press",
+    "url": "https://www.acefitness.org/resources/everyone/exercise-library/equipment/barbell/",
+    "checkedOn": "2026-11-26",
+    "scope": "A distinct grip and arm/chest emphasis; compare with the standard press.",
+    "reuse": "Reference for facts only; no source prose or imagery copied."
+  },
+  "nsca-manual": {
+    "title": "National Strength and Conditioning Association — Basics of Strength and Conditioning",
+    "url": "https://www.nsca.com/contentassets/116c55d64e1343d2b264e05aaf158a91/basics_of_strength_and_conditioning_manual.pdf",
+    "checkedOn": "2026-11-26",
+    "scope": "Specific sections for Elbow Planks, Barbell RDL, Pull-Ups, Lat Pulldown, Barbell Back Squat, Clean Progression and Triceps Pushdown. Includes Barbell Bench Press.",
+    "reuse": "Reference for facts only; no source prose or imagery copied."
+  },
+  "nsca-rdl": {
+    "title": "NSCA Exercise Technique Manual excerpt — Romanian Deadlift",
+    "url": "https://www.nsca.com/education/articles/kinetic-select/romanian-deadlift-rdl/",
+    "checkedOn": "2026-11-26",
+    "scope": "Barbell Romanian Deadlift technique; other equipment requires its own verification.",
+    "reuse": "Reference for facts only; no source prose or imagery copied."
+  },
+  "nasm-bench-press": {
+    "title": "NASM — Barbell Bench Press",
+    "url": "https://www.nasm.org/resource-center/exercise-library/barbell-bench-press",
+    "checkedOn": "2026-11-26",
+    "scope": "Flat barbell press setup, control and target muscles.",
+    "reuse": "Reference for facts only; no source prose or images copied."
+  }
+}

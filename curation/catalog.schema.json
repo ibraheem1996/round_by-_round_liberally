@@ -1,0 +1,203 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "catalogVersion": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "exercises": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "aliases": {
+            "additionalProperties": false,
+            "properties": {
+              "ar": {
+                "items": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "type": "array",
+                "uniqueItems": true
+              },
+              "en": {
+                "items": {
+                  "minLength": 1,
+                  "type": "string"
+                },
+                "type": "array",
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "ar",
+              "en"
+            ],
+            "type": "object"
+          },
+          "animationStatus": {
+            "enum": [
+              "animation_ready",
+              "animation_needs_review",
+              "static_only_or_missing"
+            ]
+          },
+          "descriptionAr": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "descriptionEn": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "equipment": {
+            "enum": [
+              null,
+              "TRX",
+              "barbell",
+              "cable",
+              "dumbbell",
+              "kettlebell",
+              "machines",
+              "noEquipment",
+              "pullupBar",
+              "resistanceBand",
+              "smith"
+            ]
+          },
+          "exerciseId": {
+            "pattern": "^builtin:[a-z0-9]+(?:_[a-z0-9]+)*$",
+            "type": "string"
+          },
+          "frames": {
+            "items": {
+              "additionalProperties": false,
+              "properties": {
+                "path": {
+                  "pattern": "^images/[a-z0-9][a-z0-9-]*/(start|mid|end|hold)\\.webp$",
+                  "type": "string"
+                },
+                "role": {
+                  "enum": [
+                    "start",
+                    "mid",
+                    "end",
+                    "hold"
+                  ]
+                }
+              },
+              "required": [
+                "role",
+                "path"
+              ],
+              "type": "object"
+            },
+            "maxItems": 3,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "imageRef": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "pattern": "^images/[a-z0-9][a-z0-9-]*/(start|mid|end|hold)\\.webp$",
+                "type": "string"
+              }
+            ]
+          },
+          "instructionsAr": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "instructionsEn": {
+            "items": {
+              "minLength": 1,
+              "type": "string"
+            },
+            "minItems": 1,
+            "type": "array"
+          },
+          "nameAr": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "nameEn": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "primaryMuscles": {
+            "items": {
+              "enum": [
+                "abs",
+                "back",
+                "biceps",
+                "calves",
+                "chest",
+                "forearms",
+                "glutesAndHips",
+                "hamstrings",
+                "other",
+                "quads",
+                "shoulders",
+                "triceps"
+              ]
+            },
+            "maxItems": 2,
+            "minItems": 1,
+            "type": "array",
+            "uniqueItems": true
+          },
+          "source": {
+            "const": "builtIn"
+          },
+          "trackingType": {
+            "enum": [
+              "assistedReps",
+              "bodyweightAddedReps",
+              "durationOptionalWeight",
+              "repsOnly",
+              "weightReps"
+            ]
+          }
+        },
+        "required": [
+          "exerciseId",
+          "source",
+          "nameAr",
+          "nameEn",
+          "descriptionAr",
+          "descriptionEn",
+          "instructionsAr",
+          "instructionsEn",
+          "aliases",
+          "primaryMuscles",
+          "equipment",
+          "trackingType",
+          "imageRef",
+          "frames",
+          "animationStatus"
+        ],
+        "type": "object"
+      },
+      "minItems": 1,
+      "type": "array"
+    },
+    "schemaVersion": {
+      "const": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "catalogVersion",
+    "exercises"
+  ],
+  "title": "Round by Round Exercise Catalog v1",
+  "type": "object"
+}

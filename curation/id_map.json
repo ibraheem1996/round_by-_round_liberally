@@ -1,0 +1,4745 @@
+{
+  "ab-wheel-rollout": {
+    "decision": "review",
+    "exerciseId": "builtin:ab_wheel_rollout",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Ab Wheel Rollout"
+  },
+  "adductor-rock-backs": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Adductor Rock-Backs"
+  },
+  "air-bike": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "fan bike"
+    ],
+    "sourceAliases": [
+      "fan bike"
+    ],
+    "sourceName": "Air Bike"
+  },
+  "alternating-dumbbell-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:alternating_dumbbell_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Alternating Dumbbell Curl"
+  },
+  "ankle-circles": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Ankle Circles"
+  },
+  "ankle-rocks": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Ankle Rocks"
+  },
+  "archer-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:archer_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Archer Push-Up"
+  },
+  "arm-circles": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "small-arm-circles"
+    ],
+    "sourceAliases": [
+      "small-arm-circles"
+    ],
+    "sourceName": "Arm Circles"
+  },
+  "arm-crossovers": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Arm Crossovers"
+  },
+  "arnold-press": {
+    "decision": "include",
+    "exerciseId": "builtin:arnold_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Arnold Press"
+  },
+  "assisted-dip-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:assisted_dip_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Assisted Dip"
+  },
+  "assisted-pull-up": {
+    "decision": "include",
+    "exerciseId": "builtin:assisted_pull_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Assisted Pull-Up"
+  },
+  "back-extensions": {
+    "decision": "include",
+    "exerciseId": "builtin:back_extensions",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "hyperextension"
+    ],
+    "sourceAliases": [
+      "hyperextension"
+    ],
+    "sourceName": "Back Extension"
+  },
+  "backpack-biceps-curl": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "backpack curl",
+      "bag curl"
+    ],
+    "sourceAliases": [
+      "backpack curl",
+      "bag curl"
+    ],
+    "sourceName": "Backpack Biceps Curl"
+  },
+  "backpack-row": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "one-arm backpack row",
+      "bag row"
+    ],
+    "sourceAliases": [
+      "one-arm backpack row",
+      "bag row"
+    ],
+    "sourceName": "Backpack Row"
+  },
+  "baithak": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:hindu_squat",
+    "parentSourceId": "hindu-squat",
+    "proposedSplitId": null,
+    "sourceName": "Baithak"
+  },
+  "band-ankle-dorsiflexion": {
+    "decision": "review",
+    "exerciseId": "builtin:band_ankle_dorsiflexion",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band tibialis raise"
+    ],
+    "sourceAliases": [
+      "band tibialis raise"
+    ],
+    "sourceName": "Band Ankle Dorsiflexion"
+  },
+  "band-bicep-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:band_bicep_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Bicep Curl"
+  },
+  "band-chest-press": {
+    "decision": "include",
+    "exerciseId": "builtin:band_chest_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Chest Press"
+  },
+  "band-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:band_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "resistance band deadlift",
+      "band rdl"
+    ],
+    "sourceAliases": [
+      "resistance band deadlift",
+      "band rdl"
+    ],
+    "sourceName": "Band Deadlift"
+  },
+  "band-dislocates": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Dislocates"
+  },
+  "band-external-rotation": {
+    "decision": "review",
+    "exerciseId": "builtin:band_external_rotation",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band shoulder external rotation",
+      "rotator cuff band external rotation"
+    ],
+    "sourceAliases": [
+      "band shoulder external rotation",
+      "rotator cuff band external rotation"
+    ],
+    "sourceName": "Band External Rotation"
+  },
+  "band-glute-kickback": {
+    "decision": "include",
+    "exerciseId": "builtin:band_glute_kickback",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Glute Kickback"
+  },
+  "band-good-morning": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "good-morning",
+    "proposedSplitId": "builtin:band_good_morning",
+    "sourceName": "Band Good Morning"
+  },
+  "band-internal-rotation": {
+    "decision": "review",
+    "exerciseId": "builtin:band_internal_rotation",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band shoulder internal rotation",
+      "rotator cuff band internal rotation"
+    ],
+    "sourceAliases": [
+      "band shoulder internal rotation",
+      "rotator cuff band internal rotation"
+    ],
+    "sourceName": "Band Internal Rotation"
+  },
+  "band-lat-pulldown": {
+    "decision": "include",
+    "exerciseId": "builtin:band_lat_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "resistance band lat pulldown",
+      "kneeling band pulldown"
+    ],
+    "sourceAliases": [
+      "resistance band lat pulldown",
+      "kneeling band pulldown"
+    ],
+    "sourceName": "Band Lat Pulldown"
+  },
+  "band-lateral-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:band_lateral_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Lateral Raise"
+  },
+  "band-lateral-walk": {
+    "decision": "review",
+    "exerciseId": "builtin:band_lateral_walk",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [
+      "monster walk"
+    ],
+    "sourceName": "Band Lateral Walk"
+  },
+  "band-leg-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:band_leg_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "seated resistance band knee extension"
+    ],
+    "sourceAliases": [
+      "seated resistance band knee extension"
+    ],
+    "sourceName": "Band Leg Extension"
+  },
+  "band-lying-leg-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:band_lying_leg_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band hamstring curl",
+      "band prone leg curl"
+    ],
+    "sourceAliases": [
+      "band hamstring curl",
+      "band prone leg curl"
+    ],
+    "sourceName": "Band Lying Leg Curl"
+  },
+  "band-overhead-press": {
+    "decision": "include",
+    "exerciseId": "builtin:band_overhead_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Overhead Press"
+  },
+  "band-overhead-triceps-extension": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "overhead-triceps-extension",
+    "proposedSplitId": "builtin:band_overhead_triceps_extension",
+    "sourceName": "Band Overhead Triceps Extension"
+  },
+  "band-pallof-press": {
+    "decision": "review",
+    "exerciseId": "builtin:band_pallof_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "resistance band pallof press",
+      "band anti-rotation press"
+    ],
+    "sourceAliases": [
+      "resistance band pallof press",
+      "band anti-rotation press"
+    ],
+    "sourceName": "Band Pallof Press"
+  },
+  "band-pull-apart": {
+    "decision": "include",
+    "exerciseId": "builtin:band_pull_apart",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band-pull-aparts",
+      "Band Pull Aparts"
+    ],
+    "sourceAliases": [
+      "band-pull-aparts"
+    ],
+    "sourceName": "Band Pull-Apart"
+  },
+  "band-pull-aparts": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:band_pull_apart",
+    "parentSourceId": "band-pull-apart",
+    "proposedSplitId": null,
+    "sourceName": "Band Pull Aparts"
+  },
+  "band-row": {
+    "decision": "include",
+    "exerciseId": "builtin:band_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "band row"
+    ],
+    "sourceAliases": [
+      "band row"
+    ],
+    "sourceName": "Resistance Band Row"
+  },
+  "band-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:band_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Squat"
+  },
+  "band-tricep-pushdown": {
+    "decision": "include",
+    "exerciseId": "builtin:band_tricep_pushdown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Band Tricep Pushdown"
+  },
+  "banded-glute-bridge": {
+    "decision": "include",
+    "exerciseId": "builtin:banded_glute_bridge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Banded Glute Bridge"
+  },
+  "barbell-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bb curl",
+      "standing barbell curl"
+    ],
+    "sourceAliases": [
+      "bb curl",
+      "standing barbell curl"
+    ],
+    "sourceName": "Barbell Curl"
+  },
+  "barbell-floor-press": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_floor_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Barbell Floor Press"
+  },
+  "barbell-glute-bridge": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_glute_bridge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Barbell Glute Bridge"
+  },
+  "barbell-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Barbell Lunge"
+  },
+  "barbell-pullover": {
+    "decision": "review",
+    "exerciseId": "builtin:barbell_pullover",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Barbell Pullover"
+  },
+  "barbell-reverse-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_reverse_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Barbell Reverse Lunge"
+  },
+  "barbell-rollout": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "ab-wheel-rollout",
+    "proposedSplitId": "builtin:barbell_rollout",
+    "sourceName": "Barbell Rollout"
+  },
+  "barbell-split-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_split_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "split squat"
+    ],
+    "sourceAliases": [
+      "split squat"
+    ],
+    "sourceName": "Barbell Split Squat"
+  },
+  "barbell-step-up": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_step_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "barbell step up onto box"
+    ],
+    "sourceAliases": [
+      "barbell step up onto box"
+    ],
+    "sourceName": "Barbell Step-Up"
+  },
+  "battle-rope-alternating-waves": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "battle-rope-double-waves",
+    "proposedSplitId": null,
+    "sourceName": "Battle Rope Alternating Waves"
+  },
+  "battle-rope-double-waves": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "two-arm rope waves",
+      "double rope waves"
+    ],
+    "sourceAliases": [
+      "two-arm rope waves",
+      "double rope waves",
+      "battle rope alternating waves"
+    ],
+    "sourceName": "Battle Rope Double Waves"
+  },
+  "bear-crawl": {
+    "decision": "review",
+    "exerciseId": "builtin:bear_crawl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Bear Crawl"
+  },
+  "bear-plank": {
+    "decision": "include",
+    "exerciseId": "builtin:bear_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bear hover",
+      "quadruped hover"
+    ],
+    "sourceAliases": [
+      "bear hover",
+      "quadruped hover"
+    ],
+    "sourceName": "Bear Plank"
+  },
+  "belt-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:belt_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "machine belt squat",
+      "hip belt squat"
+    ],
+    "sourceAliases": [
+      "machine belt squat",
+      "hip belt squat"
+    ],
+    "sourceName": "Belt Squat"
+  },
+  "bench-dip": {
+    "decision": "review",
+    "exerciseId": "builtin:bench_dip",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "tricep dip on bench"
+    ],
+    "sourceAliases": [
+      "tricep dip on bench"
+    ],
+    "sourceName": "Bench Dip"
+  },
+  "bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:barbell_bench_press",
+    "searchAliasesAr": [
+      "بنش برس بالبار",
+      "بنش مستوٍ"
+    ],
+    "searchAliasesEn": [
+      "flat bench press"
+    ],
+    "sourceAliases": [
+      "flat bench press"
+    ],
+    "sourceName": "Barbell Bench Press"
+  },
+  "bent-over-row": {
+    "decision": "include",
+    "exerciseId": "builtin:bent_over_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "barbell row",
+      "bb row"
+    ],
+    "sourceAliases": [
+      "barbell row",
+      "bb row"
+    ],
+    "sourceName": "Bent-Over Row"
+  },
+  "biceps-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:biceps_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "dumbbell curl",
+      "dumbbell bicep curl"
+    ],
+    "sourceAliases": [
+      "dumbbell curl",
+      "dumbbell bicep curl"
+    ],
+    "sourceName": "Biceps Curl"
+  },
+  "bicycle-crunch": {
+    "decision": "include",
+    "exerciseId": "builtin:bicycle_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Bicycle Crunch"
+  },
+  "bird-dog": {
+    "decision": "review",
+    "exerciseId": "builtin:bird_dog",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Bird Dog"
+  },
+  "bodyweight-good-mornings": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Bodyweight Good Mornings"
+  },
+  "bodyweight-hip-thrust": {
+    "decision": "include",
+    "exerciseId": "builtin:bodyweight_hip_thrust",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bench-supported hip thrust",
+      "unweighted hip thrust"
+    ],
+    "sourceAliases": [
+      "bench-supported hip thrust",
+      "unweighted hip thrust"
+    ],
+    "sourceName": "Bodyweight Hip Thrust"
+  },
+  "bodyweight-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:bodyweight_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "air squat",
+      "bodyweight-squats",
+      "Bodyweight Squats"
+    ],
+    "sourceAliases": [
+      "air squat",
+      "bodyweight-squats"
+    ],
+    "sourceName": "Bodyweight Squat"
+  },
+  "bodyweight-squats": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:bodyweight_squat",
+    "parentSourceId": "bodyweight-squat",
+    "proposedSplitId": null,
+    "sourceName": "Bodyweight Squats"
+  },
+  "box-jump": {
+    "decision": "review",
+    "exerciseId": "builtin:box_jump",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Box Jump"
+  },
+  "box-squat": {
+    "decision": "review",
+    "exerciseId": "builtin:box_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "squat to bench",
+      "chair squat"
+    ],
+    "sourceAliases": [
+      "squat to bench",
+      "chair squat"
+    ],
+    "sourceName": "Box Squat"
+  },
+  "broad-jump": {
+    "decision": "review",
+    "exerciseId": "builtin:broad_jump",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing long jump"
+    ],
+    "sourceAliases": [
+      "standing long jump"
+    ],
+    "sourceName": "Broad Jump"
+  },
+  "bulgarian-split-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:bulgarian_split_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "rear-foot-elevated split squat"
+    ],
+    "sourceAliases": [
+      "rear-foot-elevated split squat"
+    ],
+    "sourceName": "Bulgarian Split Squat"
+  },
+  "burpees": {
+    "decision": "review",
+    "exerciseId": "builtin:burpees",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Burpee"
+  },
+  "butt-kicks": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Butt Kicks"
+  },
+  "butterfly-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Butterfly Stretch"
+  },
+  "cable-crossover": {
+    "decision": "review",
+    "exerciseId": "builtin:cable_crossover",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [
+      "cable fly"
+    ],
+    "sourceName": "Cable Crossover"
+  },
+  "cable-crunch": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Crunch"
+  },
+  "cable-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Curl"
+  },
+  "cable-external-rotation": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_external_rotation",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "cable shoulder external rotation",
+      "rotator cuff cable external rotation"
+    ],
+    "sourceAliases": [
+      "cable shoulder external rotation",
+      "rotator cuff cable external rotation"
+    ],
+    "sourceName": "Cable External Rotation"
+  },
+  "cable-fly": {
+    "action": "compare_alias",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "cable-crossover",
+    "proposedSplitId": null,
+    "sourceName": "Cable Fly"
+  },
+  "cable-fly-high-to-low": {
+    "decision": "review",
+    "exerciseId": "builtin:cable_fly_high_to_low",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Fly High To Low"
+  },
+  "cable-fly-low-to-high": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_fly_low_to_high",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Fly Low To High"
+  },
+  "cable-front-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_front_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Front Raise"
+  },
+  "cable-internal-rotation": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_internal_rotation",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "cable shoulder internal rotation",
+      "rotator cuff cable internal rotation"
+    ],
+    "sourceAliases": [
+      "cable shoulder internal rotation",
+      "rotator cuff cable internal rotation"
+    ],
+    "sourceName": "Cable Internal Rotation"
+  },
+  "cable-kickback": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_kickback",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Glute Kickback"
+  },
+  "cable-lateral-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_lateral_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Lateral Raise"
+  },
+  "cable-lying-leg-curl": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "leg-curl",
+    "proposedSplitId": "builtin:cable_lying_leg_curl",
+    "sourceName": "Cable Lying Leg Curl"
+  },
+  "cable-overhead-triceps-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_overhead_triceps_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Overhead Triceps Extension"
+  },
+  "cable-pull-through": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_pull_through",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Pull-Through"
+  },
+  "cable-reverse-curl": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "reverse-curl",
+    "proposedSplitId": "builtin:cable_reverse_curl",
+    "sourceName": "Cable Reverse Curl"
+  },
+  "cable-shrug": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_shrug",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Shrug"
+  },
+  "cable-triceps-kickback": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_triceps_kickback",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Triceps Kickback"
+  },
+  "cable-upright-row": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_upright_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cable Upright Row"
+  },
+  "cable-woodchopper": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_woodchopper",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "woodchop"
+    ],
+    "sourceAliases": [
+      "woodchop"
+    ],
+    "sourceName": "Cable Woodchopper"
+  },
+  "cable-y-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:cable_y_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "cable Y raise",
+      "low pulley Y raise"
+    ],
+    "sourceAliases": [
+      "cable Y raise",
+      "low pulley Y raise"
+    ],
+    "sourceName": "Cable Y-Raise"
+  },
+  "calf-raises": {
+    "decision": "review",
+    "exerciseId": "builtin:calf_raises",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing calf raise"
+    ],
+    "sourceAliases": [
+      "standing calf raise"
+    ],
+    "sourceName": "Calf Raises"
+  },
+  "captains-chair-knee-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:captains_chair_knee_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "vertical knee raise",
+      "captains chair",
+      "roman chair knee raise",
+      "VKR"
+    ],
+    "sourceAliases": [
+      "vertical knee raise",
+      "captains chair",
+      "roman chair knee raise",
+      "VKR"
+    ],
+    "sourceName": "Captain's Chair Knee Raise"
+  },
+  "cat-cow": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cat-Cow"
+  },
+  "chest-press-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:chest_press_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "chest press"
+    ],
+    "sourceAliases": [
+      "chest press"
+    ],
+    "sourceName": "Machine Chest Press"
+  },
+  "chest-supported-dumbbell-row": {
+    "decision": "include",
+    "exerciseId": "builtin:chest_supported_dumbbell_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Chest-Supported Dumbbell Row"
+  },
+  "chest-supported-t-bar-row": {
+    "decision": "include",
+    "exerciseId": "builtin:chest_supported_t_bar_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "lever T-bar row",
+      "chest-supported lever row"
+    ],
+    "sourceAliases": [
+      "lever T-bar row",
+      "chest-supported lever row"
+    ],
+    "sourceName": "Chest-Supported T-Bar Row"
+  },
+  "childs-pose": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Child's Pose"
+  },
+  "chin-up": {
+    "decision": "include",
+    "exerciseId": "builtin:chin_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "chinup"
+    ],
+    "sourceAliases": [
+      "chinup"
+    ],
+    "sourceName": "Chin-Up"
+  },
+  "clamshell": {
+    "action": "merge",
+    "decision": "review",
+    "exerciseId": "builtin:clamshells",
+    "parentSourceId": "clamshells",
+    "proposedSplitId": null,
+    "sourceName": "Clamshell"
+  },
+  "clamshells": {
+    "decision": "review",
+    "exerciseId": "builtin:clamshells",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "clamshell",
+      "clam"
+    ],
+    "sourceAliases": [
+      "clamshell",
+      "clam"
+    ],
+    "sourceName": "Clamshells"
+  },
+  "clap-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:clap_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "plyometric push-up"
+    ],
+    "sourceAliases": [
+      "plyometric push-up"
+    ],
+    "sourceName": "Clap Push-Up"
+  },
+  "close-grip-bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:close_grip_bench_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Close-Grip Bench Press"
+  },
+  "close-grip-lat-pulldown": {
+    "decision": "include",
+    "exerciseId": "builtin:close_grip_lat_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "v-bar pulldown"
+    ],
+    "sourceAliases": [
+      "v-bar pulldown"
+    ],
+    "sourceName": "Close-Grip Lat Pulldown"
+  },
+  "cobra-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cobra Stretch"
+  },
+  "concentration-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:concentration_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Concentration Curl"
+  },
+  "copenhagen-plank": {
+    "decision": "review",
+    "exerciseId": "builtin:copenhagen_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Copenhagen Plank"
+  },
+  "cossack-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:cossack_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cossack Squat"
+  },
+  "crab-walk": {
+    "decision": "review",
+    "exerciseId": "builtin:crab_walk",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Crab Walk"
+  },
+  "cross-body-hammer-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:cross_body_hammer_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cross-Body Hammer Curl"
+  },
+  "cross-body-shoulder-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Cross-Body Shoulder Stretch"
+  },
+  "crunches": {
+    "decision": "include",
+    "exerciseId": "builtin:crunches",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Crunch"
+  },
+  "curtsy-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:curtsy_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Curtsy Lunge"
+  },
+  "dand": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:hindu_push_up",
+    "parentSourceId": "hindu-push-up",
+    "proposedSplitId": null,
+    "sourceName": "Dand"
+  },
+  "dead-bug": {
+    "decision": "include",
+    "exerciseId": "builtin:dead_bug",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dead Bug"
+  },
+  "dead-hang": {
+    "decision": "include",
+    "exerciseId": "builtin:dead_hang",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dead Hang"
+  },
+  "deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "conventional deadlift"
+    ],
+    "sourceAliases": [
+      "conventional deadlift"
+    ],
+    "sourceName": "Deadlift"
+  },
+  "decline-bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:decline_bench_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Decline Bench Press"
+  },
+  "decline-crunch": {
+    "decision": "review",
+    "exerciseId": "builtin:decline_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Decline Crunch"
+  },
+  "decline-push-up": {
+    "decision": "review",
+    "exerciseId": "builtin:decline_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "feet-elevated push-up"
+    ],
+    "sourceAliases": [
+      "feet-elevated push-up"
+    ],
+    "sourceName": "Decline Push-Up"
+  },
+  "decline-sit-up": {
+    "decision": "review",
+    "exerciseId": "builtin:decline_sit_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Decline Sit Up"
+  },
+  "deficit-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:deficit_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Deficit Push Up"
+  },
+  "diamond-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:diamond_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "close-grip push-up"
+    ],
+    "sourceAliases": [
+      "close-grip push-up"
+    ],
+    "sourceName": "Diamond Push-Up"
+  },
+  "dips": {
+    "decision": "review",
+    "exerciseId": "builtin:dips",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "triceps dips"
+    ],
+    "sourceAliases": [
+      "triceps dips"
+    ],
+    "sourceName": "Dips"
+  },
+  "donkey-kick": {
+    "action": "merge",
+    "decision": "review",
+    "exerciseId": "builtin:donkey_kicks",
+    "parentSourceId": "donkey-kicks",
+    "proposedSplitId": null,
+    "sourceName": "Donkey Kick"
+  },
+  "donkey-kicks": {
+    "decision": "review",
+    "exerciseId": "builtin:donkey_kicks",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "donkey kick",
+      "quadruped hip extension"
+    ],
+    "sourceAliases": [
+      "donkey kick",
+      "quadruped hip extension"
+    ],
+    "sourceName": "Donkey Kicks"
+  },
+  "doorway-chest-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Chest Stretch on Post"
+  },
+  "doorway-row": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "door frame row",
+      "doorframe row"
+    ],
+    "sourceAliases": [
+      "door frame row",
+      "doorframe row"
+    ],
+    "sourceName": "Doorway Row"
+  },
+  "downward-dog": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Downward Dog"
+  },
+  "dragon-flag": {
+    "decision": "review",
+    "exerciseId": "builtin:dragon_flag",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dragon Flag"
+  },
+  "dumbbell-bench-press": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_chest_press",
+    "parentSourceId": "dumbbell-chest-press",
+    "proposedSplitId": null,
+    "sourceName": "Dumbbell Bench Press"
+  },
+  "dumbbell-calf-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_calf_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Calf Raise"
+  },
+  "dumbbell-chest-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_chest_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "db press",
+      "dumbbell bench press"
+    ],
+    "sourceAliases": [
+      "db press",
+      "dumbbell bench press"
+    ],
+    "sourceName": "Dumbbell Chest Press"
+  },
+  "dumbbell-curl": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:biceps_curl",
+    "parentSourceId": "biceps-curl",
+    "proposedSplitId": null,
+    "sourceName": "Dumbbell Curl"
+  },
+  "dumbbell-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Deadlift"
+  },
+  "dumbbell-decline-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_decline_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Decline Press"
+  },
+  "dumbbell-floor-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_floor_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Floor Press"
+  },
+  "dumbbell-fly": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_fly",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "dumbbell chest fly",
+      "dumbbell flyes"
+    ],
+    "sourceAliases": [
+      "dumbbell chest fly",
+      "dumbbell flyes"
+    ],
+    "sourceName": "Dumbbell Fly"
+  },
+  "dumbbell-front-rack-carry": {
+    "decision": "review",
+    "exerciseId": "builtin:dumbbell_front_rack_carry",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "double dumbbell rack carry"
+    ],
+    "sourceAliases": [
+      "double dumbbell rack carry"
+    ],
+    "sourceName": "Dumbbell Front Rack Carry"
+  },
+  "dumbbell-hip-thrust": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_hip_thrust",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Hip Thrust"
+  },
+  "dumbbell-kickback": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_kickback",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "dumbbell kickback"
+    ],
+    "sourceAliases": [
+      "dumbbell kickback"
+    ],
+    "sourceName": "Triceps Kickback"
+  },
+  "dumbbell-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "weighted lunge"
+    ],
+    "sourceAliases": [
+      "weighted lunge",
+      "walking lunge"
+    ],
+    "sourceName": "Dumbbell Lunge"
+  },
+  "dumbbell-preacher-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_preacher_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Preacher Curl"
+  },
+  "dumbbell-pullover": {
+    "decision": "review",
+    "exerciseId": "builtin:dumbbell_pullover",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Pullover"
+  },
+  "dumbbell-push-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_push_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "DB push press"
+    ],
+    "sourceAliases": [
+      "DB push press"
+    ],
+    "sourceName": "Dumbbell Push Press"
+  },
+  "dumbbell-reverse-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_reverse_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Reverse Lunge"
+  },
+  "dumbbell-reverse-wrist-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_reverse_wrist_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "DB wrist extension"
+    ],
+    "sourceAliases": [
+      "DB wrist extension"
+    ],
+    "sourceName": "Dumbbell Reverse Wrist Curl"
+  },
+  "dumbbell-romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_romanian_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "db rdl"
+    ],
+    "sourceAliases": [
+      "db rdl"
+    ],
+    "sourceName": "Dumbbell Romanian Deadlift"
+  },
+  "dumbbell-row": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "single-arm row",
+      "one-arm row"
+    ],
+    "sourceAliases": [
+      "single-arm row",
+      "one-arm row"
+    ],
+    "sourceName": "Dumbbell Row"
+  },
+  "dumbbell-scaption": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_scaption",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "scaption raise",
+      "DB scaption"
+    ],
+    "sourceAliases": [
+      "scaption raise",
+      "DB scaption"
+    ],
+    "sourceName": "Dumbbell Scaption"
+  },
+  "dumbbell-shoulder-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_shoulder_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "seated dumbbell press",
+      "db shoulder press"
+    ],
+    "sourceAliases": [
+      "seated dumbbell press",
+      "db shoulder press"
+    ],
+    "sourceName": "Dumbbell Shoulder Press"
+  },
+  "dumbbell-shrug": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_shrug",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Shrug"
+  },
+  "dumbbell-side-bend": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_side_bend",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Side Bend"
+  },
+  "dumbbell-skull-crusher": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_skull_crusher",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Skull Crusher"
+  },
+  "dumbbell-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Squat"
+  },
+  "dumbbell-squeeze-press": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_squeeze_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "hex press",
+      "crush press"
+    ],
+    "sourceAliases": [
+      "hex press",
+      "crush press"
+    ],
+    "sourceName": "Dumbbell Squeeze Press"
+  },
+  "dumbbell-step-up": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_step_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Step Up"
+  },
+  "dumbbell-thruster": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_thruster",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "DB squat to press"
+    ],
+    "sourceAliases": [
+      "DB squat to press"
+    ],
+    "sourceName": "Dumbbell Thruster"
+  },
+  "dumbbell-upright-row": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_upright_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Dumbbell Upright Row"
+  },
+  "dumbbell-wrist-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:dumbbell_wrist_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "seated DB wrist curl"
+    ],
+    "sourceAliases": [
+      "seated DB wrist curl"
+    ],
+    "sourceName": "Dumbbell Wrist Curl"
+  },
+  "elliptical": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "elliptical trainer",
+      "cross trainer",
+      "elliptical machine"
+    ],
+    "sourceAliases": [
+      "elliptical trainer",
+      "cross trainer",
+      "elliptical machine"
+    ],
+    "sourceName": "Elliptical"
+  },
+  "exercise-bike": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "stationary-bike",
+    "proposedSplitId": null,
+    "sourceName": "Exercise Bike"
+  },
+  "ez-bar-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:ez_bar_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "EZ-Bar Curl"
+  },
+  "face-pulls": {
+    "decision": "include",
+    "exerciseId": "builtin:face_pulls",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Face Pull"
+  },
+  "farmers-walk": {
+    "decision": "review",
+    "exerciseId": "builtin:farmers_walk",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "farmer carry"
+    ],
+    "sourceAliases": [
+      "farmer carry"
+    ],
+    "sourceName": "Farmer's Walk"
+  },
+  "feet-elevated-inverted-row": {
+    "decision": "review",
+    "exerciseId": "builtin:feet_elevated_inverted_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Feet Elevated Inverted Row"
+  },
+  "figure-four-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Figure-Four Stretch"
+  },
+  "fire-hydrant": {
+    "action": "merge",
+    "decision": "review",
+    "exerciseId": "builtin:fire_hydrants",
+    "parentSourceId": "fire-hydrants",
+    "proposedSplitId": null,
+    "sourceName": "Fire Hydrant"
+  },
+  "fire-hydrants": {
+    "decision": "review",
+    "exerciseId": "builtin:fire_hydrants",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "fire hydrant",
+      "quadruped hip abduction"
+    ],
+    "sourceAliases": [
+      "fire hydrant",
+      "quadruped hip abduction"
+    ],
+    "sourceName": "Fire Hydrants"
+  },
+  "flat-bench-press": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:barbell_bench_press",
+    "parentSourceId": "bench-press",
+    "proposedSplitId": null,
+    "sourceName": "Flat Bench Press"
+  },
+  "flutter-kicks": {
+    "decision": "include",
+    "exerciseId": "builtin:flutter_kicks",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [
+      "scissor kicks"
+    ],
+    "sourceName": "Flutter Kick"
+  },
+  "foam-rolling-quads": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Foam Rolling — Quads"
+  },
+  "foam-rolling-upper-back": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Foam Rolling — Upper Back"
+  },
+  "frog-pumps": {
+    "decision": "include",
+    "exerciseId": "builtin:frog_pumps",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "frog pump",
+      "frog glute bridge"
+    ],
+    "sourceAliases": [
+      "frog pump",
+      "frog glute bridge"
+    ],
+    "sourceName": "Frog Pumps"
+  },
+  "front-raises": {
+    "decision": "include",
+    "exerciseId": "builtin:front_raises",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Front Raise"
+  },
+  "front-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:front_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Front Squat"
+  },
+  "glute-bridge": {
+    "decision": "include",
+    "exerciseId": "builtin:glute_bridge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "glute-bridges",
+      "Glute Bridges"
+    ],
+    "sourceAliases": [
+      "glute-bridges"
+    ],
+    "sourceName": "Glute Bridge"
+  },
+  "glute-bridge-march": {
+    "decision": "review",
+    "exerciseId": "builtin:glute_bridge_march",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "marching glute bridge",
+      "bridge march"
+    ],
+    "sourceAliases": [
+      "marching glute bridge",
+      "bridge march"
+    ],
+    "sourceName": "Glute Bridge March"
+  },
+  "glute-bridges": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:glute_bridge",
+    "parentSourceId": "glute-bridge",
+    "proposedSplitId": null,
+    "sourceName": "Glute Bridges"
+  },
+  "glute-ham-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:glute_ham_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "GHR",
+      "glute ham developer raise",
+      "GHD raise"
+    ],
+    "sourceAliases": [
+      "GHR",
+      "glute ham developer raise",
+      "GHD raise"
+    ],
+    "sourceName": "Glute-Ham Raise"
+  },
+  "glute-squeeze": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Standing Glute Squeezes"
+  },
+  "goblet-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:goblet_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Goblet Squat"
+  },
+  "good-morning": {
+    "decision": "include",
+    "exerciseId": "builtin:good_morning",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Good Morning"
+  },
+  "hack-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:hack_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Hack Squat"
+  },
+  "hammer-curls": {
+    "decision": "include",
+    "exerciseId": "builtin:hammer_curls",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Hammer Curl"
+  },
+  "hamstring-curl": {
+    "action": "compare_alias",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "leg-curl",
+    "proposedSplitId": null,
+    "sourceName": "Hamstring Curl"
+  },
+  "hamstring-walkout": {
+    "decision": "include",
+    "exerciseId": "builtin:hamstring_walkout",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bridge walkout",
+      "glute bridge heel walkout"
+    ],
+    "sourceAliases": [
+      "bridge walkout",
+      "glute bridge heel walkout"
+    ],
+    "sourceName": "Hamstring Walkout"
+  },
+  "handstand-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:handstand_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "wall handstand push-up"
+    ],
+    "sourceAliases": [
+      "wall handstand push-up"
+    ],
+    "sourceName": "Handstand Push-Up"
+  },
+  "hang-clean": {
+    "decision": "include",
+    "exerciseId": "builtin:hang_clean",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Hang Clean"
+  },
+  "hanging-knee-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:hanging_knee_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Hanging Knee Raise"
+  },
+  "hanging-leg-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:hanging_leg_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Hanging Leg Raise"
+  },
+  "heel-taps": {
+    "decision": "include",
+    "exerciseId": "builtin:heel_taps",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Heel Taps"
+  },
+  "high-knees": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [
+      "spot jogging"
+    ],
+    "sourceName": "High Knees"
+  },
+  "hindu-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:hindu_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "dand"
+    ],
+    "sourceAliases": [
+      "dand"
+    ],
+    "sourceName": "Hindu Push-Up"
+  },
+  "hindu-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:hindu_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "baithak",
+      "baithaks",
+      "dand baithak squat"
+    ],
+    "sourceAliases": [
+      "baithak",
+      "baithaks",
+      "dand baithak squat"
+    ],
+    "sourceName": "Hindu Squat"
+  },
+  "hip-abduction-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:hip_abduction_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "abductor machine"
+    ],
+    "sourceAliases": [
+      "abductor machine"
+    ],
+    "sourceName": "Hip Abduction"
+  },
+  "hip-adduction-machine": {
+    "decision": "review",
+    "exerciseId": "builtin:hip_adduction_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "adductor machine"
+    ],
+    "sourceAliases": [
+      "adductor machine"
+    ],
+    "sourceName": "Hip Adduction"
+  },
+  "hip-thrust-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:hip_thrust_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "glute drive machine",
+      "machine hip thrust"
+    ],
+    "sourceAliases": [
+      "glute drive machine",
+      "machine hip thrust"
+    ],
+    "sourceName": "Hip Thrust Machine"
+  },
+  "hip-thrusts": {
+    "decision": "include",
+    "exerciseId": "builtin:hip_thrusts",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "barbell hip thrust"
+    ],
+    "sourceAliases": [
+      "barbell hip thrust"
+    ],
+    "sourceName": "Hip Thrust"
+  },
+  "hollow-body-hold": {
+    "decision": "include",
+    "exerciseId": "builtin:hollow_body_hold",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "hollow hold"
+    ],
+    "sourceAliases": [
+      "hollow hold"
+    ],
+    "sourceName": "Hollow Body Hold"
+  },
+  "hollow-body-rock": {
+    "decision": "review",
+    "exerciseId": "builtin:hollow_body_rock",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "hollow rock",
+      "hollow hold rock"
+    ],
+    "sourceAliases": [
+      "hollow rock",
+      "hollow hold rock"
+    ],
+    "sourceName": "Hollow Body Rock"
+  },
+  "horizontal-cable-twist": {
+    "decision": "review",
+    "exerciseId": "builtin:horizontal_cable_twist",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Horizontal Cable Twist"
+  },
+  "hyperextension": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:back_extensions",
+    "parentSourceId": "back-extensions",
+    "proposedSplitId": null,
+    "sourceName": "Hyperextension"
+  },
+  "inchworm": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Inchworm"
+  },
+  "incline-bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:incline_bench_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "incline press"
+    ],
+    "sourceAliases": [
+      "incline press"
+    ],
+    "sourceName": "Incline Bench Press"
+  },
+  "incline-dumbbell-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:incline_dumbbell_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Incline Dumbbell Curl"
+  },
+  "incline-dumbbell-fly": {
+    "decision": "include",
+    "exerciseId": "builtin:incline_dumbbell_fly",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Incline Dumbbell Fly"
+  },
+  "incline-dumbbell-press": {
+    "decision": "include",
+    "exerciseId": "builtin:incline_dumbbell_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "incline db press"
+    ],
+    "sourceAliases": [
+      "incline db press"
+    ],
+    "sourceName": "Incline Dumbbell Press"
+  },
+  "incline-push-up": {
+    "decision": "review",
+    "exerciseId": "builtin:incline_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "hands-elevated push-up"
+    ],
+    "sourceAliases": [
+      "hands-elevated push-up"
+    ],
+    "sourceName": "Incline Push-Up"
+  },
+  "inverted-row": {
+    "decision": "review",
+    "exerciseId": "builtin:inverted_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "australian pull-up",
+      "bodyweight row"
+    ],
+    "sourceAliases": [
+      "australian pull-up",
+      "bodyweight row"
+    ],
+    "sourceName": "Inverted Row"
+  },
+  "jackknife-sit-up": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:v_up",
+    "parentSourceId": "v-up",
+    "proposedSplitId": null,
+    "sourceName": "Jackknife Sit-Up"
+  },
+  "jump-lunge": {
+    "decision": "review",
+    "exerciseId": "builtin:jump_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "split jump"
+    ],
+    "sourceAliases": [
+      "split jump"
+    ],
+    "sourceName": "Jump Lunge"
+  },
+  "jump-rope": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "skipping rope",
+      "jump rope basic bounce"
+    ],
+    "sourceAliases": [
+      "skipping",
+      "skipping rope",
+      "jump rope basic bounce"
+    ],
+    "sourceName": "Jump Rope"
+  },
+  "jump-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:jump_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "squat jump"
+    ],
+    "sourceAliases": [
+      "squat jump"
+    ],
+    "sourceName": "Jump Squat"
+  },
+  "jumping-jacks": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Jumping Jack"
+  },
+  "kettlebell-clean": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_clean",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb clean"
+    ],
+    "sourceAliases": [
+      "kb clean"
+    ],
+    "sourceName": "Kettlebell Clean"
+  },
+  "kettlebell-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb deadlift"
+    ],
+    "sourceAliases": [
+      "kb deadlift"
+    ],
+    "sourceName": "Kettlebell Deadlift"
+  },
+  "kettlebell-front-rack-carry": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "dumbbell-front-rack-carry",
+    "proposedSplitId": "builtin:kettlebell_front_rack_carry",
+    "sourceName": "Kettlebell Front Rack Carry"
+  },
+  "kettlebell-goblet-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_goblet_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kettlebell Goblet Lunge"
+  },
+  "kettlebell-goblet-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_goblet_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kettlebell Goblet Squat"
+  },
+  "kettlebell-press": {
+    "decision": "review",
+    "exerciseId": "builtin:kettlebell_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb press"
+    ],
+    "sourceAliases": [
+      "kb press"
+    ],
+    "sourceName": "Kettlebell Press"
+  },
+  "kettlebell-romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_romanian_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kettlebell Romanian Deadlift"
+  },
+  "kettlebell-row": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kettlebell Row"
+  },
+  "kettlebell-snatch": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_snatch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb snatch"
+    ],
+    "sourceAliases": [
+      "kb snatch"
+    ],
+    "sourceName": "Kettlebell Snatch"
+  },
+  "kettlebell-sumo-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_sumo_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kettlebell Sumo Deadlift"
+  },
+  "kettlebell-swing": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_swing",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb swing"
+    ],
+    "sourceAliases": [
+      "kb swing"
+    ],
+    "sourceName": "Kettlebell Swing"
+  },
+  "kettlebell-windmill": {
+    "decision": "include",
+    "exerciseId": "builtin:kettlebell_windmill",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kb windmill",
+      "windmill"
+    ],
+    "sourceAliases": [
+      "kb windmill",
+      "windmill"
+    ],
+    "sourceName": "Kettlebell Windmill"
+  },
+  "knee-plank": {
+    "decision": "include",
+    "exerciseId": "builtin:knee_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "modified forearm plank",
+      "kneeling forearm plank"
+    ],
+    "sourceAliases": [
+      "modified forearm plank",
+      "kneeling forearm plank"
+    ],
+    "sourceName": "Knee Plank"
+  },
+  "knee-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:knee_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "kneeling push-up"
+    ],
+    "sourceAliases": [
+      "kneeling push-up"
+    ],
+    "sourceName": "Knee Push-Up"
+  },
+  "knee-side-plank": {
+    "decision": "include",
+    "exerciseId": "builtin:knee_side_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "modified side plank",
+      "bent-knee side plank"
+    ],
+    "sourceAliases": [
+      "modified side plank",
+      "bent-knee side plank"
+    ],
+    "sourceName": "Knee Side Plank"
+  },
+  "kneeling-hip-flexor-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Kneeling Hip Flexor Stretch"
+  },
+  "knees-to-chest": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Knees-to-Chest Stretch"
+  },
+  "l-sit": {
+    "decision": "review",
+    "exerciseId": "builtin:l_sit",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "L-Sit"
+  },
+  "landmine-press": {
+    "decision": "include",
+    "exerciseId": "builtin:landmine_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Landmine Press"
+  },
+  "landmine-romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:landmine_romanian_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "landmine RDL"
+    ],
+    "sourceAliases": [
+      "landmine RDL"
+    ],
+    "sourceName": "Landmine Romanian Deadlift"
+  },
+  "landmine-rotation": {
+    "decision": "include",
+    "exerciseId": "builtin:landmine_rotation",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "landmine twist",
+      "landmine rainbow"
+    ],
+    "sourceAliases": [
+      "landmine twist",
+      "landmine rainbow"
+    ],
+    "sourceName": "Landmine Rotation"
+  },
+  "landmine-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:landmine_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Landmine Squat"
+  },
+  "lat-pulldown": {
+    "decision": "include",
+    "exerciseId": "builtin:lat_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "pulldown"
+    ],
+    "sourceAliases": [
+      "pulldown",
+      "wide-grip lat pulldown"
+    ],
+    "sourceName": "Lat Pulldown"
+  },
+  "lateral-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:lateral_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "side lunge"
+    ],
+    "sourceAliases": [
+      "side lunge"
+    ],
+    "sourceName": "Lateral Lunge"
+  },
+  "lateral-neck-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:lateral_neck_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Lateral Neck Raise"
+  },
+  "lateral-raises": {
+    "decision": "include",
+    "exerciseId": "builtin:lateral_raises",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "side raise",
+      "lat raise (deltoid)",
+      "side lateral raise"
+    ],
+    "sourceAliases": [
+      "side raise",
+      "lat raise (deltoid)",
+      "side lateral raise"
+    ],
+    "sourceName": "Lateral Raise"
+  },
+  "lateral-step-up": {
+    "decision": "review",
+    "exerciseId": "builtin:lateral_step_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "side step-up",
+      "lateral box step up"
+    ],
+    "sourceAliases": [
+      "side step-up",
+      "lateral box step up"
+    ],
+    "sourceName": "Lateral Step-Up"
+  },
+  "leg-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:leg_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "lying leg curl"
+    ],
+    "sourceAliases": [
+      "lying leg curl",
+      "hamstring curl"
+    ],
+    "sourceName": "Leg Curl"
+  },
+  "leg-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:leg_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Leg Extension"
+  },
+  "leg-press": {
+    "decision": "include",
+    "exerciseId": "builtin:leg_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Leg Press"
+  },
+  "leg-press-calf-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:leg_press_calf_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "calf press on leg press",
+      "toe press"
+    ],
+    "sourceAliases": [
+      "calf press on leg press",
+      "toe press"
+    ],
+    "sourceName": "Leg Press Calf Raise"
+  },
+  "leg-press-moving-plate": {
+    "decision": "review",
+    "exerciseId": "builtin:leg_press_moving_plate",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "horizontal leg press",
+      "selectorized leg press"
+    ],
+    "sourceAliases": [
+      "horizontal leg press",
+      "selectorized leg press"
+    ],
+    "sourceName": "Seated Leg Press (Moving Plate)"
+  },
+  "leg-raises": {
+    "decision": "include",
+    "exerciseId": "builtin:leg_raises",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "lying leg raise"
+    ],
+    "sourceAliases": [
+      "lying leg raise"
+    ],
+    "sourceName": "Leg Raise"
+  },
+  "leg-swings": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Leg Swings"
+  },
+  "lunge": {
+    "action": "compare_alias",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "reverse-lunge",
+    "proposedSplitId": null,
+    "sourceName": "Lunge"
+  },
+  "lying-leg-curl": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:leg_curl",
+    "parentSourceId": "leg-curl",
+    "proposedSplitId": null,
+    "sourceName": "Lying Leg Curl"
+  },
+  "lying-spinal-twist": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Lying Spinal Twist"
+  },
+  "lying-triceps-extension": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:skull_crushers",
+    "parentSourceId": "skull-crushers",
+    "proposedSplitId": null,
+    "sourceName": "Lying Triceps Extension"
+  },
+  "machine-abdominal-crunch": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_abdominal_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "ab crunch machine",
+      "machine crunch"
+    ],
+    "sourceAliases": [
+      "ab crunch machine",
+      "machine crunch"
+    ],
+    "sourceName": "Machine Abdominal Crunch"
+  },
+  "machine-fly": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:pec_deck",
+    "parentSourceId": "pec-deck",
+    "proposedSplitId": null,
+    "sourceName": "Machine Fly"
+  },
+  "machine-glute-kickback": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_glute_kickback",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "glute machine kickback",
+      "standing glute machine"
+    ],
+    "sourceAliases": [
+      "glute machine kickback",
+      "standing glute machine"
+    ],
+    "sourceName": "Machine Glute Kickback"
+  },
+  "machine-high-row": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_high_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "iso-lateral high row",
+      "plate-loaded high row"
+    ],
+    "sourceAliases": [
+      "iso-lateral high row",
+      "plate-loaded high row"
+    ],
+    "sourceName": "Machine High Row"
+  },
+  "machine-lateral-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_lateral_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Machine Lateral Raise"
+  },
+  "machine-preacher-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_preacher_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "machine biceps curl",
+      "bicep curl machine"
+    ],
+    "sourceAliases": [
+      "machine biceps curl",
+      "bicep curl machine"
+    ],
+    "sourceName": "Machine Preacher Curl"
+  },
+  "machine-pullover": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_pullover",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "pullover machine",
+      "overhead pullover machine"
+    ],
+    "sourceAliases": [
+      "pullover machine",
+      "overhead pullover machine"
+    ],
+    "sourceName": "Machine Pullover"
+  },
+  "machine-row": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "chest-supported row"
+    ],
+    "sourceAliases": [
+      "chest-supported row"
+    ],
+    "sourceName": "Seated Machine Row"
+  },
+  "machine-triceps-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:machine_triceps_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "triceps extension machine",
+      "seated tricep extension machine",
+      "tricep machine"
+    ],
+    "sourceAliases": [
+      "triceps extension machine",
+      "seated tricep extension machine",
+      "tricep machine"
+    ],
+    "sourceName": "Machine Triceps Extension"
+  },
+  "marching-in-place": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing-march"
+    ],
+    "sourceAliases": [
+      "standing-march"
+    ],
+    "sourceName": "March in Place"
+  },
+  "meadows-row": {
+    "decision": "include",
+    "exerciseId": "builtin:meadows_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Meadows Row"
+  },
+  "medicine-ball-chest-pass": {
+    "decision": "review",
+    "exerciseId": "builtin:medicine_ball_chest_pass",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "med ball chest pass",
+      "chest pass"
+    ],
+    "sourceAliases": [
+      "med ball chest pass",
+      "chest pass"
+    ],
+    "sourceName": "Medicine Ball Chest Pass"
+  },
+  "medicine-ball-slam": {
+    "decision": "review",
+    "exerciseId": "builtin:medicine_ball_slam",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "overhead ball slam",
+      "slam ball slam"
+    ],
+    "sourceAliases": [
+      "overhead ball slam",
+      "slam ball slam"
+    ],
+    "sourceName": "Medicine Ball Slam"
+  },
+  "military-press": {
+    "action": "compare_alias",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "overhead-press",
+    "proposedSplitId": null,
+    "sourceName": "Military Press"
+  },
+  "monster-walk": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "band-lateral-walk",
+    "proposedSplitId": "builtin:monster_walk",
+    "sourceName": "Monster Walk"
+  },
+  "mountain-climbers": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Mountain Climber"
+  },
+  "muscle-up": {
+    "decision": "include",
+    "exerciseId": "builtin:muscle_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Muscle-Up"
+  },
+  "neck-extension": {
+    "decision": "review",
+    "exerciseId": "builtin:neck_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Neck Extension"
+  },
+  "neck-flexion": {
+    "decision": "review",
+    "exerciseId": "builtin:neck_flexion",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Neck Flexion"
+  },
+  "neck-side-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Neck Side Stretch"
+  },
+  "negative-pull-up": {
+    "decision": "review",
+    "exerciseId": "builtin:negative_pull_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Negative Pull-Up"
+  },
+  "neutral-grip-pull-up": {
+    "decision": "include",
+    "exerciseId": "builtin:neutral_grip_pull_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Neutral Grip Pull Up"
+  },
+  "neutral-grip-seated-row": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "seated-cable-row",
+    "proposedSplitId": "builtin:neutral_grip_seated_row",
+    "sourceName": "Neutral-Grip Seated Row"
+  },
+  "ninety-ninety-hip-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "90/90 Hip Stretch"
+  },
+  "nordic-hamstring-curl": {
+    "decision": "review",
+    "exerciseId": "builtin:nordic_hamstring_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "nordic curl"
+    ],
+    "sourceAliases": [
+      "nordic curl"
+    ],
+    "sourceName": "Nordic Hamstring Curl"
+  },
+  "oblique-crunch": {
+    "decision": "include",
+    "exerciseId": "builtin:oblique_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "side crunch",
+      "twisted crunch",
+      "cross crunch on floor"
+    ],
+    "sourceAliases": [
+      "side crunch",
+      "twisted crunch",
+      "cross crunch on floor"
+    ],
+    "sourceName": "Oblique Crunch"
+  },
+  "overhead-carry": {
+    "decision": "review",
+    "exerciseId": "builtin:overhead_carry",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "single-arm overhead carry",
+      "waiter walk",
+      "overhead walk"
+    ],
+    "sourceAliases": [
+      "single-arm overhead carry",
+      "waiter walk",
+      "overhead walk"
+    ],
+    "sourceName": "Overhead Carry"
+  },
+  "overhead-lat-side-bend": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Overhead Lat Stretch"
+  },
+  "overhead-press": {
+    "decision": "include",
+    "exerciseId": "builtin:overhead_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "ohp",
+      "barbell shoulder press"
+    ],
+    "sourceAliases": [
+      "ohp",
+      "barbell shoulder press",
+      "military press"
+    ],
+    "sourceName": "Overhead Press"
+  },
+  "overhead-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:overhead_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Overhead Squat"
+  },
+  "overhead-triceps-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:overhead_triceps_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Overhead Triceps Extension"
+  },
+  "overhead-triceps-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Overhead Triceps Stretch"
+  },
+  "pallof-press": {
+    "decision": "review",
+    "exerciseId": "builtin:pallof_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Pallof Press"
+  },
+  "pec-deck": {
+    "decision": "include",
+    "exerciseId": "builtin:pec_deck",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "machine fly"
+    ],
+    "sourceAliases": [
+      "machine fly"
+    ],
+    "sourceName": "Pec Deck"
+  },
+  "pendlay-row": {
+    "decision": "include",
+    "exerciseId": "builtin:pendlay_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Pendlay Row"
+  },
+  "pendulum-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:pendulum_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "pendulum squat machine"
+    ],
+    "sourceAliases": [
+      "pendulum squat machine"
+    ],
+    "sourceName": "Pendulum Squat"
+  },
+  "pigeon-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Pigeon Stretch"
+  },
+  "pike-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:pike_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Pike Push-Up"
+  },
+  "pistol-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:pistol_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "single-leg squat"
+    ],
+    "sourceAliases": [
+      "single-leg squat"
+    ],
+    "sourceName": "Pistol Squat"
+  },
+  "plank": {
+    "decision": "include",
+    "exerciseId": "builtin:plank",
+    "searchAliasesAr": [
+      "بلانك",
+      "تمرين الثبات"
+    ],
+    "searchAliasesEn": [
+      "forearm plank",
+      "plank",
+      "elbow plank"
+    ],
+    "sourceAliases": [
+      "forearm plank"
+    ],
+    "sourceName": "Plank"
+  },
+  "plank-jack": {
+    "decision": "review",
+    "exerciseId": "builtin:plank_jack",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "plank jumping jack"
+    ],
+    "sourceAliases": [
+      "plank jumping jack"
+    ],
+    "sourceName": "Plank Jack"
+  },
+  "plank-shoulder-tap": {
+    "decision": "include",
+    "exerciseId": "builtin:plank_shoulder_tap",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Plank Shoulder Tap"
+  },
+  "plank-up-down": {
+    "decision": "include",
+    "exerciseId": "builtin:plank_up_down",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Plank Up-Down"
+  },
+  "plate-front-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:plate_front_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "disc front raise",
+      "weight plate raise"
+    ],
+    "sourceAliases": [
+      "disc front raise",
+      "weight plate raise"
+    ],
+    "sourceName": "Plate Front Raise"
+  },
+  "plate-loaded-incline-chest-press": {
+    "decision": "include",
+    "exerciseId": "builtin:plate_loaded_incline_chest_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "leverage incline press"
+    ],
+    "sourceAliases": [
+      "leverage incline press"
+    ],
+    "sourceName": "Plate-Loaded Incline Chest Press"
+  },
+  "plate-pinch-hold": {
+    "decision": "review",
+    "exerciseId": "builtin:plate_pinch_hold",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "plate pinch",
+      "disc pinch hold"
+    ],
+    "sourceAliases": [
+      "plate pinch",
+      "disc pinch hold"
+    ],
+    "sourceName": "Plate Pinch Hold"
+  },
+  "power-clean": {
+    "decision": "include",
+    "exerciseId": "builtin:power_clean",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Power Clean"
+  },
+  "preacher-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:preacher_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "ez bar preacher curl"
+    ],
+    "sourceAliases": [
+      "ez bar preacher curl"
+    ],
+    "sourceName": "Preacher Curl"
+  },
+  "prone-t-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:prone_t_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "prone t",
+      "t raise"
+    ],
+    "sourceAliases": [
+      "prone t",
+      "t raise"
+    ],
+    "sourceName": "Prone T-Raise"
+  },
+  "prone-w-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:prone_w_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "prone w",
+      "w raise"
+    ],
+    "sourceAliases": [
+      "prone w",
+      "w raise"
+    ],
+    "sourceName": "Prone W-Raise"
+  },
+  "prone-y-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:prone_y_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Prone Y-Raise"
+  },
+  "pull-up": {
+    "decision": "include",
+    "exerciseId": "builtin:pull_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "pullup"
+    ],
+    "sourceAliases": [
+      "pullup"
+    ],
+    "sourceName": "Pull-Up"
+  },
+  "push-jerk": {
+    "decision": "include",
+    "exerciseId": "builtin:push_jerk",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Push Jerk"
+  },
+  "push-press": {
+    "decision": "include",
+    "exerciseId": "builtin:push_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Push Press"
+  },
+  "push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "pushup",
+      "press-up"
+    ],
+    "sourceAliases": [
+      "pushup",
+      "press-up"
+    ],
+    "sourceName": "Push-Up"
+  },
+  "rack-pull": {
+    "decision": "include",
+    "exerciseId": "builtin:rack_pull",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Rack Pull"
+  },
+  "rear-delt-fly": {
+    "decision": "include",
+    "exerciseId": "builtin:rear_delt_fly",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "reverse fly",
+      "rear delt flies"
+    ],
+    "sourceAliases": [
+      "reverse fly",
+      "rear delt flies"
+    ],
+    "sourceName": "Rear Delt Fly"
+  },
+  "renegade-row": {
+    "decision": "include",
+    "exerciseId": "builtin:renegade_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Renegade Row"
+  },
+  "reverse-crunch": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Crunch"
+  },
+  "reverse-curl": {
+    "decision": "review",
+    "exerciseId": "builtin:reverse_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Curl"
+  },
+  "reverse-fly": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:rear_delt_fly",
+    "parentSourceId": "rear-delt-fly",
+    "proposedSplitId": null,
+    "sourceName": "Reverse Fly"
+  },
+  "reverse-grip-barbell-row": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_grip_barbell_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Grip Barbell Row"
+  },
+  "reverse-grip-lat-pulldown": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_grip_lat_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse-Grip Lat Pulldown"
+  },
+  "reverse-hyperextension": {
+    "decision": "review",
+    "exerciseId": "builtin:reverse_hyperextension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "reverse hyper",
+      "bench reverse hyperextension",
+      "prone leg raise"
+    ],
+    "sourceAliases": [
+      "reverse hyper",
+      "bench reverse hyperextension",
+      "prone leg raise"
+    ],
+    "sourceName": "Reverse Hyperextension (Bench)"
+  },
+  "reverse-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bodyweight lunge"
+    ],
+    "sourceAliases": [
+      "lunge",
+      "bodyweight lunge"
+    ],
+    "sourceName": "Reverse Lunge"
+  },
+  "reverse-nordic": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_nordic",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "reverse nordic curl",
+      "kneeling quad lean-back"
+    ],
+    "sourceAliases": [
+      "reverse nordic curl",
+      "kneeling quad lean-back"
+    ],
+    "sourceName": "Reverse Nordic"
+  },
+  "reverse-pec-deck": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_pec_deck",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "reverse machine fly"
+    ],
+    "sourceAliases": [
+      "reverse machine fly"
+    ],
+    "sourceName": "Reverse Pec Deck"
+  },
+  "reverse-plank": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Plank"
+  },
+  "reverse-snow-angels": {
+    "decision": "review",
+    "exerciseId": "builtin:reverse_snow_angels",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Snow Angels"
+  },
+  "reverse-wrist-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:reverse_wrist_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Reverse Wrist Curl"
+  },
+  "romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:romanian_deadlift",
+    "searchAliasesAr": [
+      "ديدلفت روماني",
+      "رفعة رومانية"
+    ],
+    "searchAliasesEn": [
+      "rdl",
+      "romanian deadlift"
+    ],
+    "sourceAliases": [
+      "rdl",
+      "stiff-leg deadlift"
+    ],
+    "sourceName": "Romanian Deadlift"
+  },
+  "rope-hammer-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:rope_hammer_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Rope Hammer Curl"
+  },
+  "rope-pushdown": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "tricep-pushdowns",
+    "proposedSplitId": "builtin:rope_pushdown",
+    "sourceName": "Rope Pushdown"
+  },
+  "rowing-machine": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "rower",
+      "indoor rowing",
+      "erg",
+      "ergometer"
+    ],
+    "sourceAliases": [
+      "rower",
+      "indoor rowing",
+      "erg",
+      "ergometer"
+    ],
+    "sourceName": "Rowing Machine"
+  },
+  "russian-twists": {
+    "decision": "include",
+    "exerciseId": "builtin:russian_twists",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Russian Twist"
+  },
+  "scap-pulls": {
+    "decision": "review",
+    "exerciseId": "builtin:scap_pulls",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Scap Pulls"
+  },
+  "scap-push-ups": {
+    "decision": "review",
+    "exerciseId": "builtin:scap_push_ups",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Scap Push-Ups"
+  },
+  "scissor-kicks": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "flutter-kicks",
+    "proposedSplitId": "builtin:scissor_kicks",
+    "sourceName": "Scissor Kicks"
+  },
+  "seal-row": {
+    "decision": "include",
+    "exerciseId": "builtin:seal_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "dumbbell seal row",
+      "prone bench row"
+    ],
+    "sourceAliases": [
+      "dumbbell seal row",
+      "prone bench row"
+    ],
+    "sourceName": "Seal Row"
+  },
+  "seated-cable-row": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_cable_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "cable row",
+      "seated row"
+    ],
+    "sourceAliases": [
+      "cable row",
+      "seated row",
+      "neutral-grip seated row",
+      "v-bar row"
+    ],
+    "sourceName": "Seated Cable Row"
+  },
+  "seated-calf-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_calf_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Calf Raise"
+  },
+  "seated-calf-raise-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_calf_raise_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "machine seated calf raise",
+      "seated calf press"
+    ],
+    "sourceAliases": [
+      "machine seated calf raise",
+      "seated calf press"
+    ],
+    "sourceName": "Seated Calf Raise Machine"
+  },
+  "seated-dip-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_dip_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Dip Machine"
+  },
+  "seated-dumbbell-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_dumbbell_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Dumbbell Curl"
+  },
+  "seated-hamstring-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Hamstring Stretch"
+  },
+  "seated-knee-extension": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "seated bodyweight knee extension",
+      "seated leg straightening"
+    ],
+    "sourceAliases": [
+      "seated bodyweight knee extension",
+      "seated leg straightening"
+    ],
+    "sourceName": "Seated Knee Extension"
+  },
+  "seated-knee-tuck": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_knee_tuck",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "bench knee tuck",
+      "seated leg tuck"
+    ],
+    "sourceAliases": [
+      "bench knee tuck",
+      "seated leg tuck"
+    ],
+    "sourceName": "Seated Knee Tuck"
+  },
+  "seated-leg-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_leg_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Leg Curl"
+  },
+  "seated-leg-press": {
+    "decision": "include",
+    "exerciseId": "builtin:seated_leg_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "seated leg press sliding seat",
+      "seated leg press machine"
+    ],
+    "sourceAliases": [
+      "seated leg press sliding seat",
+      "seated leg press machine"
+    ],
+    "sourceName": "Seated Leg Press (Sliding Seat)"
+  },
+  "seated-row": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:seated_cable_row",
+    "parentSourceId": "seated-cable-row",
+    "proposedSplitId": null,
+    "sourceName": "Seated Row"
+  },
+  "seated-spinal-twist": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Seated Spinal Twist"
+  },
+  "shadow-boxing": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "boxing jab",
+      "jab",
+      "shadow box"
+    ],
+    "sourceAliases": [
+      "boxing jab",
+      "jab",
+      "shadow box"
+    ],
+    "sourceName": "Shadow Boxing"
+  },
+  "shoulder-blade-squeezes": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Shoulder Blade Squeezes"
+  },
+  "shoulder-press-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:shoulder_press_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Machine Shoulder Press"
+  },
+  "shrugs": {
+    "decision": "include",
+    "exerciseId": "builtin:shrugs",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "barbell shrug"
+    ],
+    "sourceAliases": [
+      "barbell shrug"
+    ],
+    "sourceName": "Shrug"
+  },
+  "side-lateral-raise": {
+    "action": "merge",
+    "decision": "include",
+    "exerciseId": "builtin:lateral_raises",
+    "parentSourceId": "lateral-raises",
+    "proposedSplitId": null,
+    "sourceName": "Side Lateral Raise"
+  },
+  "side-lunge-adductor-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Side Lunge Adductor Stretch"
+  },
+  "side-lying-leg-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:side_lying_leg_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Side-Lying Leg Raise"
+  },
+  "side-plank": {
+    "decision": "include",
+    "exerciseId": "builtin:side_plank",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Side Plank"
+  },
+  "side-plank-hip-dip": {
+    "decision": "include",
+    "exerciseId": "builtin:side_plank_hip_dip",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Side Plank Hip Dip"
+  },
+  "side-plank-leg-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:side_plank_leg_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "side plank hip abduction",
+      "star side plank leg lift"
+    ],
+    "sourceAliases": [
+      "side plank hip abduction",
+      "star side plank leg lift"
+    ],
+    "sourceName": "Side Plank Leg Raise"
+  },
+  "single-arm-cable-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:single_arm_cable_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single Arm Cable Curl"
+  },
+  "single-arm-cable-lat-pulldown": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "lat-pulldown",
+    "proposedSplitId": "builtin:single_arm_cable_lat_pulldown",
+    "sourceName": "Single-Arm Cable Lat Pulldown"
+  },
+  "single-arm-cable-row": {
+    "decision": "include",
+    "exerciseId": "builtin:single_arm_cable_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single-Arm Cable Row"
+  },
+  "single-arm-overhead-press": {
+    "decision": "include",
+    "exerciseId": "builtin:single_arm_overhead_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single Arm Overhead Press"
+  },
+  "single-leg-calf-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:single_leg_calf_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single-Leg Calf Raise"
+  },
+  "single-leg-glute-bridge": {
+    "decision": "include",
+    "exerciseId": "builtin:single_leg_glute_bridge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single-Leg Glute Bridge"
+  },
+  "single-leg-leg-press": {
+    "decision": "include",
+    "exerciseId": "builtin:single_leg_leg_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Single Leg Leg Press"
+  },
+  "single-leg-romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:single_leg_romanian_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "single leg rdl"
+    ],
+    "sourceAliases": [
+      "single leg rdl"
+    ],
+    "sourceName": "Single-Leg Romanian Deadlift"
+  },
+  "sissy-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:sissy_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Sissy Squat"
+  },
+  "sit-up": {
+    "decision": "include",
+    "exerciseId": "builtin:sit_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Sit-Up"
+  },
+  "skater-jump": {
+    "decision": "review",
+    "exerciseId": "builtin:skater_jump",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "skaters"
+    ],
+    "sourceAliases": [
+      "skaters"
+    ],
+    "sourceName": "Skater Jump"
+  },
+  "ski-machine": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "ski ergometer"
+    ],
+    "sourceAliases": [
+      "ski ergometer"
+    ],
+    "sourceName": "Ski Machine"
+  },
+  "skipping": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "jump-rope",
+    "proposedSplitId": null,
+    "sourceName": "Skipping"
+  },
+  "skull-crushers": {
+    "decision": "include",
+    "exerciseId": "builtin:skull_crushers",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "lying triceps extension"
+    ],
+    "sourceAliases": [
+      "lying triceps extension"
+    ],
+    "sourceName": "Skull Crusher"
+  },
+  "sliding-hamstring-curl": {
+    "decision": "review",
+    "exerciseId": "builtin:sliding_hamstring_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "towel leg curl",
+      "floor slider hamstring curl"
+    ],
+    "sourceAliases": [
+      "towel leg curl",
+      "floor slider hamstring curl"
+    ],
+    "sourceName": "Sliding Hamstring Curl"
+  },
+  "small-arm-circles": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "arm-circles",
+    "proposedSplitId": null,
+    "sourceName": "Small Arm Circles"
+  },
+  "smith-machine-bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_bench_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Bench Press"
+  },
+  "smith-machine-bent-over-row": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_bent_over_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Smith barbell row"
+    ],
+    "sourceAliases": [
+      "Smith barbell row"
+    ],
+    "sourceName": "Smith Machine Bent-Over Row"
+  },
+  "smith-machine-calf-raise": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_calf_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Calf Raise"
+  },
+  "smith-machine-hip-thrust": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_hip_thrust",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Hip Thrust"
+  },
+  "smith-machine-incline-press": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_incline_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Incline Press"
+  },
+  "smith-machine-lunge": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_lunge",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Lunge"
+  },
+  "smith-machine-overhead-press": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_overhead_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Overhead Press"
+  },
+  "smith-machine-romanian-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_romanian_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Smith RDL"
+    ],
+    "sourceAliases": [
+      "Smith RDL"
+    ],
+    "sourceName": "Smith Machine Romanian Deadlift"
+  },
+  "smith-machine-shrug": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_shrug",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Shrug"
+  },
+  "smith-machine-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:smith_machine_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Smith Machine Squat"
+  },
+  "snatch": {
+    "decision": "include",
+    "exerciseId": "builtin:snatch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "barbell snatch"
+    ],
+    "sourceAliases": [
+      "barbell snatch"
+    ],
+    "sourceName": "Snatch"
+  },
+  "sphinx-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:sphinx_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "sphinx push up",
+      "forearm to hand push-up"
+    ],
+    "sourceAliases": [
+      "sphinx push up",
+      "forearm to hand push-up"
+    ],
+    "sourceName": "Sphinx Push-Up"
+  },
+  "spider-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:spider_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Spider Curl"
+  },
+  "spot-jogging": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "high-knees",
+    "proposedSplitId": null,
+    "sourceName": "Spot Jogging"
+  },
+  "squat": {
+    "decision": "include",
+    "exerciseId": "builtin:squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "back squat",
+      "barbell squat"
+    ],
+    "sourceAliases": [
+      "back squat",
+      "barbell squat"
+    ],
+    "sourceName": "Barbell Back Squat"
+  },
+  "squat-thrust": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "step back burpee",
+      "low impact squat thrust",
+      "walk-out burpee"
+    ],
+    "sourceAliases": [
+      "step back burpee",
+      "low impact squat thrust",
+      "walk-out burpee"
+    ],
+    "sourceName": "Squat Thrust (Step-Back)"
+  },
+  "squat-to-stand": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Squat to Stand"
+  },
+  "stability-ball-crunch": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_crunch",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball crunch",
+      "gym ball crunch"
+    ],
+    "sourceAliases": [
+      "Swiss ball crunch",
+      "gym ball crunch"
+    ],
+    "sourceName": "Stability Ball Crunch"
+  },
+  "stability-ball-hamstring-curl": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_hamstring_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball leg curl",
+      "gym ball hamstring curl"
+    ],
+    "sourceAliases": [
+      "Swiss ball leg curl",
+      "gym ball hamstring curl"
+    ],
+    "sourceName": "Stability Ball Hamstring Curl"
+  },
+  "stability-ball-knee-tuck": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_knee_tuck",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball knee tuck",
+      "gym ball jackknife"
+    ],
+    "sourceAliases": [
+      "Swiss ball knee tuck",
+      "gym ball jackknife"
+    ],
+    "sourceName": "Stability Ball Knee Tuck"
+  },
+  "stability-ball-pike": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_pike",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball pike"
+    ],
+    "sourceAliases": [
+      "Swiss ball pike"
+    ],
+    "sourceName": "Stability Ball Pike"
+  },
+  "stability-ball-rollout": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_rollout",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball ab rollout"
+    ],
+    "sourceAliases": [
+      "Swiss ball ab rollout"
+    ],
+    "sourceName": "Stability Ball Rollout"
+  },
+  "stability-ball-wall-squat": {
+    "decision": "review",
+    "exerciseId": "builtin:stability_ball_wall_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "Swiss ball wall squat"
+    ],
+    "sourceAliases": [
+      "Swiss ball wall squat"
+    ],
+    "sourceName": "Stability Ball Wall Squat"
+  },
+  "stair-climber": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "stair stepper",
+      "stair machine"
+    ],
+    "sourceAliases": [
+      "stair stepper",
+      "stair machine"
+    ],
+    "sourceName": "Stair Climber"
+  },
+  "standing-cable-chest-press": {
+    "decision": "include",
+    "exerciseId": "builtin:standing_cable_chest_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing pulley chest press"
+    ],
+    "sourceAliases": [
+      "standing pulley chest press"
+    ],
+    "sourceName": "Standing Cable Chest Press"
+  },
+  "standing-cable-hip-abduction": {
+    "decision": "include",
+    "exerciseId": "builtin:standing_cable_hip_abduction",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Standing Cable Hip Abduction"
+  },
+  "standing-calf-raise-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:standing_calf_raise_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Standing Calf Raise Machine"
+  },
+  "standing-hamstring-curl": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing bodyweight leg curl"
+    ],
+    "sourceAliases": [
+      "standing bodyweight leg curl"
+    ],
+    "sourceName": "Standing Hamstring Curl"
+  },
+  "standing-hamstring-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Standing Hamstring Stretch"
+  },
+  "standing-hip-abduction": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing side leg raise"
+    ],
+    "sourceAliases": [
+      "standing side leg raise"
+    ],
+    "sourceName": "Standing Hip Abduction"
+  },
+  "standing-knee-drive": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing knee to elbow",
+      "standing cross crunch",
+      "standing oblique crunch"
+    ],
+    "sourceAliases": [
+      "standing knee to elbow",
+      "standing cross crunch",
+      "standing oblique crunch"
+    ],
+    "sourceName": "Standing Knee Drive"
+  },
+  "standing-leg-curl-machine": {
+    "decision": "include",
+    "exerciseId": "builtin:standing_leg_curl_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "standing hamstring curl machine",
+      "single leg curl machine",
+      "standing leg curl"
+    ],
+    "sourceAliases": [
+      "standing hamstring curl machine",
+      "single leg curl machine",
+      "standing leg curl"
+    ],
+    "sourceName": "Standing Leg Curl Machine"
+  },
+  "standing-march": {
+    "action": "exclude",
+    "decision": "exclude",
+    "exerciseId": null,
+    "parentSourceId": "marching-in-place",
+    "proposedSplitId": null,
+    "sourceName": "Standing March"
+  },
+  "standing-quad-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Standing Quad Stretch"
+  },
+  "standing-twister": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "twister",
+      "twister disc",
+      "waist twister",
+      "rotating disc twist"
+    ],
+    "sourceAliases": [
+      "twister",
+      "twister disc",
+      "waist twister",
+      "rotating disc twist"
+    ],
+    "sourceName": "Standing Twister"
+  },
+  "stationary-bike": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "upright bike",
+      "indoor cycling",
+      "exercise cycle"
+    ],
+    "sourceAliases": [
+      "exercise bike",
+      "upright bike",
+      "indoor cycling",
+      "exercise cycle"
+    ],
+    "sourceName": "Stationary Bike"
+  },
+  "step-down": {
+    "decision": "review",
+    "exerciseId": "builtin:step_down",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "forward step down",
+      "controlled step down"
+    ],
+    "sourceAliases": [
+      "forward step down",
+      "controlled step down"
+    ],
+    "sourceName": "Step-Down"
+  },
+  "step-jack": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "low impact jumping jack",
+      "step out jack",
+      "no-jump jumping jack"
+    ],
+    "sourceAliases": [
+      "low impact jumping jack",
+      "step out jack",
+      "no-jump jumping jack"
+    ],
+    "sourceName": "Step Jack"
+  },
+  "step-ups": {
+    "decision": "review",
+    "exerciseId": "builtin:step_ups",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Step-Up"
+  },
+  "stiff-leg-deadlift": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "romanian-deadlift",
+    "proposedSplitId": "builtin:stiff_leg_deadlift",
+    "sourceName": "Stiff-Leg Deadlift"
+  },
+  "straight-arm-pulldown": {
+    "decision": "include",
+    "exerciseId": "builtin:straight_arm_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Straight-Arm Pulldown"
+  },
+  "suitcase-carry": {
+    "decision": "review",
+    "exerciseId": "builtin:suitcase_carry",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "one-arm farmer carry",
+      "single-arm carry",
+      "suitcase walk"
+    ],
+    "sourceAliases": [
+      "one-arm farmer carry",
+      "single-arm carry",
+      "suitcase walk"
+    ],
+    "sourceName": "Suitcase Carry"
+  },
+  "sumo-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:sumo_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Sumo Deadlift"
+  },
+  "sumo-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:sumo_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "plie squat",
+      "dumbbell sumo squat"
+    ],
+    "sourceAliases": [
+      "plie squat",
+      "dumbbell sumo squat"
+    ],
+    "sourceName": "Sumo Squat"
+  },
+  "superman": {
+    "decision": "review",
+    "exerciseId": "builtin:superman",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Superman"
+  },
+  "superman-pulldown": {
+    "decision": "review",
+    "exerciseId": "builtin:superman_pulldown",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "prone pulldown",
+      "superman lat pulldown"
+    ],
+    "sourceAliases": [
+      "prone pulldown",
+      "superman lat pulldown"
+    ],
+    "sourceName": "Superman Pulldown"
+  },
+  "suspension-assisted-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_assisted_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Suspension Assisted Squat"
+  },
+  "suspension-biceps-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_biceps_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "suspension arm curl"
+    ],
+    "sourceAliases": [
+      "suspension arm curl"
+    ],
+    "sourceName": "Suspension Biceps Curl"
+  },
+  "suspension-chest-press": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_chest_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "suspension push-up press"
+    ],
+    "sourceAliases": [
+      "suspension push-up press"
+    ],
+    "sourceName": "Suspension Chest Press"
+  },
+  "suspension-hamstring-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_hamstring_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Suspension Hamstring Curl"
+  },
+  "suspension-row": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "suspension inverted row"
+    ],
+    "sourceAliases": [
+      "suspension inverted row"
+    ],
+    "sourceName": "Suspension Row"
+  },
+  "suspension-triceps-extension": {
+    "decision": "include",
+    "exerciseId": "builtin:suspension_triceps_extension",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Suspension Triceps Extension"
+  },
+  "t-bar-row": {
+    "decision": "include",
+    "exerciseId": "builtin:t_bar_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "T-Bar Row"
+  },
+  "table-inverted-row": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "table row",
+      "under-table row"
+    ],
+    "sourceAliases": [
+      "table row",
+      "under-table row"
+    ],
+    "sourceName": "Table Inverted Row"
+  },
+  "thoracic-extensions": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Thoracic Extensions"
+  },
+  "thoracic-rotations": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Thoracic Rotations"
+  },
+  "thruster": {
+    "decision": "include",
+    "exerciseId": "builtin:thruster",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Thruster"
+  },
+  "tibialis-raise-machine": {
+    "decision": "review",
+    "exerciseId": "builtin:tibialis_raise_machine",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "tib raise machine",
+      "seated tibialis raise",
+      "tibia trainer"
+    ],
+    "sourceAliases": [
+      "tib raise machine",
+      "seated tibialis raise",
+      "tibia trainer"
+    ],
+    "sourceName": "Tibialis Raise Machine"
+  },
+  "toe-touches": {
+    "decision": "review",
+    "exerciseId": "builtin:toe_touches",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Toe Touches"
+  },
+  "toes-to-bar": {
+    "decision": "include",
+    "exerciseId": "builtin:toes_to_bar",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Toes-to-Bar"
+  },
+  "towel-row": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "towel inverted row",
+      "door towel row"
+    ],
+    "sourceAliases": [
+      "towel inverted row",
+      "door towel row"
+    ],
+    "sourceName": "Towel Row"
+  },
+  "towel-wring": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "towel twist",
+      "towel wringing"
+    ],
+    "sourceAliases": [
+      "towel twist",
+      "towel wringing"
+    ],
+    "sourceName": "Towel Wring"
+  },
+  "trap-bar-deadlift": {
+    "decision": "include",
+    "exerciseId": "builtin:trap_bar_deadlift",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Trap Bar Deadlift"
+  },
+  "treadmill-incline-walk": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "incline walking",
+      "treadmill walk",
+      "incline treadmill"
+    ],
+    "sourceAliases": [
+      "incline walking",
+      "treadmill walk",
+      "incline treadmill"
+    ],
+    "sourceName": "Treadmill Incline Walk"
+  },
+  "treadmill-run": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "treadmill running",
+      "treadmill jog",
+      "running on treadmill"
+    ],
+    "sourceAliases": [
+      "treadmill running",
+      "treadmill jog",
+      "running on treadmill"
+    ],
+    "sourceName": "Treadmill Run"
+  },
+  "tricep-pushdowns": {
+    "decision": "include",
+    "exerciseId": "builtin:tricep_pushdowns",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "cable pushdown"
+    ],
+    "sourceAliases": [
+      "cable pushdown",
+      "rope pushdown"
+    ],
+    "sourceName": "Tricep Pushdown"
+  },
+  "tuck-jump": {
+    "decision": "review",
+    "exerciseId": "builtin:tuck_jump",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Tuck Jump"
+  },
+  "turkish-get-up": {
+    "decision": "review",
+    "exerciseId": "builtin:turkish_get_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "tgu"
+    ],
+    "sourceAliases": [
+      "tgu"
+    ],
+    "sourceName": "Turkish Get-Up"
+  },
+  "upright-row": {
+    "decision": "include",
+    "exerciseId": "builtin:upright_row",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Upright Row"
+  },
+  "v-bar-row": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "seated-cable-row",
+    "proposedSplitId": "builtin:v_bar_row",
+    "sourceName": "V-Bar Row"
+  },
+  "v-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:v_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "power squat machine",
+      "v squat",
+      "leverage squat machine"
+    ],
+    "sourceAliases": [
+      "power squat machine",
+      "v squat",
+      "leverage squat machine"
+    ],
+    "sourceName": "V-Squat Machine"
+  },
+  "v-up": {
+    "decision": "include",
+    "exerciseId": "builtin:v_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "jackknife sit-up"
+    ],
+    "sourceAliases": [
+      "jackknife sit-up"
+    ],
+    "sourceName": "V-Up"
+  },
+  "walking-lunge": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "dumbbell-lunge",
+    "proposedSplitId": "builtin:walking_lunge",
+    "sourceName": "Walking Lunge"
+  },
+  "wall-calf-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wall Calf Stretch"
+  },
+  "wall-handstand-hold": {
+    "decision": "include",
+    "exerciseId": "builtin:wall_handstand_hold",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wall Handstand Hold"
+  },
+  "wall-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:wall_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wall Push-Up"
+  },
+  "wall-sit": {
+    "decision": "include",
+    "exerciseId": "builtin:wall_sit",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wall Sit"
+  },
+  "wall-slides": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wall Slides"
+  },
+  "wall-tibialis-raise": {
+    "decision": "review",
+    "exerciseId": "builtin:wall_tibialis_raise",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "wall-supported toe raise",
+      "wall shin raise"
+    ],
+    "sourceAliases": [
+      "wall-supported toe raise",
+      "wall shin raise"
+    ],
+    "sourceName": "Wall Tibialis Raise"
+  },
+  "wide-grip-bench-press": {
+    "decision": "include",
+    "exerciseId": "builtin:wide_grip_bench_press",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wide Grip Bench Press"
+  },
+  "wide-grip-lat-pulldown": {
+    "action": "compare_split",
+    "decision": "review",
+    "exerciseId": null,
+    "parentSourceId": "lat-pulldown",
+    "proposedSplitId": "builtin:wide_grip_lat_pulldown",
+    "sourceName": "Wide-Grip Lat Pulldown"
+  },
+  "wide-grip-pull-up": {
+    "decision": "include",
+    "exerciseId": "builtin:wide_grip_pull_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wide Grip Pull Up"
+  },
+  "wide-push-up": {
+    "decision": "include",
+    "exerciseId": "builtin:wide_push_up",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wide Push-Up"
+  },
+  "windshield-wipers": {
+    "decision": "include",
+    "exerciseId": "builtin:windshield_wipers",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "lying windshield wipers",
+      "floor wipers"
+    ],
+    "sourceAliases": [
+      "lying windshield wipers",
+      "floor wipers"
+    ],
+    "sourceName": "Windshield Wipers"
+  },
+  "wrist-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:wrist_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wrist Curl"
+  },
+  "wrist-extensor-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wrist Extensor Stretch"
+  },
+  "wrist-flexor-stretch": {
+    "decision": "exclude",
+    "exerciseId": null,
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Wrist Flexor Stretch"
+  },
+  "wrist-roller": {
+    "decision": "review",
+    "exerciseId": "builtin:wrist_roller",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [
+      "forearm roller",
+      "wrist roller curl"
+    ],
+    "sourceAliases": [
+      "forearm roller",
+      "wrist roller curl"
+    ],
+    "sourceName": "Wrist Roller"
+  },
+  "zercher-squat": {
+    "decision": "include",
+    "exerciseId": "builtin:zercher_squat",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Zercher Squat"
+  },
+  "zottman-curl": {
+    "decision": "include",
+    "exerciseId": "builtin:zottman_curl",
+    "searchAliasesAr": [],
+    "searchAliasesEn": [],
+    "sourceAliases": [],
+    "sourceName": "Zottman Curl"
+  }
+}

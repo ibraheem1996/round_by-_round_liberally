@@ -1,0 +1,29 @@
+{
+  "bench-press": {
+    "nameAr": "ضغط صدر بالبار على مقعد مستوٍ",
+    "nameEn": "Barbell Bench Press",
+    "aliases": {"ar": ["بنش برس بالبار", "بنش مستوٍ"], "en": ["flat bench press"]},
+    "descriptionAr": "تمرين دفع بالبار على مقعد مستوٍ يركز على الصدر.",
+    "descriptionEn": "A barbell press on a flat bench with a chest emphasis.",
+    "instructionsAr": ["استلقِ على مقعد مستوٍ وثبّت قدميك على الأرض.", "أمسك البار بقبضة مغلقة أعرض قليلًا من كتفيك، ثم ارفعه من الحامل فوق الكتفين.", "اخفض البار نحو صدرك بتحكّم، ثم ادفعه للأعلى."],
+    "instructionsEn": ["Lie on a flat bench with your feet planted on the floor.", "Use a closed grip slightly wider than shoulder width, then unrack the bar above your shoulders.", "Lower the bar toward your chest under control, then press it back up."]
+  },
+  "plank": {
+    "nameAr": "بلانك على الساعدين",
+    "nameEn": "Forearm Plank",
+    "aliases": {"ar": ["بلانك", "تمرين الثبات"], "en": ["plank", "elbow plank"]},
+    "descriptionAr": "تمرين ثبات يُسجَّل بالمدة ويستخدم الساعدين وأصابع القدمين للارتكاز.",
+    "descriptionEn": "A timed hold supported by the forearms and toes.",
+    "instructionsAr": ["ضع ساعديك على الأرض والمرفقين تحت الكتفين.", "مدّ ساقيك وارتكز على أصابع قدميك.", "حافظ على استقامة جسمك أثناء الثبات."],
+    "instructionsEn": ["Place your forearms on the floor with your elbows under your shoulders.", "Extend your legs and support yourself on your toes.", "Keep your body in a straight line as you hold."]
+  },
+  "romanian-deadlift": {
+    "nameAr": "الرفعة الميتة الرومانية بالبار",
+    "nameEn": "Barbell Romanian Deadlift",
+    "aliases": {"ar": ["ديدلفت روماني", "رفعة رومانية"], "en": ["romanian deadlift", "rdl"]},
+    "descriptionAr": "تمرين رفع بالبار يعتمد على حركة الورك ويستهدف الفخذ الخلفي والأرداف.",
+    "descriptionEn": "A barbell hip-hinge exercise that trains the hamstrings and glutes.",
+    "instructionsAr": ["قف ممسكًا البار أمام الفخذين مع ثني الركبتين قليلًا.", "ادفع الوركين للخلف واخفض البار قريبًا من الساقين مع الحفاظ على وضع الظهر المحايد.", "مدّ الوركين للعودة إلى الوقوف."],
+    "instructionsEn": ["Stand holding the bar in front of your thighs with your knees slightly bent.", "Push your hips back and lower the bar close to your legs while keeping your back neutral.", "Extend your hips to return to standing."]
+  }
+}
