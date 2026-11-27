@@ -1,0 +1,1912 @@
+{
+  "cardio": {
+    "air-bike": "دراجة بمروحة وذراعين متحركين في الصورة. يلزم تحديد علاقة النشاط بسائر الدراجات.",
+    "battle-rope-alternating-waves": "تباين طور الذراعين غير معروض، ويحتاج صورًا مخصصة إن بقيت النسخة مستقلة.",
+    "burpees": "تسلسل هبوط إلى الأرض ثم قفز. صالح للمراجعة كـConditioning مع تأجيل القياس.",
+    "elliptical": "خطوة على دواسات بيضاوية. الإطاران متقاربان، وهوية الجهاز مستقلة عن الدرج والتجديف.",
+    "exercise-bike": "مرادف مصوّر من Stationary Bike. يلزم حسم إدراج الأصل وتعريف عائلة الدراجة.",
+    "high-knees": "الإطارات تشبه Marching in Place؛ اطلب دليلًا على تمييز الهرولة أو طور الطيران.",
+    "jump-rope": "حركة دورية بحبل حول الجسم. راجع اعتماد أسماء البحث والقياس ضمن عقد الكارديو.",
+    "jumping-jacks": "الصورتان تُظهران فتح الذراعين والقدمين، ويختلفان عن حركة Step Jack الجانبية.",
+    "marching-in-place": "مطابقة قريبة لإطارَي High Knees. قد يكون المشي نشاطًا مختلفًا رغم التشابه البصري.",
+    "mountain-climbers": "حركة ركبتين متبادلة من ارتكاز اليدين. تصنيف Conditioning وترميز النشاط ينتظران عقد الكارديو.",
+    "rowing-machine": "تصوير مجداف جالس يمتد فيه الورك والركبتان عن وحدة مقاومة أمامية. عقد القياس مؤجل.",
+    "shadow-boxing": "الصور تعرض وضع الحراسة واللكم في الهواء. حسم قياس الجلسة مؤجل، وإن كان المصدر يوسم الحركة كدفع.",
+    "skipping": "اسم بديل في المصدر لإطاري Jump Rope نفسيهما. السجل مستبعد في الجولة الأولى.",
+    "spot-jogging": "يعرض High Knees من المصدر. الاسم لا يضمن بلوغ الركبة لنفس الارتفاع.",
+    "stair-climber": "المشهد يظهر صعود درجات دوّارة، وهو نشاط مختلف عن مسار دواسات الإليبتيكال.",
+    "standing-knee-drive": "يبين الإطار انتقال الركبة لأعلى من وقوف واليدان خلف الرأس؛ قد يُستخدم Conditioning أو أداء جذع تبعًا لعقد النشاط.",
+    "stationary-bike": "دراجة بمقابض ثابتة موضحة في صورة واحدة. المقارنة مع Air Bike تحتاج قرار عقد النشاط.",
+    "treadmill-incline-walk": "مشي على سير مائل في الرسم. يبقى الاستبعاد الأول للمراجعة المستقبلية فقط.",
+    "treadmill-run": "صورة السير تُظهر الجري. يبقى الميل أو السرعة خاصية محتملة ولا يحددان هوية إضافية حاليًا."
+  },
+  "groups": [
+    {
+      "canonical": "bench-press",
+      "id": "flat-barbell-bench",
+      "members": [
+        "bench-press",
+        "flat-bench-press"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "المرادف يشير إلى إطاري الأصل نفسيهما. البنش مستوٍ والبار الحر ومسار الضغط متطابقان، ولا يصف المرادف معدة أو وضعًا مختلفًا.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "ضغط الصدر بالبار على بنش مستوٍ"
+    },
+    {
+      "canonical": "dumbbell-chest-press",
+      "id": "flat-dumbbell-bench",
+      "members": [
+        "dumbbell-chest-press",
+        "dumbbell-bench-press"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "السجل الإضافي يستخدم إطاري الأصل. اليدان تحملان دمبلين على البنش المستوي، والفرق في صياغة الاسم.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "ضغط الصدر بالدمبل على بنش مستوٍ"
+    },
+    {
+      "canonical": "biceps-curl",
+      "id": "dumbbell-standing-curl-alias",
+      "members": [
+        "biceps-curl",
+        "dumbbell-curl"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "السجل الإضافي مرادف لصورة الدمبل واقفًا من دون تغيير المعدة أو موضع الذراع.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "كيرل الدمبل واقفًا"
+    },
+    {
+      "canonical": "band-pull-apart",
+      "id": "band-pull-apart",
+      "members": [
+        "band-pull-apart",
+        "band-pull-aparts"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "الفرق مفرد وجمع. السجل الإضافي يستعمل المصدر نفسه، وفيه فتح أفقي للشريط عند مستوى الصدر.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "فتح الشريط المطاطي للكتف الخلفي"
+    },
+    {
+      "canonical": "back-extensions",
+      "id": "roman-chair-extension",
+      "members": [
+        "back-extensions",
+        "hyperextension"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "Hyperextension اسم مستخدم للسجل نفسه هنا. الصور المشتركة تظهر ارتكاز الورك على مقعد مائل وتغير ميل الجذع.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "تمديد الظهر على المقعد المائل"
+    },
+    {
+      "canonical": "pec-deck",
+      "id": "machine-chest-fly",
+      "members": [
+        "pec-deck",
+        "machine-fly"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "Machine Fly يحيل إلى نفس وضعي ضم الذراعين أمام الجذع على جهاز Pec Deck. يظل Reverse Pec Deck اتجاهًا آخر.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "تفتيح الصدر على الجهاز"
+    },
+    {
+      "canonical": "lateral-raises",
+      "id": "dumbbell-lateral-raise",
+      "members": [
+        "lateral-raises",
+        "side-lateral-raise"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "الاسم الإضافي يصف الرفع الجانبي نفسه ويشير إلى إطاري الدمبل نفسيهما. لا يوجد تغيير في خط الرفع أو المرفق.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "رفرفة الدمبل الجانبية"
+    },
+    {
+      "canonical": "skull-crushers",
+      "id": "lying-ez-extension",
+      "members": [
+        "skull-crushers",
+        "lying-triceps-extension"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "السجلان يشيران إلى نفس وضعية البنش ونفس بار EZ وثني المرفق. صياغة المرادف العامة تُعرض مع تقييدها بنسخة البار هنا.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "تمديد الترايسبس مستلقيًا ببار EZ"
+    },
+    {
+      "canonical": "seated-cable-row",
+      "id": "seated-row-alias",
+      "members": [
+        "seated-cable-row",
+        "seated-row"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "Seated Row يشير في هذا المصدر إلى بكرة جهاز التجديف الجالس نفسها. يفضّل بقاء الاسم المعروض محددًا بالكيبل.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "مرادف التجديف جلوسًا بالكيبل"
+    },
+    {
+      "canonical": "cable-crossover",
+      "id": "cable-fly-high-to-low",
+      "members": [
+        "cable-crossover",
+        "cable-fly-high-to-low"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "الإطارات المستقلة تُظهر بكرات عالية وضم الذراعين نزولًا إلى أمام الحوض في النسختين. الاختلاف الواضح في القص والتقريب، والعضلة والمعدة متماثلتان. التعريف الآخر مستبعد سابقًا ويظهر دليلًا وهوية بديلة فقط.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "Cable Crossover وHigh-to-Low Cable Fly"
+    },
+    {
+      "canonical": "lat-pulldown",
+      "id": "wide-lat-pulldown-alias",
+      "members": [
+        "lat-pulldown",
+        "wide-grip-lat-pulldown"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "الصورة الأساسية تعرض بارًا طويلًا واليدين قرب الطرفين. السجل الإضافي يستعمل نفس الإطارين ولا يعرض إعدادًا إضافيًا.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "المرادف ذو القبضة الواسعة للسحب العلوي"
+    },
+    {
+      "aliasOverrides": {
+        "skipping": [
+          "Skipping Rope"
+        ]
+      },
+      "canonical": "jump-rope",
+      "id": "jump-rope-alias",
+      "members": [
+        "jump-rope",
+        "skipping"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "مرجع الصورتين نفسه، ويظهر الحبل فوق الرأس ثم أسفل القدمين. يضاف «Skipping Rope» كصيغة غير ملتبسة عند حسم التسمية. قرار إدراج السجل الآخر مؤجل للجولة النهائية.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "Jump Rope وSkipping Rope"
+    },
+    {
+      "canonical": null,
+      "id": "dumbbell-curl-variations",
+      "members": [
+        "biceps-curl",
+        "alternating-dumbbell-curl",
+        "seated-dumbbell-curl",
+        "incline-dumbbell-curl"
+      ],
+      "nextStep": "قرّر هل يحتاج التناوب سجلًا مستقلًا للذراعين. حافظ على تمييز المقعد المائل عن مجرد الجلوس.",
+      "reason": "المتناوب يبدّل الذراع المثنية في الإطارين، والمتزامن يرفع الدمبلين سويًا في الوقوف. الجالس يثبت الجذع، والمائل يبدأ والذراع خلف مستوى الجذع.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "كيرل الدمبل المتزامن والمتناوب والجلوس"
+    },
+    {
+      "canonical": null,
+      "id": "cable-curl-laterality",
+      "members": [
+        "cable-curl",
+        "single-arm-cable-curl"
+      ],
+      "nextStep": "افحص الذراع الثانية والمقبض من الأمام. استبدل الإطار الذي لا يوضح الفرق قبل اعتماد تعريفين.",
+      "reason": "إطارا البداية قريبان تقنيًا. في نهاية Cable Curl يظهر مقبض قصير ذو طرفين بينما تظهر حلقة يد في الأحادي. زاوية الجانب تحجب اليد البعيدة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "كيرل الكيبل العادي والأحادي"
+    },
+    {
+      "canonical": null,
+      "id": "cable-fly-generic",
+      "members": [
+        "cable-fly",
+        "cable-crossover",
+        "cable-fly-low-to-high"
+      ],
+      "nextStep": "قرّر أين يُستخدم الاسم العام في البحث قبل تثبيته كمرادف.",
+      "reason": "المرادف العام يتصل بصور المسار العالي في المصدر. Low-to-High يبدأ من بكرات أرضية وينتهي أمام أعلى الصدر، لذا لا يجوز استعمال Cable Fly لتحديد هذا المسار تلقائيًا.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الاسم العام Cable Fly"
+    },
+    {
+      "canonical": null,
+      "id": "seated-cable-attachments",
+      "members": [
+        "seated-cable-row",
+        "neutral-grip-seated-row",
+        "v-bar-row"
+      ],
+      "nextStep": "اطلب زاوية واضحة للمقبض، وحدد إن كان تغيير المقبض وحده يبرر سجل تقدم مستقلًا.",
+      "reason": "السجلان الإضافيان يستندان إلى نفس صور الأصل. يظهر طرف المقبض عند اليدين، ويصعب إثبات شكل V من الجانب. لا يظهر فرق في مستوى خط الكيبل أو الجذع.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "مقابض التجديف الجالس"
+    },
+    {
+      "canonical": null,
+      "id": "military-press-stance",
+      "members": [
+        "overhead-press",
+        "military-press"
+      ],
+      "nextStep": "إذا اعتمد الاسم كمرادف للضغط الصارم، قيّده بهذا المعنى. يلزم إطار منفصل لو اختيرت وقفة مختلفة.",
+      "reason": "Military Press يستخدم صور ضغط البار واقفًا. وضع القدمين المعتاد ظاهر في الأصل، والاسم قد يدل على وقفة أشد ضيقًا دون رسم مستقل.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الضغط العسكري والضغط فوق الرأس بالبار"
+    },
+    {
+      "canonical": null,
+      "id": "stiff-leg-rdl",
+      "members": [
+        "stiff-leg-deadlift",
+        "romanian-deadlift",
+        "smith-machine-romanian-deadlift"
+      ],
+      "nextStep": "حدّد فرق وضع الركبة وبداية كل تكرار، وراجع إدراج RDL الحر المستبعد قبل اقتراح ربط. اطلب صورًا مميزة إذا بقي Stiff-Leg مستقلًا.",
+      "reason": "صور Stiff-Leg مأخوذة من RDL بالبار وتظهر ثنيًا طفيفًا في الركبة وهبوط البار إلى ما دون الركبة. سميث يستخدم سكة ثابتة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "Stiff-Leg Deadlift وRomanian Deadlift"
+    },
+    {
+      "canonical": null,
+      "id": "walking-lunge-progression",
+      "members": [
+        "walking-lunge",
+        "dumbbell-lunge",
+        "dumbbell-reverse-lunge"
+      ],
+      "nextStep": "قارن لقطات انتقال تكشف اتجاه الخطوة والاستمرار قبل تثبيت أسماء النسخ أو دمجها.",
+      "reason": "صور Walking Lunge الموروثة تظهر الوقوف والنزول فقط. إطارات Dumbbell Reverse Lunge قريبة ولا تُظهر أي قدم تحركت أولًا أو هل استمر التقدم للأمام.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "المشي بالاندفاع والاندفاع بالدمبل"
+    },
+    {
+      "canonical": null,
+      "id": "rope-pushdown-attachment",
+      "members": [
+        "tricep-pushdowns",
+        "rope-pushdown"
+      ],
+      "nextStep": "حدّد ما إذا كان المقبض وضعًا داخل التعريف العام. إذا تم اعتماد نسخة الحبل مستقلة فلتكن صورها خاصة.",
+      "reason": "عند فحص النهاية بحجم أكبر تظهر قطعة صلبة قصيرة بيد اللاعب، ولا يظهر طرفا حبل مستقلان. نسخة Rope Pushdown ترث الصورة نفسها.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "حبل الترايسبس والمقبض القصير"
+    },
+    {
+      "canonical": "rear-delt-fly",
+      "id": "reverse-fly-canonical",
+      "members": [
+        "reverse-fly",
+        "rear-delt-fly",
+        "reverse-pec-deck"
+      ],
+      "nextStep": "أكد أي تعريف للدمبل سيحتفظ بالهوية والصور قبل تطبيق ربط المرادف. أبقِ الجهاز منفصلًا.",
+      "reason": "الاسم المعتمد Reverse Fly يحيل إلى تعريف Rear Delt Fly المصوّر بالدمبل مع انحناء الجذع. Reverse Pec Deck يثبت الجذع في الجهاز. الأصل المصوّر للدمبل مستبعد في الجولة الأولى.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "Reverse Fly وRear Delt Fly"
+    },
+    {
+      "canonical": null,
+      "id": "table-inverted-row-support",
+      "members": [
+        "table-inverted-row",
+        "inverted-row",
+        "feet-elevated-inverted-row"
+      ],
+      "nextStep": "حدّد سياسة تسجيل الدعم والارتفاع، وطابق صور الطاولة مع تجهيز واضح ومناسب قبل اعتمادها.",
+      "reason": "وضع الجسم والحركة متقاربان في النسخ الثلاث. الطاولة تُغيّر نقطة القبض، ورفع القدمين يزيد أفقية الجسم مقارنة بالبار ذي القدمين على الأرض.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "التجديف المقلوب والطاولة ورفع القدمين"
+    },
+    {
+      "canonical": null,
+      "id": "generic-hamstring-curl",
+      "members": [
+        "hamstring-curl",
+        "leg-curl",
+        "seated-leg-curl",
+        "standing-leg-curl-machine"
+      ],
+      "nextStep": "اعتمد اسمًا يذكر وضع الاستلقاء، ثم قرّر هل يبقى الاسم العام للبحث في عائلة ثني الركبة.",
+      "reason": "المرادف العام يعرض جهاز الاستلقاء على البطن، بينما الاسمان الآخران يظهران الجلوس أو الدعم في الوقوف. الاسم لا يحدد وضعًا من الثلاثة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الاسم العام Hamstring Curl"
+    },
+    {
+      "canonical": null,
+      "id": "cable-reverse-curl-evidence",
+      "members": [
+        "cable-reverse-curl",
+        "reverse-curl",
+        "cable-curl"
+      ],
+      "nextStep": "اعتمد اسمًا دقيقًا بعد إيجاد صور للقبضة العلوية مع بكرة كيبل. لا تستخدم صور البار لهذه النسخة.",
+      "reason": "النسخة المسماة Cable Reverse Curl ترث صور بار EZ في اليدين. صور Cable Curl الأخرى تظهر بكرة منخفضة لكنها لا تثبت القبضة المعكوسة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الكيرل العكسي بالكيبل وبار EZ"
+    },
+    {
+      "canonical": null,
+      "id": "high-knees-march-jog",
+      "members": [
+        "high-knees",
+        "marching-in-place",
+        "spot-jogging",
+        "standing-knee-drive"
+      ],
+      "nextStep": "انتظر تعريف نشاط المشي والهرولة في عقد الكارديو، واطلب إطارات تُظهر الفرق قبل نشر هويتين.",
+      "reason": "إطارا High Knees وMarching in Place متشابهان تقنيًا، وSpot Jogging يرث High Knees. Standing Knee Drive يبدأ على القدمين واليدان خلف الرأس. الإطارات لا تبين الطيران أو وتيرة الخطوات.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الركبتان العاليتان والمشي والهرولة في المكان"
+    },
+    {
+      "canonical": "stationary-bike",
+      "id": "stationary-and-air-bike",
+      "members": [
+        "air-bike",
+        "stationary-bike",
+        "exercise-bike"
+      ],
+      "nextStep": "راجع ربط الاسمين الثابتين بعد تأكيد وضع الأصل وحدود أجهزة الدراجات في عقد الكارديو. لا تدمج Air Bike بها لمجرد وجود دواسات.",
+      "reason": "Air Bike مصوّرة بعجلة مروحة وذراعين متحركين. Exercise Bike يشارك صورة Stationary Bike ذات المقابض الثابتة. الأصل Stationary Bike مستبعد من المالك.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الدراجة الهوائية Air Bike والدراجة الثابتة"
+    },
+    {
+      "canonical": null,
+      "id": "battle-rope-phase",
+      "members": [
+        "battle-rope-alternating-waves",
+        "battle-rope-double-waves"
+      ],
+      "nextStep": "اطلب إطارًا يظهر اختلاف مرحلة الذراعين. احسم إن كان اختلاف النمط نشاطًا مستقلًا عند اعتماد عقد الكارديو.",
+      "reason": "الإطارات الموروثة تظهر الحبلين والذراعين في المرحلة نفسها تقريبًا. المصدر يذكر أن النسخة المتناوبة تحرّك ذراعًا لأعلى والأخرى لأسفل.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "موجات الحبل المتزامنة والمتناوبة"
+    },
+    {
+      "canonical": null,
+      "id": "horizontal-leg-press-mechanics",
+      "members": [
+        "seated-leg-press",
+        "leg-press-moving-plate"
+      ],
+      "nextStep": "طابق كل رسم مع جهاز موثوق وتأكد من أن الفرق في آلية الجهاز يبرر سجل تقدم مستقلًا.",
+      "reason": "في أحد التسلسلين ينتقل المقعد على قاعدة أفقية، وفي الآخر تبدو صفيحة القدمين هي المتحركة. وضع الجلوس والعضلة متشابهان، وقد تتغيّر آلية نقل الحمل.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "جهازا ضغط الساق الأفقيان"
+    },
+    {
+      "canonical": null,
+      "id": "pull-up-grips",
+      "members": [
+        "pull-up",
+        "chin-up",
+        "neutral-grip-pull-up"
+      ],
+      "nextStep": "تحقق من نوع القبضة والعدة من زاوية توضح اليدين، ثم قرّر إن كان اختلافها يكفي لتقسيم سجل التقدم.",
+      "reason": "تشترك الصور في السحب العمودي لوزن الجسم. قبضة Neutral يظهر لها مقبض موازٍ، أما الفرق بين القبضة الأمامية والمعكوسة فلا يُقرأ بسهولة من الصورتين الأماميتين.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "قبضات العقلة"
+    },
+    {
+      "canonical": null,
+      "id": "lat-pulldown-grips",
+      "members": [
+        "lat-pulldown",
+        "close-grip-lat-pulldown",
+        "reverse-grip-lat-pulldown"
+      ],
+      "nextStep": "راجع ملحقات القبضات من زاوية أمامية قبل تحديد البدائل التي تستحق سجلًا مستقلًا.",
+      "reason": "الأصل والثني المعكوس يعرضان بارًا عريضًا مع منظور لا يثبت راحة اليد، بينما Close-Grip يظهر مسارًا أضيق ومقبضًا مختلفًا.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "قبضات السحب العلوي بالكيبل"
+    },
+    {
+      "canonical": null,
+      "id": "row-grips-and-dead-stop",
+      "members": [
+        "bent-over-row",
+        "reverse-grip-barbell-row",
+        "pendlay-row"
+      ],
+      "nextStep": "راجع ما إذا كانت القبضة وحدها تستحق تعريفًا. أبقِ توقّف Pendlay الأرضي واضحًا عند تسمية العائلة.",
+      "reason": "Bent-Over وReverse Grip متقاربان جدًا في ميل الجذع ومسار البار، والمنظر الجانبي لا يوضح اليدين. Pendlay يبدأ من الأرض بجذع أقرب للأفق.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "تجديف البار والقبضة المعكوسة وPendlay"
+    },
+    {
+      "canonical": null,
+      "id": "front-raise-load",
+      "members": [
+        "front-raises",
+        "plate-front-raise",
+        "cable-front-raise"
+      ],
+      "nextStep": "احسم هل القرص يحتاج تصنيف معدة مستقلًا أو يبقى خيارًا للرفع الأمامي قبل دمج الهوية.",
+      "reason": "الدَمبل والقرص يرفعان أمام الجذع. القرص ممسوك باليدين وتظهر البكرة في النسخة الثالثة. فئة الأقراص غير معتمدة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "رفع أمامي بدمبل أو قرص"
+    },
+    {
+      "canonical": null,
+      "id": "hammer-curl-path",
+      "members": [
+        "hammer-curls",
+        "cross-body-hammer-curl",
+        "rope-hammer-curl"
+      ],
+      "nextStep": "قرّر إن كانت زاوية مسار الدمبل وحدها تستحق تاريخًا مستقلًا. أبقِ فرق مقاومة الكيبل ظاهرًا.",
+      "reason": "الصورة العابرة تقرّب الدمبل للصدر المقابل بدل مسار الساعد أمام الكتف. نسخة الحبل تستخدم بكرة منخفضة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "كيرل المطرقة المستقيم والعابر للجسم"
+    },
+    {
+      "canonical": null,
+      "id": "dumbbell-scaption-plane",
+      "members": [
+        "lateral-raises",
+        "dumbbell-scaption",
+        "front-raises"
+      ],
+      "nextStep": "اطلب زاوية علوية مائلة تُظهر فرق مستوى الرفع قبل تثبيت هوية مستقلة.",
+      "reason": "Scaption يظهر ارتفاع الذراعين بخط بين الأمامي والجانبي، لكن زاوية التصوير لا تثبت انحراف الذراع عن المستوى الجانبي.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "رفرفة الدمبل وScaption"
+    },
+    {
+      "canonical": null,
+      "id": "standing-twister-activity",
+      "members": [
+        "standing-twister",
+        "horizontal-cable-twist"
+      ],
+      "nextStep": "أجّل إتاحة المنصة حتى حسم نوع النشاط والقياس ونطاق المعدة.",
+      "reason": "منصة الوقوف تدير القدمين مع ثبات المقابض، بينما الكيبل يسحب الذراعين أفقيًا. لا يثبت المصدر ما إذا كانت منصة الدوران تسجّل كارديو أو تمرين قوة.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "منصة دوران واقفًا ودوران الكيبل"
+    },
+    {
+      "canonical": null,
+      "id": "flat-bench-implements",
+      "members": [
+        "bench-press",
+        "dumbbell-chest-press",
+        "smith-machine-bench-press"
+      ],
+      "nextStep": "",
+      "reason": "البار الحر يربط اليدين، والدمبلان مستقلان، وسميث يفرض مسار السكة. فرق المعدات والحمل يبرر تاريخًا منفصلًا.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضغط الصدر المستوي بالبار والدمبل وسميث"
+    },
+    {
+      "canonical": null,
+      "id": "floor-and-bench-press",
+      "members": [
+        "bench-press",
+        "barbell-floor-press",
+        "dumbbell-chest-press",
+        "dumbbell-floor-press"
+      ],
+      "nextStep": "",
+      "reason": "الأرض توقف نزول المرفق وتغير مدى الضغط، والبنش يتيح نزولًا مختلفًا. وزن الدمبلين والبار يبقى منفصلًا أيضًا.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "البنش المستوي وضغط الأرضية"
+    },
+    {
+      "canonical": null,
+      "id": "dumbbell-fly-plane",
+      "members": [
+        "dumbbell-fly",
+        "incline-dumbbell-fly",
+        "incline-dumbbell-press"
+      ],
+      "nextStep": "",
+      "reason": "في التفتيح المائل يظهر مسند مرتفع ومفصل واضح. المستوي يستخدم سطحًا مسطحًا، ونسخة الضغط تغيّر زاوية المرفق أكثر خلال الصعود.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "تفتيح الدمبل المستوي والمائل"
+    },
+    {
+      "canonical": null,
+      "id": "cable-fly-press-directions",
+      "members": [
+        "cable-crossover",
+        "cable-fly-low-to-high",
+        "standing-cable-chest-press"
+      ],
+      "nextStep": "",
+      "reason": "بكرات عليا والنهاية أسفل الصدر مقابل بكرات سفلية والنهاية أعلى الصدر. الضغط الواقف يغيّر زاوية المرفق ويخرج باليدين للأمام بدل قوس التفتيح.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "التفتيح العكسي في اتجاه الكيبل والضغط"
+    },
+    {
+      "canonical": null,
+      "id": "woodchopper-line",
+      "members": [
+        "cable-woodchopper",
+        "horizontal-cable-twist"
+      ],
+      "nextStep": "",
+      "reason": "يمتد الكيبل في الأولى من أعلى الكتف إلى الحوض المقابل، وفي الثانية يبدأ وينتهي عند مستوى أقرب للصدر. المدى وخط المقاومة مختلفان.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "دوران الكيبل الأفقي والقطري"
+    },
+    {
+      "canonical": null,
+      "id": "cable-vs-lying-leg-curl",
+      "members": [
+        "leg-curl",
+        "cable-lying-leg-curl",
+        "band-lying-leg-curl"
+      ],
+      "nextStep": "لا تُنشر نسخة الكيبل قبل تجهيز الإطارات والتصنيف المستقل.",
+      "reason": "الآلة تظهر ذراعًا ثابتًا بوسادة للكاحلين. الشريط يشد من نقطة تثبيت منخفضة. نسخة الكيبل تذكر وصلة كاحل وبكرة وتحتاج صورها، إذ ترث جهاز الليفر.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ثني الركبة مستلقيًا بالآلة والكيبل"
+    },
+    {
+      "canonical": null,
+      "id": "single-arm-lat-pulldown",
+      "members": [
+        "lat-pulldown",
+        "single-arm-cable-lat-pulldown"
+      ],
+      "nextStep": "يلزم التحقق بإطار أحادي خاص قبل النشر.",
+      "reason": "الصور المشتركة تظهر بارًا ثنائيًا ووضع الجلوس. وصف الأحادي يذكر وضع الركوع وتحميل ذراع واحدة، وهو إعداد مختلف يستحق المقارنة مستقلًا.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "سحب عمودي ثنائي وأحادي"
+    },
+    {
+      "canonical": null,
+      "id": "machine-leg-curl-postures",
+      "members": [
+        "leg-curl",
+        "seated-leg-curl",
+        "standing-leg-curl-machine"
+      ],
+      "nextStep": "",
+      "reason": "الصور تفرق بين الورك الممدود على البنش، والورك المثني جلوسًا، والدعم الواقف أحادي الطرف. أجهزة المقاومة وطول العضلات الخلفية يختلفان.",
+      "recommendation": "keep_separate",
+      "references": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/"
+      ],
+      "title": "ثني الركبة مستلقيًا وجالسًا وواقفًا"
+    },
+    {
+      "canonical": null,
+      "id": "leg-press-posture-and-ankle",
+      "members": [
+        "leg-press",
+        "single-leg-leg-press",
+        "leg-press-calf-raise",
+        "seated-leg-press"
+      ],
+      "nextStep": "",
+      "reason": "في السمانة تبقى زاوية الركبة شبه ثابتة ويتغير الكاحل، والأحادي يضغط بصفيحة واحدة من جهة واحدة. النسخة الأفقية تغيّر اتجاه السكة والمقعد.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضغط الساق المائل والأحادي ورفع السمانة"
+    },
+    {
+      "canonical": null,
+      "id": "hip-machine-opposite-actions",
+      "members": [
+        "hip-abduction-machine",
+        "hip-adduction-machine"
+      ],
+      "nextStep": "وضّح جهة الوسادة في إطارات الضم قبل اعتماد الدليل البصري.",
+      "reason": "بداية الأرجل معًا ثم تتباعد في التبعيد. الضم يبدأ متباعدًا وينتهي متقاربًا، واتجاه المقاومة ونقطة ضغط الوسادة يجب أن يكونا معكوسين.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضم الفخذ وتبعيده على الجهاز"
+    },
+    {
+      "canonical": null,
+      "id": "lunge-vs-fixed-split",
+      "members": [
+        "barbell-lunge",
+        "barbell-split-squat",
+        "bulgarian-split-squat",
+        "smith-machine-lunge"
+      ],
+      "nextStep": "",
+      "reason": "إطار البدء في الاندفاع يُظهر القدمين مجتمعتين، وفي Split Squat يُظهر الوقوف المتباعد. Bulgarian يسند القدم الخلفية على بنش، وسميث يغيّر مسار الحمل.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "اندفاع البار وSplit Squat بوقفة ثابتة"
+    },
+    {
+      "canonical": null,
+      "id": "bridge-and-hip-thrust",
+      "members": [
+        "barbell-glute-bridge",
+        "banded-glute-bridge",
+        "glute-bridge",
+        "hip-thrusts",
+        "bodyweight-hip-thrust",
+        "dumbbell-hip-thrust",
+        "smith-machine-hip-thrust"
+      ],
+      "nextStep": "",
+      "reason": "الجسر يثبت الكتفين على الأرض، وHip Thrust يسند أعلى الظهر على بنش ويغيّر مدى هبوط الورك. الصور تميّز الشريط حول الركبتين والبار أو الدمبل فوق الحوض وسكة سميث.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Glute Bridge وHip Thrust وطرق تحميلهما"
+    },
+    {
+      "canonical": null,
+      "id": "deadlift-loading",
+      "members": [
+        "deadlift",
+        "sumo-deadlift",
+        "trap-bar-deadlift",
+        "dumbbell-deadlift",
+        "kettlebell-deadlift",
+        "kettlebell-sumo-deadlift"
+      ],
+      "nextStep": "",
+      "reason": "البار التقليدي أمام الساقين، وTrap Bar يُحيط بالجسم بقبضة محايدة، والسومو يوسع الوقفة بشكل واضح وتدخل اليدان بينها. دمبل وكتل بيل يغيران نقطة الحمل.",
+      "recommendation": "keep_separate",
+      "references": [
+        "https://www.nsca.com/education/articles/tsac-report/the-deadlift-and-its-application-to-overall-performance/"
+      ],
+      "title": "الرفعة الميتة التقليدية والسومو وTrap Bar"
+    },
+    {
+      "canonical": null,
+      "id": "strict-press-vs-push-press",
+      "members": [
+        "overhead-press",
+        "push-press"
+      ],
+      "nextStep": "",
+      "reason": "الإطار الأول في Push Press يظهر ثني الركبتين قبل الصعود. الضغط الصارم يبدأ واقفًا مع ثبات الركبة. القوة المساعدة من الرجلين تغيّر التسجيل المقارن.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "الضغط الصارم والضغط بدفع الرجلين"
+    },
+    {
+      "canonical": null,
+      "id": "machine-and-free-dip",
+      "members": [
+        "dips",
+        "assisted-dip-machine",
+        "seated-dip-machine",
+        "bench-dip"
+      ],
+      "nextStep": "",
+      "reason": "المتوازي يحمل الجسم حرًا، وطراز المساعدة يضع الركبتين على منصة مقابلة للوزن، والجالس يدفع أذرع الجهاز من مقعد، وBench Dip يسند اليدين خلف الجسم.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Dips بوزن الجسم والمساعدة وضغط الجهاز الجالس"
+    },
+    {
+      "canonical": null,
+      "id": "machine-fly-vs-reverse",
+      "members": [
+        "pec-deck",
+        "reverse-pec-deck",
+        "rear-delt-fly"
+      ],
+      "nextStep": "",
+      "reason": "Pec Deck يضم الأذرع والظهر على المسند، والعكسي يفتح الأذرع والصدر على المسند. البديل الحر يرفع الدمبل من انحناء أمامي.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "تفتيح الصدر والتفتيح العكسي"
+    },
+    {
+      "canonical": null,
+      "id": "row-supported-implements",
+      "members": [
+        "chest-supported-dumbbell-row",
+        "chest-supported-t-bar-row",
+        "seal-row"
+      ],
+      "nextStep": "",
+      "reason": "المسندان الأولان مائلان مع مقاومة دمبلين أو ذراع محور ثابت. Seal Row يثبت الجذع أفقيًا فوق بنش مرتفع ويغيّر اتجاه السحب بالنسبة للجذع.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "التجديف المسنود بالدمبل وT-Bar وSeal Row"
+    },
+    {
+      "canonical": null,
+      "id": "running-vs-incline-walk",
+      "members": [
+        "treadmill-run",
+        "treadmill-incline-walk"
+      ],
+      "nextStep": "تسمية الحقول والسرعة والميل تعود إلى عقد الكارديو.",
+      "reason": "الجري يظهر رجلًا خلفية معلّقة مع وضع الذراعين للجري، والمشي يظهر انتقال قدمين على سطح مائل. الفرق في نمط الحركة، والميل وحده ليس سبب الفصل.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "الجري والمشي على السير"
+    },
+    {
+      "canonical": null,
+      "id": "cardio-apparatus",
+      "members": [
+        "rowing-machine",
+        "elliptical",
+        "stair-climber",
+        "ski-machine"
+      ],
+      "nextStep": "",
+      "reason": "الإطارات تظهر مجدّفًا جالسًا يمد الركبتين، وحركة قدمين بيضاوية على دواسات، وصعود درجات، وسحب مقابض من فوق الرأس في السكي.",
+      "recommendation": "keep_separate",
+      "references": [
+        "https://www.concept2.com/training/articles/multi-erg-workouts"
+      ],
+      "title": "التجديف والإليبتيكال والدرج والسكي"
+    },
+    {
+      "canonical": null,
+      "id": "burpee-vs-squat-thrust",
+      "members": [
+        "burpees",
+        "squat-thrust"
+      ],
+      "nextStep": "حافظ على التمييز البصري وأجّل القياس لعقد الكارديو.",
+      "reason": "Burpee يصوّر ملامسة الجذع تقريبًا للأرض وينتهي بقفزة رأسية. Squat Thrust يتوقف عند انتقال القدمين بين القرفصاء والبلانك.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Burpee وSquat Thrust"
+    },
+    {
+      "canonical": null,
+      "id": "jump-jack-vs-step-jack",
+      "members": [
+        "jumping-jacks",
+        "step-jack"
+      ],
+      "nextStep": "",
+      "reason": "الأولى تفتح القدمين في صورة قفز، والثانية تظهر خطوة جانبية بإطار وسط وبقاء قدم داعمة. سجّل الفرق عند تعريف نشاط الكارديو.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Jumping Jack وStep Jack"
+    },
+    {
+      "canonical": null,
+      "id": "jump-targets",
+      "members": [
+        "box-jump",
+        "jump-squat",
+        "tuck-jump"
+      ],
+      "nextStep": "",
+      "reason": "الصندوق هدف هبوط مرتفع، والقفز من القرفصاء يظهر مد الساقين في الهواء، وTuck Jump يضم الركبتين. نوع الهدف والمدى متمايزان.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "القفز على الصندوق والقفز العمودي"
+    },
+    {
+      "canonical": null,
+      "id": "prone-leg-curl-name",
+      "members": [
+        "leg-curl",
+        "seated-leg-curl",
+        "standing-leg-curl-machine"
+      ],
+      "nextStep": "راجع اسم Lying Machine Leg Curl للأصل واترك اسم العائلة للبحث.",
+      "reason": "الاسم الأصلي عام والصورة تظهر استلقاء على البطن على جهاز بذراع مبطنة. الاسمان الآخران يستخدمان وضعيتين موضحتين في أسمائهما.",
+      "recommendation": "rename",
+      "references": [],
+      "title": "توضيح وضعية Leg Curl"
+    },
+    {
+      "canonical": "bodyweight-squat",
+      "id": "bodyweight-squat-plural",
+      "members": [
+        "bodyweight-squat",
+        "bodyweight-squats"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "السجل الإضافي جمع الاسم ويرث نفس صور القرفصاء بوزن الجسم. لا يضيف معدة أو تعديلًا في وضع البداية.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "Bodyweight Squat وBodyweight Squats"
+    },
+    {
+      "canonical": "leg-curl",
+      "id": "lying-leg-curl-alias",
+      "members": [
+        "leg-curl",
+        "lying-leg-curl"
+      ],
+      "nextStep": "راجع الأسماء التي ستصبح مرادفات ووجهة ربط كل معرّف. يلزم اعتماد المالك قبل التطبيق.",
+      "reason": "السجل الإضافي يقدم وصفًا أدق لنفس صور جهاز الاستلقاء دون تغيير المعدات. معرّف المصدر Leg Curl هو الهدف المقترح.",
+      "recommendation": "merge",
+      "references": [],
+      "title": "مرادف ثني الركبة مستلقيًا"
+    },
+    {
+      "canonical": null,
+      "id": "kettlebell-carry-evidence",
+      "members": [
+        "dumbbell-front-rack-carry",
+        "kettlebell-front-rack-carry"
+      ],
+      "nextStep": "لا تنقل صور الدمبل للكتل بيل. حدد إذا كان اختلاف التثبيت والتحميل يحتاج تاريخًا مستقلًا.",
+      "reason": "صور الأصل تُظهر دمبلين عند الكتفين، والسجل الإضافي يصف استخدام الكتل بيل الذي يغيّر موضع تثبيت الحمل.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "حمل الوضع الأمامي بالدمبل والكتل بيل"
+    },
+    {
+      "canonical": null,
+      "id": "band-walk-direction",
+      "members": [
+        "band-lateral-walk",
+        "monster-walk"
+      ],
+      "nextStep": "اطلب إطارات تميز مسار الخطوة، ثم قرّر هل الفرق مؤثر في تسجيل التقدم.",
+      "reason": "الرسم المشترك يبين الاتساع يمينًا ويسارًا. وصف Monster Walk يضيف خطوة قطرية لا تظهر بوضوح في الإطارين الأماميين.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "خطوات الشريط الجانبية والقطرية"
+    },
+    {
+      "canonical": null,
+      "id": "generic-lunge-alias",
+      "members": [
+        "lunge",
+        "reverse-lunge"
+      ],
+      "nextStep": "اعتمد الاتجاه الذي يجب أن يدُل عليه الاسم في البحث، واطلب إطار انتقال عند الحاجة.",
+      "reason": "السجل Lunge عام ويشارك صورة Reverse Lunge. الصورتان تظهران الوقوف ووضع الانخفاض ولا تثبتان اتجاه أول خطوة وحدهما.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "الاندفاع العام والاندفاع العكسي"
+    },
+    {
+      "canonical": null,
+      "id": "flutter-and-scissor",
+      "members": [
+        "flutter-kicks",
+        "scissor-kicks"
+      ],
+      "nextStep": "قرّر هل التقاطع الأفقي تعريف مستقل. جهّز إطارات تبيّن اختلافه قبل اعتماد الاسم والصورة.",
+      "reason": "المرادف يرث صورتين لساقين تتحركان في المستوى الرأسي. الوصف الإضافي يذكر تقاطعًا أفقيًا مختلفًا لا يظهر في الصور.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "Flutter Kick وScissor Kicks"
+    },
+    {
+      "canonical": null,
+      "id": "overhead-extension-resistance",
+      "members": [
+        "overhead-triceps-extension",
+        "band-overhead-triceps-extension",
+        "cable-overhead-triceps-extension"
+      ],
+      "nextStep": "النسخة المرنة تحتاج إطاراتها قبل أن تُراجع للنشر.",
+      "reason": "الأصل يدعم وزن الدمبل بالجاذبية، ونسخة الكيبل تسحب من الخلف، بينما نسخة الشريط تصف مقاومة مرنة وتشارك صور الدمبل.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "تمديد الترايسبس فوق الرأس بالشريط والدمبل"
+    },
+    {
+      "canonical": null,
+      "id": "calf-raise-laterality",
+      "members": [
+        "calf-raises",
+        "single-leg-calf-raise"
+      ],
+      "nextStep": "",
+      "reason": "النسخة الأحادية تثني الساق الحرة بينما الأخرى تحمل الجسم على القدمين. يتغير توزيع الوزن ويمكن مقارنة التقدم لكل جهة.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "رفع السمانة على العتبة بقدم أو قدمين"
+    },
+    {
+      "canonical": null,
+      "id": "incline-horizontal-leg-press",
+      "members": [
+        "leg-press",
+        "leg-press-moving-plate"
+      ],
+      "nextStep": "",
+      "reason": "الجهاز المائل ينقل الحمل على سكة مائلة ويُسند الظهر في وضع أقرب للاستلقاء. الجهاز الأفقي يُبقي الجذع جالسًا ويُنقل الحمل على سكة أفقية.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضغط الساق المائل والأفقي"
+    },
+    {
+      "canonical": null,
+      "id": "pushdown-band-vs-cable",
+      "members": [
+        "band-tricep-pushdown",
+        "tricep-pushdowns"
+      ],
+      "nextStep": "",
+      "reason": "بدايتا الإطارين قريبتان في زاوية الكاميرا ووضع المرفقين. نسخة الشريط ترسم خط مقاومة مرنًا مثبتًا قرب الأعلى، بينما تظهر البكرة وحزمة الأوزان المتحركة في الكيبل.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضغط الترايسبس للأسفل بالشريط والكيبل"
+    },
+    {
+      "canonical": null,
+      "id": "close-grip-bench-identity",
+      "members": [
+        "bench-press",
+        "close-grip-bench-press"
+      ],
+      "nextStep": "اطلب زاوية واحدة للمقارنة وتحقق من عرض القبضة ومسار المرفق. لا تعتمد سجلًا مستقلًا من الاسم وحده.",
+      "reason": "النسختان تستخدمان البار الحر والبنش المستوي. يُرى البار جانبيًا في الأصل ومن الأمام في Close-Grip، ويختلف ترشيح العضلة من الصدر إلى الترايسبس.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "ضغط البنش العادي وضيق القبضة"
+    },
+    {
+      "canonical": null,
+      "id": "goblet-squat-implements",
+      "members": [
+        "goblet-squat",
+        "kettlebell-goblet-squat"
+      ],
+      "nextStep": "قرّر إن كان اختلاف نقطة تثبيت الحمل وفئة المعدة مؤثرًا بما يكفي لتاريخين مستقلين.",
+      "reason": "وضع الحمل أمام الصدر والمدى متقاربان. في الأولى يظهر دمبل عمودي بقبضة قرب رأسه، وفي الثانية كتل بيل بقبضة على المقبض.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "Goblet Squat بالدمبل أو الكتل بيل"
+    },
+    {
+      "canonical": null,
+      "id": "side-plank-leverage",
+      "members": [
+        "side-plank",
+        "knee-side-plank"
+      ],
+      "nextStep": "احسم كيف يظهر هذا التقدم في السجل قبل تثبيت هويتين أو تجميعهما.",
+      "reason": "البلانك الكامل يضع الدعم على القدمين، والنسخة الأخرى تثني الركبتين وتحمّل نقطة دعم أقرب للحوض. يمكن أن تمثل النسخة الثانية مرحلة تقدم.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "البلانك الجانبي على القدمين أو الركبتين"
+    },
+    {
+      "canonical": null,
+      "id": "machine-row-mechanism",
+      "members": [
+        "machine-row",
+        "seated-cable-row",
+        "machine-high-row"
+      ],
+      "nextStep": "تحقق من نوع اتصال المقبض في Machine Row وهل توضّح الصور جهازًا مختلفًا. أبقِ فرق High Row ظاهرًا.",
+      "reason": "صور Seated Machine Row وSeated Cable Row تظهران مقاومة أمامية شبه أفقية، مع اختلاف المقعد ودعم القدمين. High Row يظهر ذراعين مرتفعين ومسارًا نازلًا.",
+      "recommendation": "needs_more_review",
+      "references": [],
+      "title": "تجديف الجهاز والتجديف الجالس بالكيبل"
+    },
+    {
+      "canonical": null,
+      "id": "bench-angle-press",
+      "members": [
+        "bench-press",
+        "incline-bench-press",
+        "decline-bench-press"
+      ],
+      "nextStep": "",
+      "reason": "الدعم يضع الجذع أفقيًا، أو يرفع الرأس، أو يخفضه ويثبت القدمين. يتغير اتجاه المقاومة بالنسبة للجذع وتصير مقارنة الحمل أوضح في سجلات منفصلة.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "ضغط البنش المستوي والمائل والمنحدر"
+    },
+    {
+      "canonical": null,
+      "id": "pullover-resistance-line",
+      "members": [
+        "dumbbell-pullover",
+        "machine-pullover",
+        "straight-arm-pulldown"
+      ],
+      "nextStep": "",
+      "reason": "الدمبل يُحمل بالاستلقاء على بنش، والجهاز يحدد قوسًا من الجلوس، والكيبل يسحب من بكرة عالية مع الوقوف. تختلف مقاومة القوس رغم تشابه حركة الكتف.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Pullover بالدمبل والجهاز وStraight-Arm Pulldown"
+    },
+    {
+      "canonical": null,
+      "id": "machine-calf-postures",
+      "members": [
+        "seated-calf-raise-machine",
+        "standing-calf-raise-machine",
+        "smith-machine-calf-raise"
+      ],
+      "nextStep": "",
+      "reason": "النسخة الجالسة تقاوم فوق الفخذين والركبة مثنية، والواقفة تحمل عبر الكتفين، بينما تبدو سكة سميث ثابتة حول البار. اختلاف زاوية الركبة والتحميل واضح.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "رفع السمانة على الجهاز جالسًا وواقفًا"
+    },
+    {
+      "canonical": null,
+      "id": "squat-machine-mechanisms",
+      "members": [
+        "hack-squat",
+        "pendulum-squat",
+        "v-squat"
+      ],
+      "nextStep": "طابق أشكال الأجهزة مع مراجع مصنّعيها قبل اعتماد الصور باعتبارها تمثل آليات محددة.",
+      "reason": "Hack Squat يظهر عربة بسكة مائلة، وPendulum يظهر ذراعًا دوارة من خلف المسند، وV-Squat يظهر منصة مع ذراع تحميل وارتكاز كتف مختلفين.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "Hack Squat وPendulum Squat وV-Squat"
+    },
+    {
+      "canonical": null,
+      "id": "machine-chest-press-angle",
+      "members": [
+        "chest-press-machine",
+        "plate-loaded-incline-chest-press"
+      ],
+      "nextStep": "",
+      "reason": "الأول يدفع مقابض جهاز مكدّس أفقيًا من الجلوس، والثاني يُظهر ذراع رافعة بأقراص ومسار ضغط قطري إلى أعلى.",
+      "recommendation": "keep_separate",
+      "references": [],
+      "title": "الضغط الأفقي والضغط المائل المحمّل بالأقراص"
+    }
+  ],
+  "records": {
+    "alternating-dumbbell-curl": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "الإطاران يمثّلان ذراعين متبادلتين، ولا يعرضان بداية حركة الذراع نفسها ونهايتها. اطلب إطارات توضح التناوب.",
+        "roles": []
+      }
+    },
+    "assisted-dip-machine": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "تظهر الركبتان مسنودتين في الإطارين، لكن اتصال المنصة بثقل المساعدة غير واضح. تحقّق من الجهاز ومسند الركبة.",
+        "roles": []
+      }
+    },
+    "assisted-pull-up": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "مسند الركبة وموضع المقابض يتداخلان مع إطار الجهاز. طابق إعداد المساعدة مع جهاز موثوق.",
+        "roles": []
+      }
+    },
+    "back-extensions": {
+      "name": {
+        "proposed": "45-Degree Back Extension",
+        "reason": "الإطاران يوضحان مقعدًا مائلًا مع تثبيت الرجلين. الاسم المحدد يميزه عن مقاعد التمديد الأفقية."
+      }
+    },
+    "band-bicep-curl": {
+      "name": {
+        "proposed": "Resistance Band Biceps Curl",
+        "reason": "الصورتان تظهران شريطًا تحت القدمين وثني المرفق. الصياغة تثبت المعدة والاسم العضلي."
+      }
+    },
+    "band-lateral-walk": {
+      "classification": {
+        "equipment": "resistanceBand",
+        "primaryMuscles": [
+          "glutesAndHips"
+        ],
+        "reason": "الشريط الصغير حول الفخذين يوفّر مقاومة ويظهر الإطار اتساع الخطوة جانبيًا. التصنيف تحت الأرداف والوركين مع شريط مقاومة ملائم لترشيح قوة."
+      }
+    },
+    "band-leg-extension": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "الصورة تظهر مد الركبة على بنش، لكن اتصال الشريط بالكاحل ونقطة تثبيته ضعيفا الوضوح. حسّن زاوية التصوير قبل اعتمادها.",
+        "roles": []
+      }
+    },
+    "band-row": {
+      "name": {
+        "proposed": "Seated Resistance Band Row",
+        "reason": "الرسومان يظهران الجلوس على الأرض مع تثبيت الشريط حول القدمين."
+      }
+    },
+    "battle-rope-alternating-waves": {
+      "media": {
+        "action": "separate_image",
+        "reason": "الأصل المصوّر يظهر الذراعين في مرحلة متزامنة. النسخة المتناوبة تحتاج إطارات مخصصة تبين مرحلة كل ذراع.",
+        "roles": []
+      }
+    },
+    "bench-dip": {
+      "classification": {
+        "reason": "تظهر اليدان على المقعد خلف الجسم. حسم ما إذا كان البنش دعمًا تُسقطه الفئة شرط لإغلاق التصنيف."
+      }
+    },
+    "bent-over-row": {
+      "name": {
+        "proposed": "Barbell Bent-Over Row",
+        "reason": "الصور تعرض البار الحر في ميل الجذع ويجب تمييزه عن سميث والدمبل."
+      }
+    },
+    "biceps-curl": {
+      "name": {
+        "proposed": "Standing Dumbbell Curl",
+        "reason": "Biceps Curl اسم عائلة عام. الصور تُظهر كلا الدمبلين والوقوف."
+      }
+    },
+    "box-jump": {
+      "classification": {
+        "reason": "الصندوق ظاهر في البداية والنهاية وهو هدف الهبوط. فئته مؤجلة ضمن سياسة المعدات المتخصصة."
+      }
+    },
+    "cable-curl": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "إطار البداية قريب من نسخة الذراع الواحدة. زاوية الجانب تحجب الذراع البعيدة. يلزم أن يظهر المقبض واليدان.",
+        "roles": []
+      }
+    },
+    "cable-external-rotation": {
+      "media": {
+        "action": "replace_image",
+        "reason": "الفرق بين وضعَي البداية والنهاية غير مقروء، ومقارنة البكسلات توافق ضعف الفصل. أظهر انتقال الساعد للخارج مع ثبات العضد.",
+        "roles": [
+          "end"
+        ]
+      }
+    },
+    "cable-lying-leg-curl": {
+      "classification": {
+        "equipment": "cable",
+        "primaryMuscles": [
+          "hamstrings"
+        ],
+        "reason": "وصف النسخة يذكر كيبلًا ووصلة كاحل. تبقى العضلة الخلفية للفخذ هي المقترح، مع التحقق من الإعداد المستقل قبل التطبيق."
+      },
+      "media": {
+        "action": "separate_image",
+        "reason": "إطارات المصدر تعرض ذراع جهاز Prone Leg Curl، وليست بكرة كيبل وحزام كاحل.",
+        "roles": []
+      }
+    },
+    "cable-reverse-curl": {
+      "classification": {
+        "reason": "المعدة الموصوفة كيبل والقبضة معكوسة. حسم أولوية الساعدين أو البايسبس يتطلب مرجعًا مطابقًا وصورة تظهر وضع اليد."
+      },
+      "media": {
+        "action": "separate_image",
+        "reason": "صور الأصل تعرض بار EZ في اليدين. يلزم إظهار البكرة والقبضة المعكوسة معًا.",
+        "roles": []
+      }
+    },
+    "cable-shrug": {
+      "media": {
+        "action": "replace_image",
+        "reason": "بداية الإطار تُبرز عمود بكرة واحدًا ونهاية الإطار تُظهر أعمدة وخطوط كيبل مختلفة. حافظ على نفس البكرات والمسار.",
+        "roles": [
+          "end"
+        ]
+      }
+    },
+    "calf-raises": {
+      "classification": {
+        "reason": "القدمان على عتبة في الإطارين، والاسم لا يوضح أن العتبة تتيح انخفاض الكعب. حدد وضع المعدات أو أعد تصوير نسخة الأرض."
+      }
+    },
+    "captains-chair-knee-raise": {
+      "classification": {
+        "equipment": "machines",
+        "reason": "تظهر وسادات الساعدين ومسند الظهر في كاميرا الجانب. اقتراح معاملتها فئة أجهزة إذا شملت الفئة محطات وزن الجسم."
+      }
+    },
+    "dead-hang": {
+      "classification": {
+        "primaryMuscles": [
+          "forearms"
+        ],
+        "reason": "الصورة تُظهر تعليقًا ثابتًا ومرفقين ممدودين. إذا كان المقصود Passive Dead Hang لتتبّع القبضة، فالساعدان اختيار مناسب للعرض. افصل هذا المعنى عن تعليق نشط للكتف."
+      }
+    },
+    "decline-crunch": {
+      "classification": {
+        "reason": "البنش المائل ذو مثبت القدمين جزء من التعريف. ينبغي حسم تمثيله في الفئات بدل وصفه تمرينًا من دون معدات."
+      }
+    },
+    "decline-push-up": {
+      "classification": {
+        "reason": "القدمان على بنش مرتفع في الإطارين. حدد سياسة معدات الدعم المطلوبة قبل تعيين الفئة."
+      }
+    },
+    "dips": {
+      "classification": {
+        "reason": "المتوازي ظاهر في الرسم، والفئة الحالية معلّقة. وضع الجذع في الإطارات لا يكفي لحسم تركيز الصدر مقابل الترايسبس."
+      }
+    },
+    "dragon-flag": {
+      "classification": {
+        "reason": "البنش ونقطة تثبيت اليدين جزء أساسي من وضعية الصورة. احسم تصنيف الدعم قبل الإصدار."
+      }
+    },
+    "dumbbell-chest-press": {
+      "name": {
+        "proposed": "Flat-Bench Dumbbell Press",
+        "reason": "الدمبلان والبنش المستوي ظاهران. الاسم يميّز البنش المائل والأرضية."
+      }
+    },
+    "dumbbell-floor-press": {
+      "media": {
+        "action": "replace_image",
+        "reason": "يوجد شريط/جزء مقطوع ظاهر أعلى إطار النهاية. ثبّت تكوين الخلفية من دون أي أثر منفصل.",
+        "roles": [
+          "end"
+        ]
+      }
+    },
+    "dumbbell-front-rack-carry": {
+      "classification": {
+        "reason": "الإطارات تبيّن وضع حمل ومشي، لكن لا تبيّن قياسًا للتقدم. احسم قاعدة المدة مقابل المسافة وتبويب الجذع ضمن تتبع القوة."
+      },
+      "media": {
+        "action": "needs_more_review",
+        "reason": "صورتا الوقوف والخطوة لا تظهران تعاقب المشي. راجع صلاحية صورة ثابتة بعد تحديد هوية الحمل.",
+        "roles": []
+      }
+    },
+    "dumbbell-kickback": {
+      "name": {
+        "proposed": "Dumbbell Triceps Kickback",
+        "reason": "الإطاران يظهران دمبلًا ومد المرفق مع دعم اليد على بنش."
+      }
+    },
+    "dumbbell-pullover": {
+      "classification": {
+        "reason": "اليد تمر من فوق الصدر إلى خلف الرأس. الصورة وحدها لا تحسم أولوية الصدر مقابل اللاتس، فراجع مرجعًا مطابقًا قبل تعديل العضلة."
+      }
+    },
+    "dumbbell-row": {
+      "name": {
+        "proposed": "Bench-Supported One-Arm Dumbbell Row",
+        "reason": "يرتكز الجسم على البنش ويتحرك دمبل واحد، على خلاف التجديف المسنود بالصدر."
+      }
+    },
+    "dumbbell-shrug": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "موضع الكتفين بين الإطارين متقارب جدًا بالحجم المصغر. استخدم قصًا يوضح الارتفاع مع ثبات اليدين.",
+        "roles": []
+      }
+    },
+    "elliptical": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "تكاد الساقان والمقابض في الموضع نفسه في الصورتين. إذا كان العرض المتحرك مطلوبًا فلتُظهر الإطارات أطوارًا مختلفة.",
+        "roles": []
+      }
+    },
+    "face-pulls": {
+      "name": {
+        "proposed": "Cable Face Pull",
+        "reason": "البكرة العالية ظاهرة والمقبض يتحرك إلى مستوى الوجه."
+      }
+    },
+    "flutter-kicks": {
+      "media": {
+        "action": "replace_image",
+        "reason": "تظهر الساق نفسها أعلى في الإطارين. يلزم تبديل موضع الساقين لإظهار الحركة بوضوح.",
+        "roles": [
+          "end"
+        ]
+      }
+    },
+    "foam-rolling-upper-back": {
+      "classification": {
+        "reason": "بكرة تحرير عضلي واضحة. لا تتوفر عضلة رئيسية أو فئة معدة معتمدة لهذا النوع ضمن سجل القوة الحالي."
+      },
+      "scope": "الرسم يبيّن بكرة تحت أعلى الظهر. صنّفه Mobility / Recovery بانتظار تحديد نطاق هذا النوع، فقرار الكارديو لا يحسمه."
+    },
+    "front-raises": {
+      "name": {
+        "proposed": "Dumbbell Front Raise",
+        "reason": "الإطارات تظهر الدمبل في وضع الرفع الأمامي. الاسم العام يتداخل مع القرص والكيبل."
+      }
+    },
+    "goblet-squat": {
+      "classification": {
+        "equipment": "dumbbell",
+        "reason": "تظهر في الصورة قبضة دمبل عمودي. ثبّت فئة الدمبل عند قبول الاسم المقترح للتمييز عن كتل بيل."
+      },
+      "name": {
+        "proposed": "Dumbbell Goblet Squat",
+        "reason": "وزن الصورة دمبل عمودي عند الصدر، والنسخة الأخرى تستخدم كتل بيل."
+      }
+    },
+    "hammer-curls": {
+      "name": {
+        "proposed": "Dumbbell Hammer Curl",
+        "reason": "تظهر الدمبلات الحرة والقبضة المحايدة، وهي تختلف عن حبل الكيبل."
+      }
+    },
+    "high-knees": {
+      "media": {
+        "action": "replace_image",
+        "reason": "يقارب الإطاران صور Marching in Place على مستوى البكسل والوضع؛ الرسوم لا تُميّز نمط الهرولة من المشي.",
+        "roles": [
+          "start",
+          "end"
+        ]
+      }
+    },
+    "hip-abduction-machine": {
+      "name": {
+        "proposed": "Seated Machine Hip Abduction",
+        "reason": "الصورة تعرض جهاز تبعيد جالسًا، وللمكتبة نسخة كيبل واقفة."
+      }
+    },
+    "hip-adduction-machine": {
+      "classification": {
+        "reason": "اعتماد فئة الوركين للمقربات يتوقف على سياسة العضلات. وسوم glutes في المصدر لا تصف الضم كما يظهر في الإطارات."
+      },
+      "media": {
+        "action": "needs_more_review",
+        "reason": "التسلسل معكوس عن حركة التبعيد. تحتاج جهة وسادات المقاومة إلى زاوية توضّح أنها تعمل أثناء الضم.",
+        "roles": []
+      },
+      "name": {
+        "proposed": "Seated Machine Hip Adduction",
+        "reason": "تتحرك الفخذان للداخل في جهاز جالس. الاسم يميّز الحركة عن تبعيد الفخذ."
+      }
+    },
+    "hip-thrusts": {
+      "name": {
+        "proposed": "Barbell Hip Thrust",
+        "reason": "الإطاران يظهران بارًا فوق الحوض ودعم أعلى الظهر ببنش."
+      }
+    },
+    "incline-push-up": {
+      "classification": {
+        "reason": "اليدان على بنش مرتفع في الإطارين. حدد سياسة معدات الدعم المطلوبة قبل تعيين الفئة."
+      }
+    },
+    "kettlebell-clean": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "الكتل بيل تنتقل من قرب الساق إلى وضع الحامل عند الكتف، لكن انتقالها ومسند الرسغ غير ظاهرين بين الإطارين.",
+        "roles": []
+      }
+    },
+    "kettlebell-press": {
+      "classification": {
+        "equipment": "kettlebell",
+        "primaryMuscles": [
+          "shoulders"
+        ],
+        "reason": "الصور تظهر ضغطًا عموديًا فوق الرأس. المصدر يوسم التمرين chest / push-h، بينما تصنيف الأكتاف الحالي هو المقترح للتثبيت."
+      },
+      "name": {
+        "proposed": "Single-Arm Kettlebell Overhead Press",
+        "reason": "إطار النهاية فوق الرأس والذراع المقابلة لا تحمل وزنًا. الاسم العام لا يصف اتجاه الضغط."
+      }
+    },
+    "kettlebell-snatch": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "الإطاران يقفزان من أسفل إلى فوق الرأس، ولا يتضح مسار الحمل أو استقراره على الرسغ في النهاية.",
+        "roles": []
+      }
+    },
+    "lat-pulldown": {
+      "name": {
+        "proposed": "Wide-Grip Lat Pulldown",
+        "reason": "البار الطويل واليدان قرب طرفيه في إطار البداية. انتظر حسم القبضات قبل تثبيت العرض."
+      }
+    },
+    "lateral-raises": {
+      "name": {
+        "proposed": "Dumbbell Lateral Raise",
+        "reason": "يظهر دمبلان، وتوجد نسختان مستقلتان بمقاومة مختلفة من الكيبل والجهاز."
+      }
+    },
+    "leg-curl": {
+      "name": {
+        "proposed": "Lying Machine Leg Curl",
+        "reason": "الصور تظهر الاستلقاء على البطن وذراع الجهاز حول الكاحل."
+      }
+    },
+    "leg-press": {
+      "name": {
+        "proposed": "Incline Sled Leg Press",
+        "reason": "السكة مائلة والجسم مستند إلى مسند. الاسم يميّز الجهاز الأفقي."
+      }
+    },
+    "leg-press-calf-raise": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "زاويتا الكاحل قريبتان والسكة تقطع مقدمة القدم من المشهد. أظهر الكعب ووضع القدم على الصفيحة.",
+        "roles": []
+      }
+    },
+    "leg-raises": {
+      "media": {
+        "action": "replace_image",
+        "reason": "في أسفل إطار البداية تظهر قدم إضافية منفصلة أسفل الحد الأفقي، وهي أثر رسم ظاهر بالحجم الكامل.",
+        "roles": [
+          "start"
+        ]
+      },
+      "name": {
+        "proposed": "Lying Leg Raise",
+        "reason": "الرسوم تُظهر وضعية الاستلقاء ورفع القدمين، وهي تختلف عن النسخة المعلّقة."
+      }
+    },
+    "machine-row": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "يبدو خط السحب قابلاً للخلط مع التجديف الجالس بالكيبل. تحقّق من نوع الذراع أو نقطة اتصال المقاومة قبل تثبيت الاسم.",
+        "roles": []
+      }
+    },
+    "mountain-climbers": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "الإطاران الأماميان المتشابهان يصعّبان رؤية تبديل الركبة المتقدمة. اطلب زاوية توضّح الطرفين إن لزم عرض الانتقال.",
+        "roles": []
+      }
+    },
+    "muscle-up": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "إطار الوسط والنهاية يعرضان ارتفاعًا فوق العارضة، لكن القبضتين ومرور الكتفين فوق العارضة يحتاجان مراجعة متخصصة.",
+        "roles": []
+      }
+    },
+    "overhead-press": {
+      "name": {
+        "proposed": "Standing Barbell Overhead Press",
+        "reason": "الصور تظهر الوقوف والبار الحر، والاسم يميّز سميث والدمبل."
+      }
+    },
+    "overhead-triceps-extension": {
+      "name": {
+        "proposed": "Standing Dumbbell Overhead Triceps Extension",
+        "reason": "المصدر يرسم دمبلًا فوق الرأس والتمرين واقفًا."
+      }
+    },
+    "plate-front-raise": {
+      "classification": {
+        "reason": "الإطارات تعرض قرص مقاومة واحدًا ممسوكًا باليدين. لا توجد فئة plate في العقد الحالي."
+      }
+    },
+    "preacher-curl": {
+      "name": {
+        "proposed": "EZ-Bar Preacher Curl",
+        "reason": "إطارا الأداء يظهران بارًا منحنيًا ومقعدًا مسنودًا، بجانب نسختي الدمبل والجهاز."
+      }
+    },
+    "reverse-grip-barbell-row": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "تتشابه وضعية Bent-Over Row مع هذه النسخة، والصورة الجانبية لا تكشف اتجاه راحتي اليدين بوضوح.",
+        "roles": []
+      }
+    },
+    "rope-pushdown": {
+      "media": {
+        "action": "separate_image",
+        "reason": "المقبض الصلب في الأصل لا يوضح التنفيذ بالحبل. يلزم تبديل الصور إذا عُرّفت نسخة الحبل مستقلًا.",
+        "roles": []
+      }
+    },
+    "rowing-machine": {
+      "name": {
+        "proposed": "Indoor Rowing",
+        "reason": "اسم الجهاز عام، والرسم يظهر استخدامه في التجديف الجالس مع مروحة أمامية."
+      }
+    },
+    "russian-twists": {
+      "classification": {
+        "reason": "التصنيف الحالي noEquipment، بينما تُظهر الصورتان كرة طبية. اختر دعم فئة هذه المعدة أو اطلب صورًا لنسخة دون حمل."
+      },
+      "media": {
+        "action": "needs_more_review",
+        "reason": "تظهر كرة طبية في الإطارين مع أن تصنيف الهوية الحالية دون معدات. ثبّت هوية النسخة قبل اختيار الصورة.",
+        "roles": []
+      },
+      "name": {
+        "proposed": "Medicine Ball Russian Twist",
+        "reason": "كرة طبية واضحة بين الكفين في الإطارين. يقترن الاسم بحسم التصنيف أو استبدال الرسم إذا كانت الهوية المقصودة دون حمل."
+      }
+    },
+    "shrugs": {
+      "media": {
+        "action": "replace_image",
+        "reason": "الفارق الظاهر في مستوى الكتفين ضئيل جدًا، والإطاران قريبان تقنيًا. اطلب نهاية توضّح رفع الكتف.",
+        "roles": [
+          "end"
+        ]
+      },
+      "name": {
+        "proposed": "Barbell Shrug",
+        "reason": "البار الحر ظاهر، والاسم يميّزه عن الدمبل والكيبل وسميث."
+      }
+    },
+    "single-arm-cable-curl": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "نهاية الحركة تُظهر حلقة يد واحدة، لكن زوج الصور قريب من الكيرل العام. اختر زاوية تميّز دور الذراع الحرة.",
+        "roles": []
+      }
+    },
+    "single-arm-cable-lat-pulldown": {
+      "classification": {
+        "equipment": "cable",
+        "primaryMuscles": [
+          "back"
+        ],
+        "reason": "وصف النسخة يذكر سحب كيبل بذراع واحدة من الركوع. الظهر والكيبل مقترحان، ويلزم التأكد من الصورة المستقلة."
+      },
+      "media": {
+        "action": "separate_image",
+        "reason": "صور الأصل تعرض البار الثنائي ومقعدًا. يلزم تصوير الركوع ومقبض الذراع الواحدة.",
+        "roles": []
+      }
+    },
+    "single-leg-calf-raise": {
+      "classification": {
+        "reason": "يظهر دعم القدم الواحدة على عتبة. فئة العتبة قيد القرار، ويلزم إبقاء النسخة الأحادية مميّزة عن الثنائية."
+      }
+    },
+    "skull-crushers": {
+      "name": {
+        "proposed": "EZ-Bar Lying Triceps Extension",
+        "reason": "يظهر بار EZ والبنش وتهيمن حركة المرفق. يمكن إبقاء Skull Crusher مرادفًا."
+      }
+    },
+    "sliding-hamstring-curl": {
+      "classification": {
+        "reason": "انزلاق الكعب هو اختلاف التنفيذ هنا. الصورة لا تُظهر المنشفة بوضوح وفئة الدعم غير محسومة."
+      }
+    },
+    "smith-machine-shrug": {
+      "media": {
+        "action": "replace_image",
+        "reason": "إطارا سميث قريبان تقنيًا ولا يظهر الانتقال في الكتفين بوضوح. ثبت السكك والذراعين وميّز نهاية الحركة.",
+        "roles": [
+          "end"
+        ]
+      }
+    },
+    "spider-curl": {
+      "name": {
+        "proposed": "EZ-Bar Spider Curl",
+        "reason": "يظهر الاستناد بالصدر على البنش المائل مع بار EZ والذراعين حرّتين أسفل الكتفين."
+      }
+    },
+    "standing-twister": {
+      "classification": {
+        "reason": "منصة دوران ثابتة وذراعان على مقابضها. لم تُحسم ملاءمتها كسجل قوة أو نوع آخر."
+      },
+      "scope": "نوع النشاط غير محسوم. شكل الجهاز لا يكفي لاعتماد المنصة ضمن الكارديو أو تمارين القوة."
+    },
+    "stiff-leg-deadlift": {
+      "media": {
+        "action": "separate_image",
+        "reason": "RDL بالبار هو مصدر الإطارات. يلزم توضيح وضع الركبة والمدى ومكان البدء إذا بقيت هذه النسخة مستقلة.",
+        "roles": []
+      }
+    },
+    "sumo-squat": {
+      "name": {
+        "proposed": "Dumbbell Sumo Squat",
+        "reason": "تظهر وقفة واسعة ودمبل متدلٍ بين الساقين، على خلاف Goblet Squat."
+      }
+    },
+    "table-inverted-row": {
+      "classification": {
+        "primaryMuscles": [
+          "back"
+        ],
+        "reason": "يدعم المشهد أن الظهر هو المجموعة الرئيسية لحركة التجديف. الطاولة لازمة للتنفيذ المصوّر وفئتها تحتاج قرارًا."
+      }
+    },
+    "trap-bar-deadlift": {
+      "classification": {
+        "reason": "إطار البداية يظهر ثني ركبة أكبر من الرفعة التقليدية. Trap Bar معدة مميزة في المصدر، والفئة العامة barbell لا ينبغي أن تمحو اسمها أو هوية تتبعها."
+      }
+    },
+    "tricep-pushdowns": {
+      "media": {
+        "action": "needs_more_review",
+        "reason": "في نهاية الأصل المقبض قطعة صلبة قصيرة. لا تعرض هذه الصور فرق طرفي الحبل في السجل الإضافي.",
+        "roles": []
+      },
+      "name": {
+        "proposed": "Cable Triceps Pushdown",
+        "reason": "البكرة العالية والمقبض القصير واضحان. الاسم يحدد الكيبل ويترك شكل المقبض للقرار."
+      }
+    },
+    "upright-row": {
+      "name": {
+        "proposed": "Barbell Upright Row",
+        "reason": "البار موجود في اليدين ويجري الرفع إلى الصدر. الاسم يميزه عن الدمبل والكيبل."
+      }
+    },
+    "walking-lunge": {
+      "media": {
+        "action": "separate_image",
+        "reason": "إطارا دمبل Lunge لا يثبتان السفر للأمام. يلزم عرض انتقال القدم الثانية إذا بقيت هوية Walking Lunge.",
+        "roles": []
+      }
+    }
+  },
+  "reviewDate": "2026-11-27",
+  "screened": [
+    "air-bike",
+    "alternating-dumbbell-curl",
+    "archer-push-up",
+    "arnold-press",
+    "assisted-dip-machine",
+    "assisted-pull-up",
+    "back-extensions",
+    "band-bicep-curl",
+    "band-chest-press",
+    "band-deadlift",
+    "band-glute-kickback",
+    "band-lat-pulldown",
+    "band-lateral-raise",
+    "band-lateral-walk",
+    "band-leg-extension",
+    "band-lying-leg-curl",
+    "band-overhead-press",
+    "band-pull-apart",
+    "band-pull-aparts",
+    "band-row",
+    "band-tricep-pushdown",
+    "banded-glute-bridge",
+    "barbell-curl",
+    "barbell-floor-press",
+    "barbell-glute-bridge",
+    "barbell-lunge",
+    "barbell-split-squat",
+    "battle-rope-alternating-waves",
+    "bear-plank",
+    "bench-dip",
+    "bench-press",
+    "bent-over-row",
+    "biceps-curl",
+    "bicycle-crunch",
+    "bodyweight-hip-thrust",
+    "bodyweight-squat",
+    "box-jump",
+    "bulgarian-split-squat",
+    "burpees",
+    "cable-crossover",
+    "cable-crunch",
+    "cable-curl",
+    "cable-external-rotation",
+    "cable-fly-low-to-high",
+    "cable-front-raise",
+    "cable-kickback",
+    "cable-lateral-raise",
+    "cable-lying-leg-curl",
+    "cable-overhead-triceps-extension",
+    "cable-pull-through",
+    "cable-reverse-curl",
+    "cable-shrug",
+    "cable-triceps-kickback",
+    "cable-upright-row",
+    "cable-woodchopper",
+    "calf-raises",
+    "captains-chair-knee-raise",
+    "chest-press-machine",
+    "chest-supported-dumbbell-row",
+    "chest-supported-t-bar-row",
+    "chin-up",
+    "clap-push-up",
+    "close-grip-bench-press",
+    "close-grip-lat-pulldown",
+    "concentration-curl",
+    "cossack-squat",
+    "cross-body-hammer-curl",
+    "crunches",
+    "curtsy-lunge",
+    "dead-hang",
+    "deadlift",
+    "decline-bench-press",
+    "decline-crunch",
+    "decline-push-up",
+    "deficit-push-up",
+    "dips",
+    "dragon-flag",
+    "dumbbell-bench-press",
+    "dumbbell-chest-press",
+    "dumbbell-curl",
+    "dumbbell-deadlift",
+    "dumbbell-decline-press",
+    "dumbbell-floor-press",
+    "dumbbell-fly",
+    "dumbbell-front-rack-carry",
+    "dumbbell-hip-thrust",
+    "dumbbell-kickback",
+    "dumbbell-lunge",
+    "dumbbell-preacher-curl",
+    "dumbbell-pullover",
+    "dumbbell-reverse-wrist-curl",
+    "dumbbell-row",
+    "dumbbell-scaption",
+    "dumbbell-shoulder-press",
+    "dumbbell-shrug",
+    "dumbbell-skull-crusher",
+    "dumbbell-upright-row",
+    "elliptical",
+    "exercise-bike",
+    "ez-bar-curl",
+    "face-pulls",
+    "flat-bench-press",
+    "flutter-kicks",
+    "foam-rolling-upper-back",
+    "front-raises",
+    "front-squat",
+    "goblet-squat",
+    "hack-squat",
+    "hammer-curls",
+    "hamstring-curl",
+    "high-knees",
+    "hip-abduction-machine",
+    "hip-adduction-machine",
+    "hip-thrusts",
+    "horizontal-cable-twist",
+    "hyperextension",
+    "incline-bench-press",
+    "incline-dumbbell-curl",
+    "incline-dumbbell-fly",
+    "incline-dumbbell-press",
+    "incline-push-up",
+    "jump-rope",
+    "jump-squat",
+    "jumping-jacks",
+    "kettlebell-clean",
+    "kettlebell-deadlift",
+    "kettlebell-goblet-lunge",
+    "kettlebell-goblet-squat",
+    "kettlebell-press",
+    "kettlebell-row",
+    "kettlebell-snatch",
+    "kettlebell-sumo-deadlift",
+    "kettlebell-swing",
+    "knee-side-plank",
+    "landmine-squat",
+    "lat-pulldown",
+    "lateral-raises",
+    "leg-curl",
+    "leg-extension",
+    "leg-press",
+    "leg-press-calf-raise",
+    "leg-press-moving-plate",
+    "leg-raises",
+    "lying-triceps-extension",
+    "machine-abdominal-crunch",
+    "machine-fly",
+    "machine-glute-kickback",
+    "machine-high-row",
+    "machine-lateral-raise",
+    "machine-preacher-curl",
+    "machine-pullover",
+    "machine-row",
+    "machine-triceps-extension",
+    "meadows-row",
+    "military-press",
+    "mountain-climbers",
+    "muscle-up",
+    "neutral-grip-pull-up",
+    "neutral-grip-seated-row",
+    "oblique-crunch",
+    "overhead-press",
+    "overhead-triceps-extension",
+    "pec-deck",
+    "pendlay-row",
+    "pendulum-squat",
+    "plate-front-raise",
+    "plate-loaded-incline-chest-press",
+    "preacher-curl",
+    "pull-up",
+    "reverse-fly",
+    "reverse-grip-barbell-row",
+    "reverse-grip-lat-pulldown",
+    "reverse-lunge",
+    "reverse-pec-deck",
+    "rope-hammer-curl",
+    "rope-pushdown",
+    "rowing-machine",
+    "russian-twists",
+    "seal-row",
+    "seated-cable-row",
+    "seated-calf-raise-machine",
+    "seated-dip-machine",
+    "seated-dumbbell-curl",
+    "seated-leg-curl",
+    "seated-leg-press",
+    "seated-row",
+    "shadow-boxing",
+    "shoulder-press-machine",
+    "shrugs",
+    "side-lateral-raise",
+    "side-plank",
+    "single-arm-cable-curl",
+    "single-arm-cable-lat-pulldown",
+    "single-arm-cable-row",
+    "single-leg-calf-raise",
+    "single-leg-leg-press",
+    "skull-crushers",
+    "sliding-hamstring-curl",
+    "smith-machine-bench-press",
+    "smith-machine-bent-over-row",
+    "smith-machine-calf-raise",
+    "smith-machine-hip-thrust",
+    "smith-machine-incline-press",
+    "smith-machine-lunge",
+    "smith-machine-overhead-press",
+    "smith-machine-romanian-deadlift",
+    "smith-machine-shrug",
+    "smith-machine-squat",
+    "spider-curl",
+    "squat",
+    "stair-climber",
+    "standing-cable-chest-press",
+    "standing-cable-hip-abduction",
+    "standing-calf-raise-machine",
+    "standing-knee-drive",
+    "standing-leg-curl-machine",
+    "standing-twister",
+    "stiff-leg-deadlift",
+    "straight-arm-pulldown",
+    "sumo-deadlift",
+    "sumo-squat",
+    "suspension-biceps-curl",
+    "t-bar-row",
+    "table-inverted-row",
+    "trap-bar-deadlift",
+    "treadmill-run",
+    "tricep-pushdowns",
+    "upright-row",
+    "v-bar-row",
+    "v-squat",
+    "walking-lunge",
+    "wall-sit",
+    "wide-grip-lat-pulldown",
+    "windshield-wipers"
+  ]
+}

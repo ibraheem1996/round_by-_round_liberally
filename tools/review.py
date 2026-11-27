@@ -7,6 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from catalog import EQUIPMENT, MUSCLES, ROOT, build_id_map, index_sources, read_inputs, unique_names, unique_object, validate_inputs
+from identity_review import read_identity, save_decision
 from media import inspect_media, review_status, source_path
 from owner_review import EditConflict, read_owner_review, save_edit
 from report import REASONS
@@ -16,6 +17,7 @@ ASSETS = {
     '/': ('index.html', 'text/html; charset=utf-8'),
     '/review.css': ('review.css', 'text/css; charset=utf-8'),
     '/review.js': ('review.js', 'text/javascript; charset=utf-8'),
+    '/identity.js': ('identity.js', 'text/javascript; charset=utf-8'),
 }
 
 
@@ -53,7 +55,7 @@ def review_catalog(inputs, media):
                     *ids[key].get('searchAliasesEn', []),
                 ]),
                 'source': {field: src[field] for field in (
-                    'muscles', 'equipment', 'equipmentLabel', 'machineType', 'difference', 'view',
+                    'muscles', 'equipment', 'equipmentLabel', 'machineType', 'difference', 'view', 'category',
                 ) if field in src},
                 'parentSource': None,
                 'related': [{'id': match, 'kind': 'variant' if match not in bases else 'comparison'} for match in matches],
@@ -118,6 +120,15 @@ class ReviewHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.valid_host():
             return
+        if self.path == '/api/identity':
+            try:
+                data = read_identity(self.server.root, self.server.raw)
+            except (OSError, ValueError) as error:
+                self.log_error('%s', error)
+                self.json_response(HTTPStatus.INTERNAL_SERVER_ERROR, {'error': 'unable to read identity audit'})
+            else:
+                self.json_response(HTTPStatus.OK, data)
+            return
         if self.path == '/api/catalog':
             try:
                 owner = read_owner_review(self.server.root, self.server.raw)
@@ -148,31 +159,25 @@ class ReviewHandler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.valid_host():
             return
-        if self.path != '/api/review':
+        if self.path not in ('/api/review', '/api/identity'):
             self.json_response(HTTPStatus.NOT_FOUND, {'error': 'route unavailable'})
             return
         if self.headers.get_all('Origin') != [self.server.origin]:
             self.json_response(HTTPStatus.FORBIDDEN, {'error': 'unexpected Origin'})
             return
         lengths = self.headers.get_all('Content-Length', [])
+        limit = 16384 if self.path == '/api/identity' else 4096
         if (self.headers.get('Transfer-Encoding') or self.headers.get_content_type() != 'application/json'
                 or len(lengths) != 1 or not lengths[0].isascii() or not lengths[0].isdigit()
-                or len(lengths[0]) > 4 or not 0 < int(lengths[0]) <= 4096):
+                or len(lengths[0]) > 5 or not 0 < int(lengths[0]) <= limit):
             self.json_response(HTTPStatus.BAD_REQUEST, {'error': 'invalid JSON request headers'})
             return
         try:
             data = json.loads(self.rfile.read(int(lengths[0])).decode(), object_pairs_hook=unique_object)
-            if not isinstance(data, dict) or set(data) != {'section', 'id', 'previous', 'value'}:
-                raise ValueError('invalid review request')
-            key = data['id']
-            if not isinstance(key, str) or key not in self.server.records:
-                raise ValueError('unknown review record')
-            frames = self.server.records[key]['frames']
-            owner = save_edit(
-                self.server.root, self.server.raw, data['section'], key, data['previous'], data['value'],
-                [frame['role'] for frame in frames],
-                [frame['role'] for frame in frames if frame['status'] == 'decoded'],
-            )
+            if self.path == '/api/identity':
+                result = {'review': save_decision(self.server.root, self.server.raw, data)}
+            else:
+                result = {'owner': self.save_first_review(data)}
         except EditConflict as error:
             self.json_response(HTTPStatus.CONFLICT, {'error': str(error)})
         except ValueError as error:
@@ -181,7 +186,20 @@ class ReviewHandler(BaseHTTPRequestHandler):
             self.log_error('%s', error)
             self.json_response(HTTPStatus.INTERNAL_SERVER_ERROR, {'error': 'unable to save owner review'})
         else:
-            self.json_response(HTTPStatus.OK, {'owner': owner})
+            self.json_response(HTTPStatus.OK, result)
+
+    def save_first_review(self, data):
+        if not isinstance(data, dict) or set(data) != {'section', 'id', 'previous', 'value'}:
+            raise ValueError('invalid review request')
+        key = data['id']
+        if not isinstance(key, str) or key not in self.server.records:
+            raise ValueError('unknown review record')
+        frames = self.server.records[key]['frames']
+        return save_edit(
+            self.server.root, self.server.raw, data['section'], key, data['previous'], data['value'],
+            [frame['role'] for frame in frames],
+            [frame['role'] for frame in frames if frame['status'] == 'decoded'],
+        )
 
 
 def main():

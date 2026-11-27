@@ -6,6 +6,7 @@
   <title>مراجعة التمارين · Round by Round</title>
   <link rel="stylesheet" href="/review.css">
   <script src="/review.js" defer></script>
+  <script src="/identity.js" defer></script>
 </head>
 <body>
   <header class="topbar">
@@ -18,7 +19,12 @@
       </div>
     </div>
   </header>
-  <main class="workspace" id="workspace" aria-busy="true">
+  <main class="workspace">
+    <nav class="review-tabs" aria-label="جولات المراجعة">
+      <button type="button" id="open-catalog" aria-pressed="true">مراجعة المكتبة</button>
+      <button type="button" id="open-identity" aria-pressed="false">تدقيق الهوية</button>
+    </nav>
+    <section id="workspace" aria-busy="true">
     <div class="intro">
       <div>
         <h1>مراجعة مكتبة التمارين</h1>
@@ -58,6 +64,33 @@
         <article id="detail" class="panel"></article>
       </section>
     </div>
+    </section>
+    <section id="identity-workspace" aria-label="تدقيق الهوية" hidden>
+      <div class="intro">
+        <div><h1>تدقيق هوية التمارين</h1><p id="identity-summary" role="status"></p></div>
+        <button type="button" id="reload-identity">تحديث النتائج</button>
+      </div>
+      <p class="alert" id="identity-warning" role="alert" hidden></p>
+      <div class="identity-layout" id="identity-layout" hidden>
+        <aside class="panel identity-queue" aria-label="نتائج تدقيق الهوية">
+          <nav id="identity-filters" class="groups" aria-label="أقسام التدقيق"></nav>
+          <div class="filters">
+            <label>بحث في التدقيق<input type="search" id="identity-search" placeholder="الاسم أو المعرّف أو المرادف"></label>
+            <p id="identity-count" class="results-line" aria-live="polite"></p>
+          </div>
+          <div class="queue-list" id="identity-results"></div>
+        </aside>
+        <div class="identity-content">
+          <div class="review-navigation">
+            <button type="button" id="identity-previous">→ السابق</button>
+            <span id="identity-position"></span>
+            <button type="button" id="identity-next">التالي ←</button>
+          </div>
+          <p id="identity-feedback" class="save-status" role="status"></p>
+          <article class="panel" id="identity-detail"></article>
+        </div>
+      </div>
+    </section>
   </main>
   <dialog id="preview-dialog" aria-labelledby="preview-title">
     <div class="preview-header">

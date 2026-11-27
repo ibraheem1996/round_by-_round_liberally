@@ -71,10 +71,15 @@ class EditConflict(ValueError):
 def save_edit(root, raw, section, key, previous, entry, roles, decoded):
     validate_edit(section, entry, roles, decoded)
     path = owner_path(root)
+    return save_review_entry(path, lambda: read_owner_review(root, raw), section, key, previous, entry)
+
+
+def save_review_entry(path, read_review, section, key, previous, entry):
+    """Update one entry under the curation lock and preserve other saved reviews."""
     directory = os.open(path.parent, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
     try:
         fcntl.flock(directory, fcntl.LOCK_EX)
-        review = read_owner_review(root, raw)
+        review = read_review()
         if review[section].get(key) != previous:
             raise EditConflict('this review changed in another tab')
         review[section][key] = entry

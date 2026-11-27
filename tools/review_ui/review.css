@@ -154,3 +154,48 @@ dialog > p { font-size: .84rem; line-height: 1.65; margin-top: .65rem; }
   .frame-grid { grid-template-columns: repeat(auto-fit, minmax(min(110px, 100%), 1fr)); }
   .metadata, .photo-controls { grid-template-columns: minmax(0, 1fr); }
 }
+
+.review-tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.3rem; }
+.review-tabs button { font-weight: 700; }
+.review-tabs button[aria-pressed="true"] { background: var(--forest); color: #f1f8e9; }
+.identity-layout { display: grid; grid-template-columns: minmax(225px, 270px) minmax(0, 1fr); gap: 1rem; align-items: start; }
+.identity-queue { position: sticky; top: 1rem; min-width: 0; overflow: hidden; padding-top: .7rem; }
+.identity-queue .queue-list { max-height: clamp(180px, calc(100vh - 425px), 58vh); }
+.identity-content { min-width: 0; }
+#identity-detail > header h2 { margin-bottom: .5rem; overflow-wrap: anywhere; }
+#identity-warning { margin-bottom: .75rem; }
+.audit-reason { display: grid; gap: .5rem; background: #edf2e9; border-radius: 8px; padding: .85rem; margin-top: .7rem; line-height: 1.55; font-size: .87rem; }
+.audit-reason a { width: fit-content; }
+.audit-reason li { overflow-wrap: anywhere; }
+.audit-members { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; padding: 0 clamp(.75rem, 2vw, 1.4rem) 1rem; }
+.audit-member:only-child { grid-column: 1 / -1; }
+.audit-member { display: grid; align-content: start; gap: .55rem; min-width: 0; border: 1px solid var(--line); border-radius: 10px; padding: .75rem; background: #f9fbf6; font-size: .83rem; }
+.audit-member-header { display: flex; flex-wrap: wrap; align-items: start; justify-content: space-between; gap: .35rem; min-width: 0; }
+.audit-member-header h3 { font-size: 1rem; }
+.audit-identifiers, .audit-mappings li { display: grid; gap: .3rem; min-width: 0; }
+.audit-identifiers { color: var(--muted); font-family: ui-monospace, monospace; font-size: .73rem; }
+.audit-caption { color: var(--muted); line-height: 1.45; }
+.audit-frames { grid-template-columns: repeat(auto-fit, minmax(min(90px, 100%), 1fr)); gap: .3rem; }
+.audit-frames .frame-link, .audit-frames .frame-placeholder { height: clamp(115px, 14vw, 200px); }
+.audit-frames .frame-link { display: block; overflow: hidden; }
+.audit-frames .panorama .frame-link { height: clamp(85px, 11vw, 145px); }
+.audit-frames figcaption { padding: .4rem; }
+.audit-member-data { display: grid; grid-template-columns: minmax(98px, .65fr) 1fr; margin: 0; gap: .5rem; line-height: 1.4; }
+.audit-member-data dt { color: var(--muted); }
+.audit-member-data dd { margin: 0; overflow-wrap: anywhere; }
+.audit-issues { margin-top: 0; }
+.audit-mapping-box h3 { font-size: .95rem; margin: .3rem 0 .55rem; }
+.audit-mappings li { padding: .55rem 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; font-size: .86rem; }
+.audit-decision label { display: grid; gap: .3rem; font-size: .85rem; }
+.audit-decision textarea { font: inherit; color: var(--ink); padding: .55rem; resize: vertical; border: 1px solid var(--line); border-radius: 8px; }
+.audit-decision > button { justify-self: start; }
+@media (max-width: 850px) {
+  .identity-layout { grid-template-columns: minmax(0, 1fr); }
+  .identity-queue { position: static; }
+  .identity-queue .queue-list { max-height: 210px; }
+}
+@media (max-width: 610px) {
+  .audit-members { grid-template-columns: minmax(0, 1fr); }
+  .audit-frames .frame-link { height: clamp(100px, 35vw, 175px); }
+  .audit-frames .panorama .frame-link { height: clamp(75px, 25vw, 125px); }
+}
