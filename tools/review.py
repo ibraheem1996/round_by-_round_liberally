@@ -7,6 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from catalog import EQUIPMENT, MUSCLES, ROOT, build_id_map, index_sources, read_inputs, unique_names, unique_object, validate_inputs
+from final_review import approve_final, final_state, save_draft
 from identity_review import read_identity, save_decision
 from media import inspect_media, review_status, source_path
 from owner_review import EditConflict, read_owner_review, save_edit
@@ -18,6 +19,7 @@ ASSETS = {
     '/review.css': ('review.css', 'text/css; charset=utf-8'),
     '/review.js': ('review.js', 'text/javascript; charset=utf-8'),
     '/identity.js': ('identity.js', 'text/javascript; charset=utf-8'),
+    '/final.js': ('final.js', 'text/javascript; charset=utf-8'),
 }
 
 
@@ -120,6 +122,15 @@ class ReviewHandler(BaseHTTPRequestHandler):
     def do_GET(self):
         if not self.valid_host():
             return
+        if self.path == '/api/final':
+            try:
+                data = final_state(self.server.root)
+            except (OSError, ValueError) as error:
+                self.log_error('%s', error)
+                self.json_response(HTTPStatus.INTERNAL_SERVER_ERROR, {'error': 'unable to read the curated catalog'})
+            else:
+                self.json_response(HTTPStatus.OK, data)
+            return
         if self.path == '/api/identity':
             try:
                 data = read_identity(self.server.root, self.server.raw)
@@ -159,14 +170,14 @@ class ReviewHandler(BaseHTTPRequestHandler):
     def do_POST(self):
         if not self.valid_host():
             return
-        if self.path not in ('/api/review', '/api/identity'):
+        if self.path not in ('/api/review', '/api/identity', '/api/final-review', '/api/final-approve'):
             self.json_response(HTTPStatus.NOT_FOUND, {'error': 'route unavailable'})
             return
         if self.headers.get_all('Origin') != [self.server.origin]:
             self.json_response(HTTPStatus.FORBIDDEN, {'error': 'unexpected Origin'})
             return
         lengths = self.headers.get_all('Content-Length', [])
-        limit = 16384 if self.path == '/api/identity' else 4096
+        limit = 4096 if self.path == '/api/review' else 16384
         if (self.headers.get('Transfer-Encoding') or self.headers.get_content_type() != 'application/json'
                 or len(lengths) != 1 or not lengths[0].isascii() or not lengths[0].isdigit()
                 or len(lengths[0]) > 5 or not 0 < int(lengths[0]) <= limit):
@@ -176,6 +187,10 @@ class ReviewHandler(BaseHTTPRequestHandler):
             data = json.loads(self.rfile.read(int(lengths[0])).decode(), object_pairs_hook=unique_object)
             if self.path == '/api/identity':
                 result = {'review': save_decision(self.server.root, self.server.raw, data)}
+            elif self.path == '/api/final-review':
+                result = save_draft(self.server.root, data)
+            elif self.path == '/api/final-approve':
+                result = approve_final(self.server.root, data)
             else:
                 result = {'owner': self.save_first_review(data)}
         except EditConflict as error:

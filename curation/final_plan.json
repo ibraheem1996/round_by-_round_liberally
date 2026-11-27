@@ -1,0 +1,399 @@
+{
+  "difficulty": {
+    "bodyweight-squat": [
+      "beginner",
+      "https://www.acefitness.org/resources/everyone/exercise-library/135/bodyweight-squat/"
+    ],
+    "crunches": [
+      "beginner",
+      "https://www.acefitness.org/resources/everyone/exercise-library/52/crunch/"
+    ],
+    "jump-squat": [
+      "beginner",
+      "https://www.acefitness.org/resources/everyone/exercise-library/experience/beginner/?page=7"
+    ],
+    "knee-side-plank": [
+      "beginner",
+      "https://www.acefitness.org/resources/everyone/exercise-library/equipment/no-equipment/?page=6"
+    ],
+    "side-plank": [
+      "intermediate",
+      "https://www.acefitness.org/resources/everyone/exercise-library/equipment/no-equipment/?page=6"
+    ]
+  },
+  "editorialMerges": [
+    {
+      "reason": "الوقوف والدمبل ومسار الثني نفسها. ترتيب الذراعين وضع أداء ضمن سجل الوزن والتكرار.",
+      "sources": [
+        "alternating-dumbbell-curl"
+      ],
+      "target": "biceps-curl"
+    },
+    {
+      "reason": "القبضة المحايدة والمقاومة الحرة مشتركتان. اختلاف الوجهة عبر الجذع يبقى ضمن اسم بحث لنفس سجل الدمبل.",
+      "sources": [
+        "cross-body-hammer-curl"
+      ],
+      "target": "hammer-curls"
+    },
+    {
+      "reason": "الصور تعرض نفس البار وميل الجذع والسحب إلى الجذع. القبضة خيار في تجديف البار؛ بقي Pendlay مستقلًا لبدء كل تكرار على الأرض.",
+      "sources": [
+        "reverse-grip-barbell-row"
+      ],
+      "target": "bent-over-row"
+    },
+    {
+      "reason": "يبقى الجلوس والسحب العمودي ثنائي الطرف إلى الأمام على الجهاز نفسه. تُجمع القبضات تحت سجل واحد، ويبقى السحب الأحادي راكعًا منفصلًا.",
+      "sources": [
+        "close-grip-lat-pulldown",
+        "reverse-grip-lat-pulldown"
+      ],
+      "target": "lat-pulldown"
+    },
+    {
+      "reason": "ينتمي السحب الحر بمقابض متوازية إلى سجل العقلة العام. أبقي Chin-Up باسم مستقل لقبضة الاستلقاء المتداولة وفرق ميكانيكا العضد والمرفق.",
+      "sources": [
+        "neutral-grip-pull-up"
+      ],
+      "target": "pull-up"
+    },
+    {
+      "reason": "سجل الاسم الإضافي يستعمل الضغط الصارم نفسه فوق الرأس، ولا يظهر دفعًا بالرجلين أو إعدادًا مستقلًا.",
+      "sources": [
+        "military-press"
+      ],
+      "target": "overhead-press"
+    },
+    {
+      "reason": "السجل الإضافي يحيل إلى الجهاز نفسه مستلقيًا. بقي الاسم البديل مؤهلًا بوضع الاستلقاء كي لا يختلط بثني الركبة جالسًا.",
+      "sources": [
+        "hamstring-curl"
+      ],
+      "target": "leg-curl"
+    },
+    {
+      "reason": "المقعد والمقاومة الأفقية ووضع الجذع مشتركة. يُحفظ نوع المقبض كصيغة بحث دون اشتراط تاريخ مستقل.",
+      "sources": [
+        "neutral-grip-seated-row",
+        "v-bar-row"
+      ],
+      "target": "seated-cable-row"
+    },
+    {
+      "reason": "الحبل ملحق للبكرة العالية لنفس مد المرفق. معروضات التعريف تبقى للمقبض القصير ولا تمثّل هيئة الحبل.",
+      "sources": [
+        "rope-pushdown"
+      ],
+      "target": "tricep-pushdowns"
+    },
+    {
+      "reason": "الضغط الأفقي جلوسًا ونمط تسجيل الحمل مشتركان. يُحفظ فرق حركة المقعد أو اللوحة في الأسماء والمصدر، أما السكة المائلة فتبقى مستقلة.",
+      "sources": [
+        "leg-press-moving-plate"
+      ],
+      "target": "seated-leg-press"
+    }
+  ],
+  "equipmentOverrides": {
+    "bench-dip": [
+      null,
+      "Bench",
+      "مقعد ثابت"
+    ],
+    "bodyweight-hip-thrust": [
+      null,
+      "Bench for upper-back support",
+      "مقعد لإسناد أعلى الظهر"
+    ],
+    "box-jump": [
+      null,
+      "Plyometric box",
+      "صندوق قفز"
+    ],
+    "cable-lying-leg-curl": [
+      "cable",
+      "Low pulley and ankle strap",
+      "بكرة منخفضة ووصلة كاحل"
+    ],
+    "cable-reverse-curl": [
+      "cable",
+      "Low pulley and straight bar",
+      "بكرة منخفضة ومقبض مستقيم"
+    ],
+    "calf-raises": [
+      null,
+      "Step edge",
+      "عتبة ثابتة"
+    ],
+    "captains-chair-knee-raise": [
+      null,
+      "Captain’s chair",
+      "محطة رفع الركبتين بمساند الساعدين"
+    ],
+    "decline-crunch": [
+      null,
+      "Decline bench with foot support",
+      "مقعد منحدر بمثبت للقدمين"
+    ],
+    "decline-push-up": [
+      null,
+      "Bench for feet",
+      "مقعد لرفع القدمين"
+    ],
+    "deficit-push-up": [
+      null,
+      "Low hand supports",
+      "دعامتان منخفضتان لليدين"
+    ],
+    "dips": [
+      null,
+      "Parallel bars",
+      "عارضتان متوازيتان"
+    ],
+    "dragon-flag": [
+      null,
+      "Bench with hand anchor",
+      "مقعد بنقطة تثبيت لليدين"
+    ],
+    "incline-push-up": [
+      null,
+      "Bench for hands",
+      "مقعد لرفع اليدين"
+    ],
+    "plate-front-raise": [
+      null,
+      "Weight plate",
+      "قرص أوزان"
+    ],
+    "reverse-fly": [
+      "dumbbell",
+      "Dumbbells",
+      "دمبل"
+    ],
+    "single-arm-cable-lat-pulldown": [
+      "cable",
+      "High pulley and single handle",
+      "بكرة عالية ومقبض أحادي"
+    ],
+    "single-leg-calf-raise": [
+      null,
+      "Step edge",
+      "عتبة ثابتة"
+    ],
+    "sliding-hamstring-curl": [
+      null,
+      "Sliders or towel",
+      "وسائد انزلاق أو منشفة"
+    ],
+    "stiff-leg-deadlift": [
+      "barbell",
+      "Barbell",
+      "بار"
+    ],
+    "table-inverted-row": [
+      null,
+      "Sturdy support at table height",
+      "دعامة ثابتة بارتفاع طاولة"
+    ],
+    "walking-lunge": [
+      "noEquipment",
+      "Bodyweight",
+      "وزن الجسم"
+    ]
+  },
+  "exclusions": {
+    "foam-rolling-upper-back": "تعافٍ وتدليك ذاتي بأداة رغوية. لا يقدم تعريفًا لتقدّم القوة أو نشاط كارديو مستقلًا.",
+    "standing-twister": "دوران خفيف على منصة بلا مقاومة واضحة أو نشاط هوائي مستقل. يتوفر دوران الجذع بالكيبل بمقاومة محددة."
+  },
+  "matchingVariantImages": {
+    "exercise-bike": "تطابق سجل الاسم مع الدراجة الثابتة في وسم المصدر وصورتها ذات المقابض الثابتة. يشير اعتماد الأصل في هذا الموضع إلى مصدر الصورة فقط.",
+    "reverse-fly": "مرادف للرفرفة العكسية بالدمبل نفسه، ويشير المصدر إلى نفس وضع الانحناء وفتح الذراعين. لا يدخل السجل المستبعد كتعريف ثانٍ."
+  },
+  "mediaOverrides": {
+    "cable-shrug": {
+      "action": "replace_image",
+      "reason": "يتبدل عدد أعمدة البكرة ومسار الكيبل بوضوح. يلزم رسم زوج بمعدة واحدة ثابتة.",
+      "roles": [
+        "start",
+        "end"
+      ]
+    },
+    "deficit-push-up": {
+      "action": "needs_more_review",
+      "reason": "تحتاج الدعامتان إلى زاوية تبيّن مستوى اليدين ومدى النزول الإضافي بوضوح.",
+      "roles": []
+    },
+    "dumbbell-chest-press": {
+      "action": "replace_image",
+      "reason": "أعلى الإطار يقص الدمبلان في الوضع العلوي. إطار النهاية صالح كصورة مؤقتة، ويحتاج الوضع العلوي إطارًا واضحًا.",
+      "roles": [
+        "start"
+      ]
+    },
+    "elliptical": {
+      "action": "static",
+      "reason": "صورة البداية تميّز جهاز الإليبتيكال. وضعية النهاية قريبة جدًا منها، لذا اختيرت صورة بطاقة ثابتة.",
+      "roles": [
+        "start"
+      ]
+    },
+    "russian-twists": {
+      "action": "replace_image",
+      "reason": "الإطاران يظهران كرة طبية، بينما التعريف يحافظ على هوية وزن الجسم. يلزم زوج بإعداد مطابق.",
+      "roles": [
+        "start",
+        "end"
+      ]
+    },
+    "stiff-leg-deadlift": {
+      "action": "separate_image",
+      "reason": "الرسم الموروث من الرفعة الرومانية لا يثبت وضع الركبة ومدى النسخة المقصودة.",
+      "roles": []
+    },
+    "table-inverted-row": {
+      "action": "needs_more_review",
+      "reason": "الرسم يُظهر طاولة منزلية بلا ما يثبت صلاحية الدعم. يلزم رسم لتعليق موثوق على دعامة ثابتة بنفس الارتفاع ومسار السحب.",
+      "roles": []
+    }
+  },
+  "mergeAliases": {
+    "band-pull-aparts": [
+      "Band Pull Aparts"
+    ],
+    "bodyweight-squats": [
+      "Bodyweight Squats"
+    ],
+    "dumbbell-curl": [
+      "Standing Dumbbell Curl"
+    ],
+    "hamstring-curl": [
+      "Lying Hamstring Curl"
+    ],
+    "lying-triceps-extension": [
+      "EZ-Bar Lying Triceps Extension"
+    ],
+    "machine-fly": [
+      "Machine Chest Fly"
+    ],
+    "monster-walk": [
+      "Lateral Monster Walk"
+    ],
+    "seated-row": [
+      "Seated Cable Row"
+    ],
+    "side-lateral-raise": [
+      "Dumbbell Side Lateral Raise"
+    ],
+    "skipping": [
+      "Skipping Rope"
+    ]
+  },
+  "muscleOverrides": {
+    "back-extensions": [
+      "lowerBack",
+      "الجذع يتحرك على مقعد 45°؛ تصنيفه تمديد أسفل الظهر وفق هوية التعريف، مع مساهمة الورك."
+    ],
+    "band-deadlift": [
+      "glutes",
+      "الفرد من مفصل الورك مع الشريط هو النمط الأساسي الظاهر في الإطارات."
+    ],
+    "band-lateral-walk": [
+      "hipAbductors",
+      "الشريط يعاكس انتقال الفخذ جانبًا، والفئة المخصصة للتبعيد متاحة الآن."
+    ],
+    "cable-lying-leg-curl": [
+      "hamstrings",
+      "ثني الركبة مع وصلة الكاحل في سجل المصدر."
+    ],
+    "cable-reverse-curl": [
+      "forearms",
+      "القبضة العلوية تميز نسخة الكيرل العكسي. اختيرت فئة الساعد لعرض التمرين وثُبّت دور ثني المرفق في الهوية."
+    ],
+    "cable-shrug": [
+      "traps",
+      "رفع لوحي الكتف مع ثبات المرفقين."
+    ],
+    "dead-hang": [
+      "forearms",
+      "هوية التعليق السلبي للقبضة، من دون سحب أو حركة للكتف."
+    ],
+    "dumbbell-shrug": [
+      "traps",
+      "رفع لوحي الكتف مع الدمبل."
+    ],
+    "hip-abduction-machine": [
+      "hipAbductors",
+      "الفخذان يتحركان بعيدًا عن خط الوسط ضد وسادات الجهاز."
+    ],
+    "hip-adduction-machine": [
+      "adductors",
+      "حركة ضم الفخذين تجاه خط الوسط، وتخصص المجموعة للفخذ الداخلي."
+    ],
+    "reverse-fly": [
+      "shoulders",
+      "الفتح العكسي بالدمبل المقصود للكتف الخلفي."
+    ],
+    "shrugs": [
+      "traps",
+      "رفع لوحي الكتف بالبار؛ فئة الترابيس باتت مستقلة."
+    ],
+    "single-arm-cable-lat-pulldown": [
+      "back",
+      "سحب علوي أحادي براحة واحدة؛ الهوية الأساسية سحب الظهر."
+    ],
+    "smith-machine-shrug": [
+      "traps",
+      "رفع لوحي الكتف ضد بار سميث."
+    ],
+    "standing-cable-hip-abduction": [
+      "hipAbductors",
+      "تبعيد الساق جانبًا ضد شد الكيبل."
+    ],
+    "stiff-leg-deadlift": [
+      "hamstrings",
+      "مد الورك مع ركبة شبه مستقيمة يميز النسخة المقصودة عن الرفعة التقليدية."
+    ],
+    "table-inverted-row": [
+      "back",
+      "يُسحب الجذع أفقيًا باتجاه سطح دعم ثابت."
+    ],
+    "walking-lunge": [
+      "quads",
+      "تكرار الاندفاع مع التقدم للأمام بوزن الجسم."
+    ]
+  },
+  "preferredRoles": {
+    "back-extensions": "end",
+    "band-row": "end",
+    "bench-press": "end",
+    "biceps-curl": "end",
+    "bodyweight-squat": "end",
+    "box-jump": "end",
+    "cable-front-raise": "end",
+    "chest-press-machine": "end",
+    "dumbbell-row": "end",
+    "hip-abduction-machine": "end",
+    "leg-extension": "end",
+    "reverse-pec-deck": "end",
+    "rowing-machine": "end",
+    "seated-cable-row": "end",
+    "single-arm-cable-row": "end",
+    "standing-cable-hip-abduction": "end"
+  },
+  "references": {
+    "bench-grip": "https://pubmed.ncbi.nlm.nih.gov/28713459/",
+    "cardio-apparatus": "https://www.concept2.com/training/articles/multi-erg-workouts",
+    "chin-up": "https://pubmed.ncbi.nlm.nih.gov/21068680/",
+    "leg-curl-posture": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7969179/"
+  },
+  "trackingOverrides": {
+    "cable-lying-leg-curl": "weightReps",
+    "cable-reverse-curl": "weightReps",
+    "reverse-fly": "weightReps",
+    "single-arm-cable-lat-pulldown": "weightReps",
+    "stiff-leg-deadlift": "weightReps",
+    "table-inverted-row": "repsOnly",
+    "walking-lunge": "repsOnly"
+  }
+}

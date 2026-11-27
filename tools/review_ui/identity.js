@@ -25,6 +25,9 @@ const activityLabels = { strength: "Strength", cardio: "Cardio", other: "نشا�
 const auditUI = { data: null, tab: "merge", selected: null, visible: [], loading: false, saving: false };
 
 function openAuditTab(enabled) {
+  $("final-workspace").hidden = true;
+  $("open-final").setAttribute("aria-pressed", "false");
+  document.body.dataset.view = enabled ? "identity" : "legacy";
   $("workspace").hidden = enabled;
   $("identity-workspace").hidden = !enabled;
   $("open-catalog").setAttribute("aria-pressed", !enabled);

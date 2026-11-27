@@ -82,7 +82,10 @@ def save_review_entry(path, read_review, section, key, previous, entry):
         review = read_review()
         if review[section].get(key) != previous:
             raise EditConflict('this review changed in another tab')
-        review[section][key] = entry
+        if entry is None:
+            review[section].pop(key, None)
+        else:
+            review[section][key] = entry
         temporary = None
         try:
             with NamedTemporaryFile(dir=path.parent, prefix='.owner-review-', delete=False) as file:

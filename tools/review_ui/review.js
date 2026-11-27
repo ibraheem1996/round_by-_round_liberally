@@ -621,7 +621,7 @@ async function load() {
     setupFilters(data);
     summarize();
     $("review-grid").hidden = false;
-    refresh({ preferred: fromHash() });
+    refresh({ preferred: fromHash(), updateHash: !$("workspace").hidden });
   } catch {
     $("library-summary").textContent = "تحقق من تشغيل أداة المراجعة المحلية.";
     $("load-error").hidden = false;

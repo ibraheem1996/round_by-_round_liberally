@@ -199,3 +199,53 @@ dialog > p { font-size: .84rem; line-height: 1.65; margin-top: .65rem; }
   .audit-frames .frame-link { height: clamp(100px, 35vw, 175px); }
   .audit-frames .panorama .frame-link { height: clamp(75px, 25vw, 125px); }
 }
+
+body[data-view="final"] .progress-summary { display: none; }
+.final-heading { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: .9rem; margin-bottom: 1.25rem; }
+.final-heading h1 { margin: .3rem 0 .5rem; font-size: clamp(2rem, 4vw, 3rem); }
+.final-heading p { color: var(--muted); }
+.final-kicker { text-align: right; font-size: .77rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 800; }
+.final-toolbar { padding: .85rem; display: grid; grid-template-columns: minmax(200px, 1.6fr) repeat(4, minmax(110px, 1fr)); gap: .65rem; }
+.final-toolbar label, .final-correction label { display: grid; align-content: start; gap: .3rem; color: var(--muted); font-size: .81rem; min-width: 0; }
+.final-toolbar select, .final-toolbar input { min-height: 41px; }
+.final-results-bar, .final-pages { display: flex; justify-content: space-between; align-items: center; gap: .5rem; margin: .75rem 0 .5rem; font-size: .85rem; color: var(--muted); }
+.final-pages { justify-content: center; padding-top: 1rem; }
+.final-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: .9rem; }
+.final-cards > .empty-state { grid-column: 1 / -1; }
+.final-card { overflow: hidden; display: flex; flex-direction: column; }
+.final-card-picture { display: grid; position: relative; place-items: center; min-width: 0; padding: 0; height: 194px; border: 0; border-radius: 0; background: #1d2421; color: #eff5ec; }
+.final-card-picture > img { display: block; width: 100%; height: 194px; object-fit: contain; }
+.reference-label { position: absolute; inset-inline-start: .6rem; bottom: .6rem; padding: .3rem .5rem; background: #fcf5df; color: #3d321b; border-radius: 5px; font-size: .72rem; }
+.final-card-body { display: flex; flex: 1; flex-direction: column; gap: .55rem; padding: .9rem; min-width: 0; }
+.final-card-body h2 { font-size: 1.08rem; line-height: 1.36; overflow-wrap: anywhere; }
+.final-name-en { color: var(--muted); font-size: .84rem; line-height: 1.4; text-align: right; overflow-wrap: anywhere; }
+.final-card-body .badge { font-size: .71rem; }
+.final-facts { display: grid; grid-template-columns: minmax(105px, .8fr) minmax(0, 1.4fr); gap: .35rem .55rem; margin: .42rem 0; font-size: .8rem; line-height: 1.42; }
+.final-facts dt { color: var(--muted); }
+.final-facts dd { margin: 0; overflow-wrap: anywhere; }
+.final-aliases, .final-provenance { border-top: 1px solid var(--line); padding-top: .5rem; font-size: .8rem; overflow-wrap: anywhere; }
+.final-aliases summary, .final-provenance summary { cursor: pointer; color: var(--accept); }
+.final-aliases p, .final-provenance p { margin: .45rem 0; color: var(--muted); }
+.final-card-open { align-self: start; margin-top: auto; }
+.final-dialog { width: min(855px, calc(100vw - 1.1rem)); }
+.final-dialog .preview-header { border-bottom: 1px solid var(--line); margin-bottom: .8rem; }
+.final-dialog .preview-header h2 { overflow-wrap: anywhere; }
+.final-detail-section { margin: .85rem 0; }
+.final-detail-section > p { margin: .45rem 0; line-height: 1.5; }
+.final-detail-frames .frame-link { display: block; overflow: hidden; height: clamp(120px, 25vw, 230px); }
+.final-correction { display: grid; border: 1px solid var(--line); border-radius: 9px; margin: .8rem 0 0; padding: .85rem; gap: .65rem; }
+.final-correction-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem; }
+.final-correction input:not([type="checkbox"]), .final-correction textarea { color: var(--ink); border: 1px solid var(--line); border-radius: 7px; padding: .52rem; min-width: 0; font: inherit; }
+.final-correction input[type="checkbox"] { justify-self: start; }
+.final-correction > button { justify-self: start; }
+.final-approval-list { display: grid; gap: .35rem; margin: .75rem 0; }
+#final-approval-body > button { margin-top: .9rem; }
+@media (max-width: 1100px) {
+  .final-toolbar { grid-template-columns: repeat(4, minmax(110px, 1fr)); }
+  .final-search { grid-column: 1 / -1; }
+}
+@media (max-width: 850px) { .final-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 610px) {
+  .final-toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .final-cards, .final-correction-grid { grid-template-columns: minmax(0, 1fr); }
+}

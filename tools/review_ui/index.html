@@ -7,8 +7,9 @@
   <link rel="stylesheet" href="/review.css">
   <script src="/review.js" defer></script>
   <script src="/identity.js" defer></script>
+  <script src="/final.js" defer></script>
 </head>
-<body>
+<body data-view="final">
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand" dir="ltr"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span> Round by Round</div>
@@ -21,10 +22,41 @@
   </header>
   <main class="workspace">
     <nav class="review-tabs" aria-label="جولات المراجعة">
-      <button type="button" id="open-catalog" aria-pressed="true">مراجعة المكتبة</button>
+      <button type="button" id="open-final" aria-pressed="true">المكتبة بعد التنظيف</button>
+      <button type="button" id="open-catalog" aria-pressed="false">مراجعة المصدر</button>
       <button type="button" id="open-identity" aria-pressed="false">تدقيق الهوية</button>
     </nav>
-    <section id="workspace" aria-busy="true">
+    <section id="final-workspace" aria-label="المكتبة بعد التنظيف">
+      <header class="final-heading">
+        <div>
+          <p class="final-kicker" lang="en" dir="ltr">Final Curated Catalog</p>
+          <h1>المكتبة بعد التنظيف</h1>
+          <p id="final-summary" role="status">جارٍ تحميل التعريفات…</p>
+        </div>
+        <button type="button" id="open-final-approval" class="primary-button" hidden>الموافقة النهائية</button>
+      </header>
+      <p class="alert" id="final-error" role="alert" hidden></p>
+      <div class="panel final-toolbar" id="final-toolbar" hidden>
+        <label class="final-search">البحث بالاسم أو المرادف
+          <input id="final-search" type="search" placeholder="مثال: بنش برس أو Bench Press" autocomplete="off">
+        </label>
+        <label>العضلة<select id="final-muscle"></select></label>
+        <label>المعدات<select id="final-equipment"></select></label>
+        <label>النشاط<select id="final-activity"></select></label>
+        <label>حالة الصور<select id="final-images"></select></label>
+      </div>
+      <div id="final-results-bar" class="final-results-bar" hidden>
+        <span id="final-result-count" aria-live="polite"></span>
+        <button type="button" id="final-clear-filters" class="text-button">مسح الفلاتر</button>
+      </div>
+      <div id="final-cards" class="final-cards" aria-label="تعريفات الكتالوج"></div>
+      <nav id="final-pages" class="final-pages" aria-label="صفحات الكتالوج" hidden>
+        <button id="final-previous" type="button">→ السابق</button>
+        <span id="final-page-label"></span>
+        <button id="final-next" type="button">التالي ←</button>
+      </nav>
+    </section>
+    <section id="workspace" aria-busy="true" hidden>
     <div class="intro">
       <div>
         <h1>مراجعة مكتبة التمارين</h1>
@@ -92,6 +124,14 @@
       </div>
     </section>
   </main>
+  <dialog id="final-detail-dialog" class="final-dialog" aria-labelledby="final-detail-title">
+    <div class="preview-header"><h2 id="final-detail-title"></h2><button type="button" id="close-final-detail">إغلاق</button></div>
+    <div id="final-detail-body"></div>
+  </dialog>
+  <dialog id="final-approval-dialog" class="final-dialog" aria-labelledby="final-approval-title">
+    <div class="preview-header"><h2 id="final-approval-title">اعتماد الكتالوج المنظّف</h2><button type="button" id="close-final-approval">إغلاق</button></div>
+    <div id="final-approval-body"></div>
+  </dialog>
   <dialog id="preview-dialog" aria-labelledby="preview-title">
     <div class="preview-header">
       <h2 id="preview-title">معاينة انتقال الإطارات</h2>
