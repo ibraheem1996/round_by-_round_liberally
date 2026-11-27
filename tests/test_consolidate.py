@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 
 from catalog import json_bytes, read_json
 from consolidate import CATALOG, MUSCLES, build_definitions, load_curation, read_curated, write_curated
-from final_review import approve_final, final_state, save_draft
+from final_review import approve_final, final_state, save_draft, validate_draft
 from identity import REPORT
 from owner_review import EditConflict
 
@@ -80,6 +80,41 @@ class ConsolidationTests(unittest.TestCase):
         self.assertEqual(self.baseline['legacyAppIdMap']['builtin:alternating_dumbbell_curl']['canonicalId'],
                          'builtin:biceps_curl')
 
+    def test_seven_equipment_categories_cover_every_definition(self):
+        rows = {row['sourceId']: row for row in self.baseline['exercises']}
+        counts = Counter(row['equipment'] for row in rows.values())
+        self.assertEqual(counts, {
+            'machines': 76, 'noEquipment': 35, 'dumbbell': 36, 'barbell': 28,
+            'resistanceBand': 15, 'kettlebell': 9, 'other': 11,
+        })
+        self.assertEqual(set(counts), set(self.baseline['taxonomy']['equipment']))
+        self.assertEqual(self.baseline['summary']['activities'], {'strength': 196, 'cardio': 14})
+        for key in ('air-bike', 'exercise-bike', 'treadmill-run', 'elliptical', 'rowing-machine', 'stair-climber'):
+            self.assertEqual(rows[key]['equipment'], 'machines')
+        for key in ('cable-crossover', 'smith-machine-bench-press'):
+            self.assertEqual(rows[key]['equipment'], 'machines')
+        for key in ('bench-dip', 'decline-push-up', 'deficit-push-up', 'incline-push-up', 'bodyweight-hip-thrust',
+                    'table-inverted-row', 'calf-raises', 'sliding-hamstring-curl'):
+            self.assertEqual(rows[key]['equipment'], 'noEquipment')
+        for key in ('pull-up', 'dips', 'back-extensions', 'captains-chair-knee-raise', 'box-jump',
+                    'plate-front-raise', 'jump-rope', 'battle-rope-alternating-waves'):
+            self.assertEqual(rows[key]['equipment'], 'other')
+        self.assertEqual(rows['single-leg-calf-raise']['equipment'], 'dumbbell')
+        self.assertEqual(rows['suspension-biceps-curl']['equipment'], 'resistanceBand')
+        self.assertEqual(rows['suspension-biceps-curl']['equipmentDetail']['en'], 'Suspension Trainer')
+        self.assertEqual(rows['smith-machine-bench-press']['equipmentDetail']['ar'], 'جهاز سميث ومقعد')
+
+    def test_new_equipment_corrections_accept_only_seven_categories(self):
+        row = next(row for row in self.baseline['exercises'] if row['sourceId'] == 'air-bike')
+        entry = dict(issue='classification', value={'equipment': 'machines'}, exclude=False,
+                     image=False, splitSources=[], note='')
+        validate_draft(row, entry)
+        for old in ('cable', 'smith', 'pullupBar', 'TRX', None):
+            with self.subTest(old=old), self.assertRaisesRegex(ValueError, 'invalid equipment category'):
+                validate_draft(row, dict(entry, value={'equipment': old}))
+        with self.assertRaisesRegex(ValueError, 'primary muscle'):
+            validate_draft(row, dict(entry, value={'muscle': 'quads'}))
+
     def test_final_media_buckets_hold_safe_references(self):
         rows = {row['sourceId']: row for row in self.baseline['exercises']}
         counts = Counter(row['media']['status'] for row in rows.values())
@@ -120,7 +155,15 @@ class ConsolidationTests(unittest.TestCase):
         save('bench-press', 'name', value={'nameAr': 'ضغط البنش — بار — مستوٍ', 'muscle': 'chest'})
         save('bodyweight-squat', 'exclude', exclude=True)
         save('biceps-curl', 'merge', splitSources=['alternating-dumbbell-curl'])
-        state = save('air-bike', 'image', image=True)
+        state = save('air-bike', 'image', image=True, value={'equipment': 'machines'})
+        draft_file = root / 'curation/final_review.json'
+        older = read_json(draft_file)
+        older['entries']['lat-pulldown'] = dict(issue='classification', value={'equipment': 'cable'},
+                                               exclude=False, image=False, splitSources=[], note='')
+        draft_file.write_bytes(json_bytes(older))
+        saved_drafts = draft_file.read_bytes()
+        state = final_state(root)
+        self.assertEqual(state['draftEquipment']['lat-pulldown'], 'machines')
         self.assertEqual((root / CATALOG).read_bytes(), catalog_before)
         with self.assertRaises(EditConflict):
             approve_final(root, {'token': stale_token})
@@ -135,6 +178,10 @@ class ConsolidationTests(unittest.TestCase):
         self.assertIn('alternating-dumbbell-curl', rows)
         self.assertEqual(rows['alternating-dumbbell-curl']['exerciseId'], 'builtin:alternating_dumbbell_curl')
         self.assertEqual(rows['air-bike']['media']['status'], 'needs_media')
+        self.assertEqual(rows['air-bike']['equipmentDetail']['en'], 'Fan bike')
+        self.assertIsNone(rows['air-bike']['trackingType'])
+        self.assertEqual(result['catalog']['appliedCorrections']['lat-pulldown']['value']['equipment'], 'machines')
+        self.assertEqual(draft_file.read_bytes(), saved_drafts)
         self.assertEqual([path.read_bytes() for path in private], before)
         replayed = build_definitions(*self.materials, approvals=result['catalog']['appliedCorrections'])
         self.assertEqual(dict(replayed, approval=result['catalog']['approval']), read_curated(root))

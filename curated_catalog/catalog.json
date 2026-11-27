@@ -24,7 +24,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "دراجة بمروحة",
         "en": "Fan bike"
@@ -155,9 +155,9 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "machines",
+      "equipment": "other",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "مقعد روماني",
         "en": "Roman chair"
       },
       "exerciseId": "builtin:back_extensions",
@@ -330,7 +330,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "حبال قتالية",
         "en": "Battle ropes"
@@ -541,7 +541,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -682,7 +682,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -739,7 +739,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -1047,7 +1047,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار متعرج",
         "en": "EZ-bar"
       },
       "exerciseId": "builtin:ez_bar_curl",
@@ -1187,10 +1187,10 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "TRX",
+      "equipment": "resistanceBand",
       "equipmentDetail": {
         "ar": "حبال تعليق",
-        "en": "Suspension trainer"
+        "en": "Suspension Trainer"
       },
       "exerciseId": "builtin:suspension_biceps_curl",
       "media": {
@@ -1328,7 +1328,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "صندوق قفز",
         "en": "Plyometric box"
@@ -1470,7 +1470,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -1555,7 +1555,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز ضغط الساق",
         "en": "Leg press machine"
       },
       "exerciseId": "builtin:leg_press_calf_raise",
@@ -1611,7 +1611,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز سمانة من الجلوس",
         "en": "Seated calf machine"
       },
       "exerciseId": "builtin:seated_calf_raise_machine",
@@ -1681,8 +1681,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز سمانة من الوقوف",
+        "en": "Standing calf raise machine"
       },
       "exerciseId": "builtin:standing_calf_raise_machine",
       "media": {
@@ -1749,9 +1749,9 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز سميث",
+        "ar": "جهاز سميث وعتبة",
         "en": "Smith machine + step"
       },
       "exerciseId": "builtin:smith_machine_calf_raise",
@@ -1820,10 +1820,10 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "dumbbell",
       "equipmentDetail": {
-        "ar": "عتبة ثابتة",
-        "en": "Step edge"
+        "ar": "دمبل وعتبة ثابتة",
+        "en": "Dumbbell + step edge"
       },
       "exerciseId": "builtin:single_leg_calf_raise",
       "media": {
@@ -1891,7 +1891,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "عتبة ثابتة",
         "en": "Step edge"
@@ -1964,7 +1964,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -2038,7 +2038,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -2239,8 +2239,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز بيك ديك",
+        "en": "Pec deck machine"
       },
       "exerciseId": "builtin:pec_deck",
       "media": {
@@ -2701,7 +2701,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -3076,8 +3076,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ضغط صدر أفقي",
+        "en": "Horizontal chest press machine"
       },
       "exerciseId": "builtin:chest_press_machine",
       "media": {
@@ -3146,7 +3146,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز ضغط مائل محمّل بالأقراص",
         "en": "Plate-loaded incline press"
       },
       "exerciseId": "builtin:plate_loaded_incline_chest_press",
@@ -3285,9 +3285,9 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز سميث",
+        "ar": "جهاز سميث ومقعد",
         "en": "Smith machine + bench"
       },
       "exerciseId": "builtin:smith_machine_bench_press",
@@ -3355,9 +3355,9 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز سميث",
+        "ar": "جهاز سميث ومقعد مائل",
         "en": "Smith machine + incline bench"
       },
       "exerciseId": "builtin:smith_machine_incline_press",
@@ -3427,7 +3427,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "pullupBar",
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "بار العقلة",
         "en": "Pull-up bar"
@@ -3695,7 +3695,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -3765,7 +3765,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد منحدر بمثبت للقدمين",
         "en": "Decline bench with foot support"
@@ -3981,7 +3981,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز كرنش البطن",
         "en": "Ab crunch machine"
       },
       "exerciseId": "builtin:machine_abdominal_crunch",
@@ -4050,7 +4050,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "pullupBar",
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "بار العقلة",
         "en": "Pull-up bar"
@@ -4591,7 +4591,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار سداسي",
         "en": "Trap bar"
       },
       "exerciseId": "builtin:trap_bar_deadlift",
@@ -4660,7 +4660,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد ثابت",
         "en": "Bench"
@@ -4733,8 +4733,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Assisted machine"
+        "ar": "جهاز متوازي بمساعدة",
+        "en": "Assisted dip machine"
       },
       "exerciseId": "builtin:assisted_dip_machine",
       "media": {
@@ -4790,8 +4790,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ضغط المتوازي من الجلوس",
+        "en": "Seated dip machine"
       },
       "exerciseId": "builtin:seated_dip_machine",
       "media": {
@@ -4860,7 +4860,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "عارضتان متوازيتان",
         "en": "Parallel bars"
@@ -4930,7 +4930,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد بنقطة تثبيت لليدين",
         "en": "Bench with hand anchor"
@@ -5003,7 +5003,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز إليبتيكال",
         "en": "Elliptical"
@@ -5073,7 +5073,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -5271,7 +5271,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -5412,7 +5412,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "قرص أوزان",
         "en": "Weight plate"
@@ -5554,7 +5554,7 @@
       "difficultyReference": null,
       "equipment": "resistanceBand",
       "equipmentDetail": {
-        "ar": "شريط مقاومة",
+        "ar": "شريط مقاومة قصير",
         "en": "Mini band"
       },
       "exerciseId": "builtin:banded_glute_bridge",
@@ -5622,7 +5622,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -5694,7 +5694,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز مد الورك للخلف",
         "en": "Glute kickback machine"
       },
       "exerciseId": "builtin:machine_glute_kickback",
@@ -5975,8 +5975,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز هاك سكوات",
+        "en": "Hack squat machine"
       },
       "exerciseId": "builtin:hack_squat",
       "media": {
@@ -6044,7 +6044,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -6209,7 +6209,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -6270,7 +6270,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز تجديف عالٍ",
         "en": "High row machine"
       },
       "exerciseId": "builtin:machine_high_row",
@@ -6338,7 +6338,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -6412,8 +6412,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز تبعيد الورك من الجلوس",
+        "en": "Seated hip abduction machine"
       },
       "exerciseId": "builtin:hip_abduction_machine",
       "media": {
@@ -6484,8 +6484,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ضم الفخذين من الجلوس",
+        "en": "Seated hip adduction machine"
       },
       "exerciseId": "builtin:hip_adduction_machine",
       "media": {
@@ -6608,7 +6608,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد لإسناد أعلى الظهر",
         "en": "Bench for upper-back support"
@@ -6748,9 +6748,9 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز سميث",
+        "ar": "جهاز سميث ومقعد",
         "en": "Smith machine + bench"
       },
       "exerciseId": "builtin:smith_machine_hip_thrust",
@@ -6821,7 +6821,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "دراجة ثابتة",
         "en": "Stationary bike"
@@ -6883,7 +6883,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز تجديف",
         "en": "Rowing ergometer"
@@ -6954,7 +6954,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "دعامة ثابتة بارتفاع طاولة",
         "en": "Sturdy support at table height"
@@ -7011,7 +7011,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "حبل قفز",
         "en": "Jump rope"
@@ -7099,7 +7099,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -7170,7 +7170,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "محطة رفع الركبتين بمساند الساعدين",
         "en": "Captain’s chair"
@@ -7241,7 +7241,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "بكرة عالية ومقبض أحادي",
         "en": "High pulley and single handle"
@@ -7298,7 +7298,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -7375,7 +7375,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -7555,7 +7555,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -7716,8 +7716,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز رفرفة جانبية",
+        "en": "Lateral raise machine"
       },
       "exerciseId": "builtin:machine_lateral_raise",
       "media": {
@@ -7858,7 +7858,7 @@
       "difficultyReference": null,
       "equipment": "resistanceBand",
       "equipmentDetail": {
-        "ar": "شريط مقاومة",
+        "ar": "شريط مقاومة قصير",
         "en": "Mini band"
       },
       "exerciseId": "builtin:band_lateral_walk",
@@ -7944,7 +7944,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "بكرة منخفضة ووصلة كاحل",
         "en": "Low pulley and ankle strap"
@@ -8005,8 +8005,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ثني الركبة من الاستلقاء",
+        "en": "Lying leg curl machine"
       },
       "exerciseId": "builtin:leg_curl",
       "media": {
@@ -8095,8 +8095,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ثني الركبة من الجلوس",
+        "en": "Seated leg curl machine"
       },
       "exerciseId": "builtin:seated_leg_curl",
       "media": {
@@ -8166,7 +8166,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز ثني الركبة من الوقوف",
         "en": "Standing leg curl machine"
       },
       "exerciseId": "builtin:standing_leg_curl_machine",
@@ -8306,7 +8306,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وسائد انزلاق أو منشفة",
         "en": "Sliders or towel"
@@ -8380,8 +8380,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز مد الركبة",
+        "en": "Leg extension machine"
       },
       "exerciseId": "builtin:leg_extension",
       "media": {
@@ -8511,8 +8511,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Seated leg press machine"
+        "ar": "جهاز ضغط الساق الأفقي",
+        "en": "Horizontal leg press machine"
       },
       "exerciseId": "builtin:seated_leg_press",
       "media": {
@@ -8588,8 +8588,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Leg press machine"
+        "ar": "جهاز ضغط الساق بسكة مائلة",
+        "en": "Incline sled leg press machine"
       },
       "exerciseId": "builtin:leg_press",
       "media": {
@@ -8644,7 +8644,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز ضغط الساق",
         "en": "Leg press machine"
       },
       "exerciseId": "builtin:single_leg_leg_press",
@@ -9192,7 +9192,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -9338,7 +9338,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار متعرج ومقعد",
         "en": "EZ-bar + bench"
       },
       "exerciseId": "builtin:skull_crushers",
@@ -9425,7 +9425,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار مثبت من طرف واحد",
         "en": "Landmine"
       },
       "exerciseId": "builtin:meadows_row",
@@ -9494,7 +9494,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -9550,7 +9550,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "pullupBar",
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "بار العقلة",
         "en": "Pull-up bar"
@@ -9847,8 +9847,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز ضغط الكتف من الجلوس",
+        "en": "Seated shoulder press machine"
       },
       "exerciseId": "builtin:shoulder_press_machine",
       "media": {
@@ -9985,7 +9985,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -10055,7 +10055,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -10268,7 +10268,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز سكوات بندولي",
         "en": "Pendulum squat machine"
       },
       "exerciseId": "builtin:pendulum_squat",
@@ -10408,7 +10408,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار متعرج ومقعد سكوت",
         "en": "EZ-bar + preacher bench"
       },
       "exerciseId": "builtin:preacher_curl",
@@ -10478,8 +10478,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Biceps curl machine"
+        "ar": "جهاز كيرل على مقعد سكوت",
+        "en": "Preacher curl machine"
       },
       "exerciseId": "builtin:machine_preacher_curl",
       "media": {
@@ -10546,7 +10546,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -10621,7 +10621,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "pullupBar",
+      "equipment": "other",
       "equipmentDetail": {
         "ar": "بار العقلة",
         "en": "Pull-up bar"
@@ -10714,8 +10714,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Assisted machine"
+        "ar": "جهاز عقلة بمساعدة",
+        "en": "Assisted pull-up machine"
       },
       "exerciseId": "builtin:assisted_pull_up",
       "media": {
@@ -10840,7 +10840,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز بول أوفر",
         "en": "Pullover machine"
       },
       "exerciseId": "builtin:machine_pullover",
@@ -11049,7 +11049,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "دعامتان منخفضتان لليدين",
         "en": "Low hand supports"
@@ -11106,7 +11106,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد لرفع القدمين",
         "en": "Bench for feet"
@@ -11177,7 +11177,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "مقعد لرفع اليدين",
         "en": "Bench for hands"
@@ -11247,7 +11247,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "بكرة منخفضة ومقبض مستقيم",
         "en": "Low pulley and straight bar"
@@ -11379,8 +11379,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز بيك ديك للرفرفة العكسية",
+        "en": "Reverse pec deck machine"
       },
       "exerciseId": "builtin:reverse_pec_deck",
       "media": {
@@ -11505,7 +11505,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -11576,7 +11576,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -11650,7 +11650,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -12056,8 +12056,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "Machine"
+        "ar": "جهاز تجديف من الجلوس",
+        "en": "Seated row machine"
       },
       "exerciseId": "builtin:machine_row",
       "media": {
@@ -12183,7 +12183,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "سير كهربائي",
         "en": "Treadmill"
@@ -12373,7 +12373,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -12443,7 +12443,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -12583,7 +12583,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -12698,7 +12698,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -12945,7 +12945,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار متعرج ومقعد مائل",
         "en": "EZ-bar + incline bench"
       },
       "exerciseId": "builtin:spider_curl",
@@ -13459,7 +13459,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار مثبت من طرف واحد",
         "en": "Landmine"
       },
       "exerciseId": "builtin:landmine_squat",
@@ -13527,7 +13527,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "smith",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز سميث",
         "en": "Smith machine"
@@ -13599,7 +13599,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "جهاز صعود الدرج",
         "en": "Stair climber"
@@ -13657,7 +13657,7 @@
       "cardioStatus": "pending_cardio_contract",
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": null,
+      "equipment": "noEquipment",
       "equipmentDetail": {
         "ar": "وزن الجسم",
         "en": "Bodyweight"
@@ -13801,7 +13801,7 @@
       "difficultyReference": null,
       "equipment": "barbell",
       "equipmentDetail": {
-        "ar": "بار",
+        "ar": "بار تي مثبت من طرف واحد",
         "en": "T-bar (landmine)"
       },
       "exerciseId": "builtin:t_bar_row",
@@ -13871,8 +13871,8 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
-        "en": "T-bar row machine"
+        "ar": "جهاز تجديف تي بار بمسند صدر",
+        "en": "Chest-supported T-bar row machine"
       },
       "exerciseId": "builtin:chest_supported_t_bar_row",
       "media": {
@@ -13940,7 +13940,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -13998,7 +13998,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز تمديد الترايسبس",
         "en": "Triceps extension machine"
       },
       "exerciseId": "builtin:machine_triceps_extension",
@@ -14066,7 +14066,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -14209,7 +14209,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -14423,7 +14423,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -14551,7 +14551,7 @@
       "difficultyReference": null,
       "equipment": "machines",
       "equipmentDetail": {
-        "ar": "جهاز مقاومة",
+        "ar": "جهاز سكوات على شكل V",
         "en": "V-squat machine"
       },
       "exerciseId": "builtin:v_squat",
@@ -14750,7 +14750,7 @@
       "cardioStatus": null,
       "difficulty": null,
       "difficultyReference": null,
-      "equipment": "cable",
+      "equipment": "machines",
       "equipmentDetail": {
         "ar": "كيبل",
         "en": "Cable machine"
@@ -22526,17 +22526,9 @@
   },
   "taxonomy": {
     "equipment": {
-      "TRX": [
-        "Suspension trainer",
-        "حبال تعليق"
-      ],
       "barbell": [
         "Barbell",
         "بار"
-      ],
-      "cable": [
-        "Cable",
-        "كيبل"
       ],
       "dumbbell": [
         "Dumbbell",
@@ -22547,24 +22539,20 @@
         "كيتل بيل"
       ],
       "machines": [
-        "Resistance machine",
-        "جهاز مقاومة"
+        "Machines",
+        "أجهزة"
       ],
       "noEquipment": [
-        "Bodyweight",
-        "وزن الجسم"
+        "Bodyweight / No Equipment",
+        "بدون أدوات"
       ],
-      "pullupBar": [
-        "Pull-up bar",
-        "بار العقلة"
+      "other": [
+        "Other",
+        "أخرى"
       ],
       "resistanceBand": [
-        "Resistance band",
-        "شريط مقاومة"
-      ],
-      "smith": [
-        "Smith machine",
-        "جهاز سميث"
+        "Bands & Suspension",
+        "أشرطة مقاومة وحبال تعليق"
       ]
     },
     "muscles": {

@@ -2,8 +2,8 @@
 import fcntl
 import os
 
-from catalog import EQUIPMENT, read_json
-from consolidate import MUSCLES, build_definitions, load_curation, read_curated, write_curated
+from catalog import read_json
+from consolidate import EQUIPMENT_LABELS, MUSCLES, build_definitions, equipment_category, load_curation, read_curated, write_curated
 from identity import fingerprint
 from owner_review import EditConflict, save_review_entry
 
@@ -33,9 +33,20 @@ def final_state(root):
     applied = ((catalog or {}).get('approval') or {}).get('reviewed', {})
     pending = sorted(key for key, entry in drafts.items() if fingerprint(entry) != applied.get(key))
     unresolved = [key for key in pending if needs_resolution(drafts[key])]
+    draft_equipment = {
+        row['sourceId']: saved_draft_equipment(row, drafts[row['sourceId']])
+        for row in (catalog or {}).get('exercises', [])
+        if 'equipment' in drafts.get(row['sourceId'], {}).get('value', {})
+    }
     revision = fingerprint(catalog) if catalog else None
     return {'catalog': catalog, 'drafts': drafts, 'pending': pending, 'unresolved': unresolved, 'revision': revision,
+            'draftEquipment': draft_equipment,
             'token': fingerprint([revision, drafts])}
+
+
+def saved_draft_equipment(row, draft):
+    value = draft['value']['equipment']
+    return row['equipment'] if value is None else equipment_category(value)
 
 
 def needs_resolution(entry):
@@ -66,12 +77,12 @@ def validate_draft(row, entry):
             raise ValueError('the Arabic display name needs Arabic text')
         if field == 'nameEn' and not any(char.isascii() and char.isalpha() for char in name):
             raise ValueError('the English display name needs English text')
-    if row['activity'] == 'cardio' and value.keys() & {'muscle', 'equipment'}:
-        raise ValueError('cardio tracking categories are not defined')
+    if row['activity'] == 'cardio' and 'muscle' in value:
+        raise ValueError('cardio does not use a primary muscle')
     if 'muscle' in value and (not isinstance(value['muscle'], str) or value['muscle'] not in MUSCLES):
         raise ValueError('invalid primary muscle')
-    if 'equipment' in value and value['equipment'] is not None:
-        if not isinstance(value['equipment'], str) or value['equipment'] not in EQUIPMENT:
+    if 'equipment' in value:
+        if not isinstance(value['equipment'], str) or value['equipment'] not in EQUIPMENT_LABELS:
             raise ValueError('invalid equipment category')
     splits = entry['splitSources']
     available = {item['sourceId'] for item in row['merged'] if item['canRestore']}
@@ -124,6 +135,8 @@ def approve_final(root, payload):
             draft = state['drafts'][key]
             if key not in rows:
                 raise EditConflict('the target of a final correction is no longer in the gallery')
+            if key in state['draftEquipment']:
+                draft = dict(draft, value=dict(draft['value'], equipment=state['draftEquipment'][key]))
             validate_draft(rows[key], draft)
             prior = applied.get(key, {})
             patch = {

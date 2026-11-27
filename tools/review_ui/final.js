@@ -56,10 +56,6 @@ function equipmentText(row) {
   return row.equipmentDetail.ar || row.equipmentDetail.en || "غير محددة";
 }
 
-function equipmentFilterValue(row) {
-  return row.equipment ?? `detail:${row.equipmentDetail.en ?? "unknown"}`;
-}
-
 function optionSet(id, options, emptyLabel) {
   const select = $(id);
   const selected = select.value;
@@ -74,15 +70,10 @@ function showDataset(data) {
     $("final-summary").textContent = "أنشئ الكتالوج بالأمر python3 -B tools/consolidate.py ثم حدّث الصفحة.";
     return;
   }
-  const { exercises, summary, taxonomy } = catalog;
-  const equipment = new Map();
-  for (const row of exercises) {
-    const key = equipmentFilterValue(row);
-    equipment.set(key, row.equipment ? taxonomy.equipment[row.equipment][1] : equipmentText(row));
-  }
+  const { summary, taxonomy } = catalog;
   const alphabetical = (a, b) => a[1].localeCompare(b[1], "ar");
   optionSet("final-muscle", Object.entries(taxonomy.muscles).sort(alphabetical), "كل العضلات");
-  optionSet("final-equipment", [...equipment].sort(alphabetical), "كل المعدات");
+  optionSet("final-equipment", equipmentOptions(taxonomy), "كل المعدات");
   optionSet("final-activity", [["strength", "قوة"], ["cardio", "كارديو"]], "كل الأنشطة");
   optionSet("final-images", Object.entries(MEDIA_LABELS), "كل حالات الصور");
   $("final-toolbar").hidden = $("final-results-bar").hidden = $("open-final-approval").hidden = false;
@@ -91,6 +82,10 @@ function showDataset(data) {
   $("open-final-approval").textContent = data.pending.length
     ? `الموافقة النهائية · ${number.format(data.pending.length)}` : "الموافقة النهائية";
   renderGallery();
+}
+
+function equipmentOptions(taxonomy) {
+  return Object.entries(taxonomy.equipment).map(([value, labels]) => [value, labels[1]]);
 }
 
 function finalError(message) {
@@ -115,7 +110,7 @@ function renderGallery() {
   const [query, muscle, equipment, activity, images] = galleryFilters.map((id) => $(id).value);
   const filtered = searchExercises(catalog.exercises, query).filter((row) =>
     (!muscle || row.primaryMuscle === muscle) &&
-    (!equipment || equipmentFilterValue(row) === equipment) &&
+    (!equipment || row.equipment === equipment) &&
     (!activity || row.activity === activity) &&
     (!images || row.media.status === images));
   const pages = Math.ceil(filtered.length / PAGE_SIZE);
@@ -263,11 +258,12 @@ function correctionForm(row) {
     muscle.append(option("", "دون تصحيح"), ...Object.entries(gallery.data.catalog.taxonomy.muscles)
       .map(([value, label]) => option(value, label)));
     muscle.value = draft?.value.muscle ?? "";
-    equipment.append(option("", "دون تصحيح"), option("unset", "غير محددة في العقد"),
-      ...Object.entries(gallery.data.catalog.taxonomy.equipment).map(([value, labels]) => option(value, labels[1])));
-    equipment.value = draft?.value.equipment === null ? "unset" : draft?.value.equipment ?? "";
-    selects.append(formField("عضلة رئيسية مصححة", muscle), formField("معدات مصححة", equipment));
+    selects.append(formField("عضلة رئيسية مصححة", muscle));
   }
+  equipment.append(option("", "دون تصحيح"),
+    ...equipmentOptions(gallery.data.catalog.taxonomy).map(([value, label]) => option(value, label)));
+  equipment.value = gallery.data.draftEquipment?.[row.sourceId] ?? draft?.value.equipment ?? "";
+  selects.append(formField("فئة معدات مصححة", equipment));
   const restorable = row.merged.filter((member) => member.canRestore);
   const splits = new Map();
   for (const member of restorable) {
@@ -324,7 +320,7 @@ function correctionForm(row) {
     if (inputAr.value.trim()) value.nameAr = inputAr.value.trim();
     if (inputEn.value.trim()) value.nameEn = inputEn.value.trim();
     if (muscle.value) value.muscle = muscle.value;
-    if (equipment.value) value.equipment = equipment.value === "unset" ? null : equipment.value;
+    if (equipment.value) value.equipment = equipment.value;
     save({
       issue: type.value, value, note: note.value.trim(),
       exclude: remove.checked || type.value === "exclude", image: image.checked || type.value === "image",

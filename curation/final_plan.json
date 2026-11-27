@@ -96,105 +96,345 @@
     }
   ],
   "equipmentOverrides": {
+    "assisted-dip-machine": [
+      "machines",
+      "Assisted dip machine",
+      "جهاز متوازي بمساعدة"
+    ],
+    "assisted-pull-up": [
+      "machines",
+      "Assisted pull-up machine",
+      "جهاز عقلة بمساعدة"
+    ],
+    "back-extensions": [
+      "other",
+      "Roman chair",
+      "مقعد روماني"
+    ],
+    "band-lateral-walk": [
+      "resistanceBand",
+      "Mini band",
+      "شريط مقاومة قصير"
+    ],
+    "banded-glute-bridge": [
+      "resistanceBand",
+      "Mini band",
+      "شريط مقاومة قصير"
+    ],
     "bench-dip": [
-      null,
+      "noEquipment",
       "Bench",
       "مقعد ثابت"
     ],
     "bodyweight-hip-thrust": [
-      null,
+      "noEquipment",
       "Bench for upper-back support",
       "مقعد لإسناد أعلى الظهر"
     ],
     "box-jump": [
-      null,
+      "other",
       "Plyometric box",
       "صندوق قفز"
     ],
     "cable-lying-leg-curl": [
-      "cable",
+      "machines",
       "Low pulley and ankle strap",
       "بكرة منخفضة ووصلة كاحل"
     ],
     "cable-reverse-curl": [
-      "cable",
+      "machines",
       "Low pulley and straight bar",
       "بكرة منخفضة ومقبض مستقيم"
     ],
     "calf-raises": [
-      null,
+      "noEquipment",
       "Step edge",
       "عتبة ثابتة"
     ],
     "captains-chair-knee-raise": [
-      null,
+      "other",
       "Captain’s chair",
       "محطة رفع الركبتين بمساند الساعدين"
     ],
+    "chest-press-machine": [
+      "machines",
+      "Horizontal chest press machine",
+      "جهاز ضغط صدر أفقي"
+    ],
+    "chest-supported-t-bar-row": [
+      "machines",
+      "Chest-supported T-bar row machine",
+      "جهاز تجديف تي بار بمسند صدر"
+    ],
     "decline-crunch": [
-      null,
+      "noEquipment",
       "Decline bench with foot support",
       "مقعد منحدر بمثبت للقدمين"
     ],
     "decline-push-up": [
-      null,
+      "noEquipment",
       "Bench for feet",
       "مقعد لرفع القدمين"
     ],
     "deficit-push-up": [
-      null,
+      "noEquipment",
       "Low hand supports",
       "دعامتان منخفضتان لليدين"
     ],
     "dips": [
-      null,
+      "other",
       "Parallel bars",
       "عارضتان متوازيتان"
     ],
     "dragon-flag": [
-      null,
+      "noEquipment",
       "Bench with hand anchor",
       "مقعد بنقطة تثبيت لليدين"
     ],
+    "ez-bar-curl": [
+      "barbell",
+      "EZ-bar",
+      "بار متعرج"
+    ],
+    "hack-squat": [
+      "machines",
+      "Hack squat machine",
+      "جهاز هاك سكوات"
+    ],
+    "hip-abduction-machine": [
+      "machines",
+      "Seated hip abduction machine",
+      "جهاز تبعيد الورك من الجلوس"
+    ],
+    "hip-adduction-machine": [
+      "machines",
+      "Seated hip adduction machine",
+      "جهاز ضم الفخذين من الجلوس"
+    ],
     "incline-push-up": [
-      null,
+      "noEquipment",
       "Bench for hands",
       "مقعد لرفع اليدين"
     ],
+    "landmine-squat": [
+      "barbell",
+      "Landmine",
+      "بار مثبت من طرف واحد"
+    ],
+    "leg-curl": [
+      "machines",
+      "Lying leg curl machine",
+      "جهاز ثني الركبة من الاستلقاء"
+    ],
+    "leg-extension": [
+      "machines",
+      "Leg extension machine",
+      "جهاز مد الركبة"
+    ],
+    "leg-press": [
+      "machines",
+      "Incline sled leg press machine",
+      "جهاز ضغط الساق بسكة مائلة"
+    ],
+    "leg-press-calf-raise": [
+      "machines",
+      "Leg press machine",
+      "جهاز ضغط الساق"
+    ],
+    "machine-abdominal-crunch": [
+      "machines",
+      "Ab crunch machine",
+      "جهاز كرنش البطن"
+    ],
+    "machine-glute-kickback": [
+      "machines",
+      "Glute kickback machine",
+      "جهاز مد الورك للخلف"
+    ],
+    "machine-high-row": [
+      "machines",
+      "High row machine",
+      "جهاز تجديف عالٍ"
+    ],
+    "machine-lateral-raise": [
+      "machines",
+      "Lateral raise machine",
+      "جهاز رفرفة جانبية"
+    ],
+    "machine-preacher-curl": [
+      "machines",
+      "Preacher curl machine",
+      "جهاز كيرل على مقعد سكوت"
+    ],
+    "machine-pullover": [
+      "machines",
+      "Pullover machine",
+      "جهاز بول أوفر"
+    ],
+    "machine-row": [
+      "machines",
+      "Seated row machine",
+      "جهاز تجديف من الجلوس"
+    ],
+    "machine-triceps-extension": [
+      "machines",
+      "Triceps extension machine",
+      "جهاز تمديد الترايسبس"
+    ],
+    "meadows-row": [
+      "barbell",
+      "Landmine",
+      "بار مثبت من طرف واحد"
+    ],
+    "pec-deck": [
+      "machines",
+      "Pec deck machine",
+      "جهاز بيك ديك"
+    ],
+    "pendulum-squat": [
+      "machines",
+      "Pendulum squat machine",
+      "جهاز سكوات بندولي"
+    ],
     "plate-front-raise": [
-      null,
+      "other",
       "Weight plate",
       "قرص أوزان"
+    ],
+    "plate-loaded-incline-chest-press": [
+      "machines",
+      "Plate-loaded incline press",
+      "جهاز ضغط مائل محمّل بالأقراص"
+    ],
+    "preacher-curl": [
+      "barbell",
+      "EZ-bar + preacher bench",
+      "بار متعرج ومقعد سكوت"
     ],
     "reverse-fly": [
       "dumbbell",
       "Dumbbells",
       "دمبل"
     ],
+    "reverse-pec-deck": [
+      "machines",
+      "Reverse pec deck machine",
+      "جهاز بيك ديك للرفرفة العكسية"
+    ],
+    "seated-calf-raise-machine": [
+      "machines",
+      "Seated calf machine",
+      "جهاز سمانة من الجلوس"
+    ],
+    "seated-dip-machine": [
+      "machines",
+      "Seated dip machine",
+      "جهاز ضغط المتوازي من الجلوس"
+    ],
+    "seated-leg-curl": [
+      "machines",
+      "Seated leg curl machine",
+      "جهاز ثني الركبة من الجلوس"
+    ],
+    "seated-leg-press": [
+      "machines",
+      "Horizontal leg press machine",
+      "جهاز ضغط الساق الأفقي"
+    ],
+    "shoulder-press-machine": [
+      "machines",
+      "Seated shoulder press machine",
+      "جهاز ضغط الكتف من الجلوس"
+    ],
     "single-arm-cable-lat-pulldown": [
-      "cable",
+      "machines",
       "High pulley and single handle",
       "بكرة عالية ومقبض أحادي"
     ],
     "single-leg-calf-raise": [
-      null,
-      "Step edge",
-      "عتبة ثابتة"
+      "dumbbell",
+      "Dumbbell + step edge",
+      "دمبل وعتبة ثابتة"
+    ],
+    "single-leg-leg-press": [
+      "machines",
+      "Leg press machine",
+      "جهاز ضغط الساق"
+    ],
+    "skull-crushers": [
+      "barbell",
+      "EZ-bar + bench",
+      "بار متعرج ومقعد"
     ],
     "sliding-hamstring-curl": [
-      null,
+      "noEquipment",
       "Sliders or towel",
       "وسائد انزلاق أو منشفة"
+    ],
+    "smith-machine-bench-press": [
+      "machines",
+      "Smith machine + bench",
+      "جهاز سميث ومقعد"
+    ],
+    "smith-machine-calf-raise": [
+      "machines",
+      "Smith machine + step",
+      "جهاز سميث وعتبة"
+    ],
+    "smith-machine-hip-thrust": [
+      "machines",
+      "Smith machine + bench",
+      "جهاز سميث ومقعد"
+    ],
+    "smith-machine-incline-press": [
+      "machines",
+      "Smith machine + incline bench",
+      "جهاز سميث ومقعد مائل"
+    ],
+    "spider-curl": [
+      "barbell",
+      "EZ-bar + incline bench",
+      "بار متعرج ومقعد مائل"
+    ],
+    "standing-calf-raise-machine": [
+      "machines",
+      "Standing calf raise machine",
+      "جهاز سمانة من الوقوف"
+    ],
+    "standing-leg-curl-machine": [
+      "machines",
+      "Standing leg curl machine",
+      "جهاز ثني الركبة من الوقوف"
     ],
     "stiff-leg-deadlift": [
       "barbell",
       "Barbell",
       "بار"
     ],
+    "suspension-biceps-curl": [
+      "resistanceBand",
+      "Suspension Trainer",
+      "حبال تعليق"
+    ],
+    "t-bar-row": [
+      "barbell",
+      "T-bar (landmine)",
+      "بار تي مثبت من طرف واحد"
+    ],
     "table-inverted-row": [
-      null,
+      "noEquipment",
       "Sturdy support at table height",
       "دعامة ثابتة بارتفاع طاولة"
+    ],
+    "trap-bar-deadlift": [
+      "barbell",
+      "Trap bar",
+      "بار سداسي"
+    ],
+    "v-squat": [
+      "machines",
+      "V-squat machine",
+      "جهاز سكوات على شكل V"
     ],
     "walking-lunge": [
       "noEquipment",

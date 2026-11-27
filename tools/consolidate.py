@@ -5,7 +5,7 @@ import sys
 from collections import Counter, defaultdict
 from itertools import combinations
 
-from catalog import APP_ID, EQUIPMENT, ROOT, TRACKING, build_id_map, read_inputs, read_json, validate_inputs, validate_pinned_source
+from catalog import APP_ID, ROOT, TRACKING, build_id_map, read_inputs, read_json, validate_inputs, validate_pinned_source
 from identity import REPORT, fingerprint, proposals_for, write_json_report
 from identity_review import read_review as identity_choices
 from media import inspect_media
@@ -28,6 +28,16 @@ MUSCLE_MAP = {
     'calves': ['calves'], 'abs': ['abs'], 'other': ['other', 'neck'],
 }
 EQUIPMENT_LABELS = {
+    'machines': ('Machines', 'أجهزة'),
+    'noEquipment': ('Bodyweight / No Equipment', 'بدون أدوات'),
+    'dumbbell': ('Dumbbell', 'دمبل'),
+    'barbell': ('Barbell', 'بار'),
+    'resistanceBand': ('Bands & Suspension', 'أشرطة مقاومة وحبال تعليق'),
+    'kettlebell': ('Kettlebell', 'كيتل بيل'),
+    'other': ('Other', 'أخرى'),
+}
+LEGACY_EQUIPMENT = {'cable': 'machines', 'smith': 'machines', 'pullupBar': 'other', 'TRX': 'resistanceBand'}
+EQUIPMENT_DETAILS = {
     'noEquipment': ('Bodyweight', 'وزن الجسم'), 'dumbbell': ('Dumbbell', 'دمبل'),
     'barbell': ('Barbell', 'بار'), 'machines': ('Resistance machine', 'جهاز مقاومة'),
     'cable': ('Cable', 'كيبل'), 'smith': ('Smith machine', 'جهاز سميث'),
@@ -35,11 +45,14 @@ EQUIPMENT_LABELS = {
     'pullupBar': ('Pull-up bar', 'بار العقلة'), 'TRX': ('Suspension trainer', 'حبال تعليق'),
 }
 CARDIO_EQUIPMENT = {
-    'air-bike': ('Fan bike', 'دراجة بمروحة'), 'exercise-bike': ('Stationary bike', 'دراجة ثابتة'),
-    'elliptical': ('Elliptical', 'جهاز إليبتيكال'), 'jump-rope': ('Jump rope', 'حبل قفز'),
-    'rowing-machine': ('Rowing ergometer', 'جهاز تجديف'), 'stair-climber': ('Stair climber', 'جهاز صعود الدرج'),
-    'treadmill-run': ('Treadmill', 'سير كهربائي'),
-    'battle-rope-alternating-waves': ('Battle ropes', 'حبال قتالية'),
+    'air-bike': ('machines', 'Fan bike', 'دراجة بمروحة'),
+    'exercise-bike': ('machines', 'Stationary bike', 'دراجة ثابتة'),
+    'elliptical': ('machines', 'Elliptical', 'جهاز إليبتيكال'),
+    'rowing-machine': ('machines', 'Rowing ergometer', 'جهاز تجديف'),
+    'stair-climber': ('machines', 'Stair climber', 'جهاز صعود الدرج'),
+    'treadmill-run': ('machines', 'Treadmill', 'سير كهربائي'),
+    'jump-rope': ('other', 'Jump rope', 'حبل قفز'),
+    'battle-rope-alternating-waves': ('other', 'Battle ropes', 'حبال قتالية'),
 }
 DIFFICULTIES = ('beginner', 'intermediate', 'advanced')
 
@@ -54,6 +67,37 @@ def distinct(values):
         if value.strip():
             unique.setdefault(display_key(value), value.strip())
     return list(unique.values())
+
+
+def equipment_category(value):
+    """Translate categories from historical decisions into the final filter taxonomy."""
+    if isinstance(value, str):
+        category = LEGACY_EQUIPMENT.get(value, value)
+        if category in EQUIPMENT_LABELS:
+            return category
+    raise ValueError(f'invalid final equipment category: {value}')
+
+
+def exercise_equipment(src, proposal, plan, activity, reviewed, correction):
+    key = src['id']
+    original = proposal['equipment']
+    if key in plan['equipmentOverrides']:
+        category, english, arabic = plan['equipmentOverrides'][key]
+    elif activity == 'cardio' and key in CARDIO_EQUIPMENT:
+        category, english, arabic = CARDIO_EQUIPMENT[key]
+    elif activity == 'cardio' and src.get('equipment') == []:
+        category, (english, arabic) = 'noEquipment', EQUIPMENT_DETAILS['noEquipment']
+    else:
+        category = original
+        english, arabic = EQUIPMENT_DETAILS.get(original, (None, None))
+        english = src.get('equipmentLabel') or english
+
+    # An equipment correction changes the filter category. The apparatus labels
+    # still describe the source exercise, such as a Smith machine or a cable.
+    category = correction.get('equipment', reviewed.get('equipment') or category)
+    if category is None or not english or not arabic:
+        raise ValueError(f'unresolved equipment or missing evidence: {key}')
+    return equipment_category(category), {'en': english, 'ar': arabic}
 
 
 def read_names(path):
@@ -172,10 +216,16 @@ def build_definitions(inputs, audit, historical, media, names, plan, approvals=N
     rejected = {key for key, value in prior['decisions'].items() if value == 'exclude'}
     resolutions, protected = choose_resolutions(raw, approved, rejected, audit, historical, plan)
     exclusions = {key: reason for key, reason in plan['exclusions'].items() if key in approved and key not in protected}
-    approvals = approvals or {}
+    approvals = {key: dict(patch, value=dict(patch.get('value', {}))) for key, patch in (approvals or {}).items()}
     for key, patch in approvals.items():
         if key not in raw:
             raise ValueError(f'unknown final correction target: {key}')
+        value = patch['value']
+        if 'equipment' in value:
+            if value['equipment'] is None:
+                del value['equipment']
+            else:
+                value['equipment'] = equipment_category(value['equipment'])
         if patch.get('exclude'):
             exclusions[key] = 'استبعاد اعتمده المالك من المعرض النهائي.'
         for member in patch.get('splitSources', []):
@@ -245,39 +295,26 @@ def build_definitions(inputs, audit, historical, media, names, plan, approvals=N
         if review.get('name') == 'approve' and display_key(name_en) != display_key(issues['name']['proposed']):
             if not correction.get('nameEn'):
                 name_en = issues['name']['proposed']
+        approved_fields = issues['classification'] if review.get('classification') == 'approve' else {}
+        equipment, equipment_detail = exercise_equipment(src, proposal, plan, activity, approved_fields, correction)
         muscle_reason = None
         if activity == 'cardio':
-            muscle = tracking = equipment = None
-            equipment_en, equipment_ar = CARDIO_EQUIPMENT.get(key, EQUIPMENT_LABELS['noEquipment'])
+            muscle = tracking = None
         else:
             old_muscle = next(iter(proposal['primaryMuscles']), None)
             fallback = MUSCLE_MAP.get(old_muscle, [None])[0]
             muscle, muscle_reason = plan['muscleOverrides'].get(key, [fallback, None])
-            equipment = proposal['equipment']
-            equipment_en, equipment_ar = EQUIPMENT_LABELS.get(equipment, (None, None))
-            if src.get('equipmentLabel'):
-                equipment_en = src['equipmentLabel']
-            if key in plan['equipmentOverrides']:
-                equipment, equipment_en, equipment_ar = plan['equipmentOverrides'][key]
-            if review.get('classification') == 'approve':
-                approved_fields = issues['classification']
-                if 'primaryMuscles' in approved_fields:
-                    owner_muscle = approved_fields['primaryMuscles'][0]
-                    if not muscle_reason or owner_muscle != old_muscle:
-                        muscle = MUSCLE_MAP[owner_muscle][0]
-                    muscle_reason = 'اعتماد صريح من المالك في تدقيق الهوية.'
-                if 'equipment' in approved_fields:
-                    equipment = approved_fields['equipment']
-                    equipment_en, equipment_ar = EQUIPMENT_LABELS.get(equipment, (None, None))
+            if 'primaryMuscles' in approved_fields:
+                owner_muscle = approved_fields['primaryMuscles'][0]
+                if not muscle_reason or owner_muscle != old_muscle:
+                    muscle = MUSCLE_MAP[owner_muscle][0]
+                muscle_reason = 'اعتماد صريح من المالك في تدقيق الهوية.'
             if review.get('classification') == 'reject' and key in plan['muscleOverrides']:
                 raise ValueError(f'curated classification for {key} conflicts with rejected owner proposal')
             if 'muscle' in correction:
                 muscle, muscle_reason = correction['muscle'], 'تصحيح المالك بعد المراجعة النهائية.'
-            if 'equipment' in correction:
-                equipment = correction['equipment']
-                equipment_en, equipment_ar = EQUIPMENT_LABELS.get(equipment, (src.get('equipmentLabel'), None))
             tracking = plan['trackingOverrides'].get(key, proposal['trackingType'])
-            if muscle not in MUSCLES or tracking not in TRACKING or (equipment is not None and equipment not in EQUIPMENT):
+            if muscle not in MUSCLES or tracking not in TRACKING:
                 raise ValueError(f'unresolved strength classification: {key}')
         prior_issue = issues.get('media')
         matching = plan['matchingVariantImages'].get(key)
@@ -303,7 +340,7 @@ def build_definitions(inputs, audit, historical, media, names, plan, approvals=N
                         for lang, values in active_aliases.items()},
             'activity': activity, 'cardioStatus': 'pending_cardio_contract' if activity == 'cardio' else None,
             'primaryMuscle': muscle, 'muscleRationale': muscle_reason, 'equipment': equipment,
-            'equipmentDetail': {'en': equipment_en, 'ar': equipment_ar},
+            'equipmentDetail': equipment_detail,
             'trackingType': tracking, 'difficulty': level, 'difficultyReference': citation,
             'sourceDifficulty': src.get('level'), 'media': proposed_media, 'merged': merged,
         })

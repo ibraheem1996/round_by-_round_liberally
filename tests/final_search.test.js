@@ -12,7 +12,7 @@ const context = vm.createContext({
   request: () => new Promise(() => {}),
 });
 const script = readFileSync(join(root, "tools/review_ui/final.js"), "utf8");
-vm.runInContext(script + "\nglobalThis.search = searchExercises;", context);
+vm.runInContext(script + "\nglobalThis.search = searchExercises; globalThis.equipment = equipmentOptions;", context);
 function exercise(sourceId, nameAr, nameEn, ar, en, merged = []) {
   return { sourceId, nameAr, nameEn, exerciseId: `builtin:${sourceId.replaceAll("-", "_")}`, aliases: { ar, en }, merged };
 }
@@ -49,4 +49,18 @@ test("matching several aliases never repeats a definition, and unrelated queries
   assert.ok(results.length >= 2);
   assert.equal(new Set(results.map((row) => row.exerciseId)).size, results.length);
   assert.equal(context.search(exercises, "no such gym movement").length, 0);
+});
+
+test("equipment options use the seven shared categories in the generated catalog", () => {
+  const { taxonomy } = JSON.parse(readFileSync(join(root, "curated_catalog/catalog.json"), "utf8"));
+  const options = context.equipment(taxonomy);
+  assert.deepEqual(Object.fromEntries(options), {
+    machines: "أجهزة",
+    noEquipment: "بدون أدوات",
+    dumbbell: "دمبل",
+    barbell: "بار",
+    resistanceBand: "أشرطة مقاومة وحبال تعليق",
+    kettlebell: "كيتل بيل",
+    other: "أخرى",
+  });
 });
